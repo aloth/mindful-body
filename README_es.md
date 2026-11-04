@@ -27,6 +27,9 @@ La mayoría de las apps de fitness te obligan a elegir: registro de entrenamient
 
 - **Rutinas** — Constrúyelas desde una biblioteca curada de ejercicios o parte de planes de estudio
 - **Sesiones en vivo** — Ejecuta entrenamientos y marca series una a una
+- **Superseries** - Combina dos ejercicios o crea triseries (hasta cuatro ejercicios) con «Crear superserie...» en el menú «...» de una tarjeta de ejercicio o en el editor de rutinas. Tus series se alternan entre ellos, con un descanso después de cada ronda, y el temporizador de descanso indica el siguiente ejercicio.
+- **Ajusta mientras entrenas** - «Añadir serie» está debajo de cada ejercicio y muestra tu tiempo de descanso; mantenlo pulsado para añadir un Drop Set. Añade ejercicios durante un entrenamiento, o quita y reemplaza un ejercicio solo para este entrenamiento, sin cambiar tu rutina.
+- **Notas** - «Añadir nota» guarda una nota solo para este entrenamiento. Una «nota fija» se queda con el ejercicio y aparece cada vez que te toca, ideal para el ajuste del asiento o una indicación de técnica.
 - **Progresión inteligente** — Sugerencias según el equipo basadas en tu última actuación (barra, mancuernas, máquina, polea, kettlebell, peso corporal)
 - **Drop Sets** — ¿Estancamiento detectado? La app sugiere un drop set con −20 % de peso directamente en tu sesión. Toca para añadirlo.
 - **Badges RIR** — Establece RIR (Reps in Reserve) objetivo por ejercicio; un badge con código de color mantiene la intensidad bajo control.

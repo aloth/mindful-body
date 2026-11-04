@@ -27,6 +27,9 @@ La plupart des applis fitness te forcent à choisir : journal d'entraînement, t
 
 - **Routines** — Construis-les depuis une bibliothèque d'exercices ou pars de plans de studio
 - **Sessions live** — Lance des entraînements et coche les séries une par une
+- **Supersets** - Associe deux exercices ou crée des trisets (jusqu'à quatre exercices) avec « Créer un superset... » dans le menu « ... » d'une carte d'exercice ou dans l'éditeur de routine. Tes séries alternent entre eux, avec un repos après chaque tour, et le minuteur de repos indique l'exercice suivant.
+- **Ajuste pendant l'entraînement** - « Ajouter une série » se trouve sous chaque exercice et affiche ton temps de repos ; maintiens le bouton pour ajouter un Drop Set. Ajoute des exercices pendant la séance, ou retire et remplace un exercice pour cette séance uniquement, sans modifier ta routine.
+- **Notes** - « Ajouter une note » garde une note pour cette séance uniquement. Une « note épinglée » reste attachée à l'exercice et s'affiche à chaque fois, idéal pour un réglage de siège ou un conseil technique.
 - **Progression intelligente** — Suggestions selon l'équipement basées sur ta dernière performance (barre, haltères, machine, poulie, kettlebell, poids du corps)
 - **Drop Sets** — Stagnation détectée ? L’app te suggère un drop set à −20 % de poids, directement dans ta séance. Tape pour l’ajouter.
 - **Badges RIR** — Définis un RIR (Reps in Reserve) cible par exercice ; un badge coloré te rappelle l’intensité visée.

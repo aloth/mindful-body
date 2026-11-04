@@ -21,6 +21,14 @@ Mindful Body está totalmente localizada en 6 idiomas: inglés, alemán, españo
 ### ¿Cómo funcionan los entrenamientos en Mindful Body?
 Crea rutinas desde una biblioteca curada de ejercicios o parte de planes tipo estudio. Cuando entrenes, ejecuta una sesión en vivo y marca series una a una. La app graba cada serie de trabajo para que tengas un historial real del que aprender.
 
+También puedes ajustar un entrenamiento mientras está en marcha. «Añadir serie», debajo de cada ejercicio, añade una serie y muestra tu tiempo de descanso; mantenlo pulsado para añadir un Drop Set en su lugar. «Añadir ejercicios», después del último ejercicio, añade un ejercicio solo a este entrenamiento. El menú «...» de cada tarjeta de ejercicio ofrece «Reemplazar ejercicio» y «Quitar ejercicio», que cambian solo este entrenamiento y dejan tu rutina como está. Al reemplazar un ejercicio, las series que ya completaste se quedan con el ejercicio anterior en tu historial; «Quitar ejercicio» pregunta antes si ya registraste series.
+
+### ¿Cómo funcionan las superseries?
+Una superserie agrupa ejercicios que haces seguidos: una pareja, una triserie o hasta cuatro ejercicios. Durante un entrenamiento, toca «...» en una tarjeta de ejercicio, elige «Crear superserie...» y selecciona dos o más ejercicios. En el editor de rutinas encontrarás la misma opción en el menú «...» de cada ejercicio, y la superserie se guarda con la rutina; una superserie creada durante un entrenamiento solo se aplica a ese entrenamiento. Los ejercicios agrupados quedan uno junto al otro bajo una barra de color con el encabezado «Superserie» y el número de rondas. Tus series se alternan entre los ejercicios (A1, B1, A2, B2) sin descanso entre ellos y con un descanso después de cada ronda, y el temporizador de descanso indica el siguiente ejercicio. Si un ejercicio tiene más series, continúa solo cuando los demás terminan. Cuando los ejercicios agrupados trabajan el mismo grupo muscular, un breve aviso te recuerda que es normal hacer menos repeticiones. «Quitar de la superserie» saca un ejercicio del grupo.
+
+### ¿Puedo añadir notas a un ejercicio?
+Sí. El menú «...» de cada tarjeta de ejercicio ofrece dos tipos de notas. «Añadir nota» guarda una nota solo para este entrenamiento. «Añadir nota fija» se queda con el ejercicio y aparece cada vez que te toca, muy útil para el ajuste del asiento o una indicación de técnica.
+
 ### ¿Qué es la „progresión inteligente"?
 Tras cada sesión, Mindful Body mira tu última actuación y sugiere el siguiente salto. El incremento depende del equipo: barra, máquina y polea avanzan en pasos de 2,5 kg; mancuernas y kettlebell en 1,0 kg; peso corporal y cardio no cambian. La regla: si cada serie top alcanzó tu rep alto, sube. Si cada serie top tocó el rep bajo, mantén. En cualquier otro caso, baja un paso.
 

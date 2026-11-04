@@ -21,6 +21,14 @@ Mindful Body ist vollständig in 6 Sprachen lokalisiert: Englisch, Deutsch, Span
 ### Wie funktionieren Workouts in Mindful Body?
 Erstelle Routinen aus einer kuratierten Übungsbibliothek oder starte mit Studio-Vorlagen. Beim Training startest du eine Live-Session und hakst Sätze einzeln ab. Die App zeichnet jeden Arbeitssatz auf, sodass du eine echte Historie zum Lernen hast.
 
+Du kannst ein Workout auch anpassen, während es läuft. „Satz hinzufügen“ unter jeder Übung fügt einen Satz hinzu und zeigt deine Pausenzeit; halte den Knopf gedrückt, um stattdessen einen Drop Set anzulegen. „Übungen hinzufügen“ nach der letzten Übung ergänzt eine Übung nur für dieses Workout. Im „...“-Menü jeder Übungskarte findest du „Übung ersetzen“ und „Übung entfernen“; beides gilt nur für dieses Workout, deine Routine bleibt unverändert. Beim Ersetzen bleiben bereits erledigte Sätze bei der alten Übung in deinem Verlauf; „Übung entfernen“ fragt vorher nach, wenn du schon Sätze eingetragen hast.
+
+### Wie funktionieren Supersets?
+Ein Superset fasst Übungen zusammen, die du direkt nacheinander trainierst: ein Paar, ein Triset oder bis zu vier Übungen. Tippe während eines Workouts auf „...“ an einer Übungskarte, wähle „Superset erstellen...“ und markiere zwei oder mehr Übungen. Im Routinen-Editor findest du dieselbe Option im „...“-Menü jeder Übung, und das Superset wird mit der Routine gespeichert; ein während des Workouts erstelltes Superset gilt nur für dieses Workout. Gruppierte Übungen stehen nebeneinander unter einem gemeinsamen farbigen Balken mit der Überschrift „Superset“ und der Anzahl der Runden. Deine Sätze wechseln sich ab (A1, B1, A2, B2), ohne Pause dazwischen und mit einer Pause nach jeder Runde, und der Pausentimer nennt die nächste Übung. Hat eine Übung mehr Sätze, geht sie allein weiter, sobald die anderen fertig sind. Trainieren die gruppierten Übungen dieselbe Muskelgruppe, erinnert ein kurzer Hinweis daran, dass weniger Wiederholungen normal sind. „Aus Superset entfernen“ nimmt eine Übung wieder aus der Gruppe.
+
+### Kann ich Notizen zu einer Übung hinzufügen?
+Ja. Das „...“-Menü jeder Übungskarte bietet zwei Arten von Notizen. „Notiz hinzufügen“ gilt nur für dieses Workout. „Fixierte Notiz hinzufügen“ bleibt bei der Übung und erscheint jedes Mal, wenn sie drankommt, praktisch für deine Sitzeinstellung oder einen Technik-Hinweis.
+
 ### Was ist „smarte Progression"?
 Nach jeder Session schaut Mindful Body auf deine letzte Leistung und schlägt den nächsten Sprung vor. Das Inkrement ist geräte-bewusst: Langhantel, Maschine und Kabel bewegen sich in 2,5-kg-Schritten; Kurzhantel und Kettlebell in 1,0 kg; Eigengewicht und Cardio ändern kein Gewicht. Die Regel: Wenn jeder Top-Satz deine obere Wiederholungszahl getroffen hat, hochgehen. Wenn jeder Top-Satz die untere getroffen hat, halten. Sonst um einen Schritt deloaden.
 

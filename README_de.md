@@ -27,6 +27,9 @@ Die meisten Fitness-Apps zwingen dich zur Wahl: Workout-Logger, Gewohnheits-Trac
 
 - **Routinen** — Erstelle sie aus einer kuratierten Übungsbibliothek oder starte mit Studio-Vorlagen
 - **Live-Sessions** — Führe Workouts durch und hake Sätze einzeln ab
+- **Supersets** - Kombiniere zwei Übungen oder baue Trisets (bis zu vier Übungen) mit „Superset erstellen...“ im „...“-Menü einer Übungskarte oder im Routinen-Editor. Deine Sätze wechseln sich ab, nach jeder Runde folgt eine Pause, und der Pausentimer nennt die nächste Übung.
+- **Anpassen während des Trainings** - „Satz hinzufügen“ steht unter jeder Übung und zeigt deine Pausenzeit; halte den Knopf gedrückt, um einen Drop Set anzulegen. Füge während des Workouts Übungen hinzu oder entferne und ersetze eine Übung nur für dieses Workout, ohne deine Routine zu ändern.
+- **Notizen** - „Notiz hinzufügen“ gilt nur für dieses Workout. Eine „Fixierte Notiz“ bleibt bei der Übung und erscheint jedes Mal, ideal für deine Sitzeinstellung oder einen Technik-Hinweis.
 - **Smarte Progression** — Geräte-bewusste Vorschläge basierend auf deiner letzten Leistung (Langhantel, Kurzhantel, Maschine, Kabel, Kettlebell, Eigengewicht)
 - **Drop Sets** — Stagnation erkannt? Die App schlägt dir einen Drop Set mit −20 % Gewicht vor — direkt im Workout. Tippen, fertig.
 - **RIR-Badges** — Ziel-RIR (Reps in Reserve) pro Übung festlegen; farbcodiertes Badge hält die Intensität im Blick.

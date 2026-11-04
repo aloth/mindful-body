@@ -21,6 +21,14 @@ Mindful Body is fully localized in 11 languages: English, German, Spanish, Frenc
 ### How do workouts work in Mindful Body?
 Build routines from a curated exercise library or start from sample studio plans. When you train, run a live session and check off sets one by one. The app records every working set so you have a real history to learn from.
 
+You can also adjust a workout while it runs. "Add Set" under every exercise adds a set and shows your rest time; touch and hold it to add a drop set instead. "Add Exercises" after the last exercise adds an exercise to this workout only. The "..." menu on each exercise card offers "Replace Exercise" and "Remove Exercise", which change this workout only and leave your routine as it is. When you replace an exercise, sets you already finished stay with the old exercise in your history; "Remove Exercise" asks first if you already logged sets.
+
+### How do supersets work?
+A superset groups exercises that you train back to back: a pair, a triset, or up to four exercises. During a workout, tap "..." on an exercise card, choose "Create Superset...", and select two or more exercises. In the routine builder, the same option is in the "..." menu of each exercise, and the superset is saved with the routine; a superset created during a workout applies to that workout only. Grouped exercises sit next to each other under one colored bar with a "Superset" header and the number of rounds. Your sets alternate between the exercises (A1, B1, A2, B2) with no rest in between and one rest after each round, and the rest timer names the exercise that comes next. If one exercise has more sets, it continues on its own once the others are done. When the grouped exercises train the same muscle group, a short hint reminds you that fewer reps are normal. "Remove from Superset" takes an exercise out of the group.
+
+### Can I add notes to an exercise?
+Yes. The "..." menu on each exercise card has two kinds of notes. "Add Note" keeps a note for this workout only. "Add Sticky Note" stays with the exercise and shows every time it comes up, which is handy for a seat setting or a form cue.
+
 ### What is "smart progression"?
 After each session, Mindful Body looks at your last performance and suggests the next jump. The increment is equipment-aware: barbell, machine and cable lifts move in 2.5 kg steps; dumbbell and kettlebell in 1.0 kg; bodyweight and cardio do not change weight. The rule: if every top set hit your high rep, bump up. If every top set hit your low rep, hold. Otherwise, deload one step.
 

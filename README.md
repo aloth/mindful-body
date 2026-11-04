@@ -27,6 +27,9 @@ Most fitness apps make you choose: workout logger, habit tracker, or body-comp a
 
 - **Routines** — Build them from a curated exercise library or start from sample studio plans
 - **Live Sessions** — Run workouts and check off sets one by one
+- **Supersets** - Pair exercises or build trisets (up to four exercises) with "Create Superset..." in the "..." menu of an exercise card or in the routine builder. Your sets alternate between them, with one rest after each round, and the rest timer names the exercise that comes next.
+- **Adjust While You Train** - "Add Set" sits under every exercise and shows your rest time; touch and hold it to add a drop set. Add exercises during a workout, or remove and replace an exercise for this workout only, without changing your routine.
+- **Notes** - "Add Note" keeps a note for this workout only. "Add Sticky Note" stays with the exercise and shows every time it comes up, perfect for a seat setting or a form cue.
 - **Smart Progression** — Equipment-aware suggestions based on your last performance (barbell, dumbbell, machine, cable, kettlebell, bodyweight)
 - **Drop Sets** — Stagnation detected? The app suggests a drop set with −20 % weight, right in your session. Tap to add.
 - **RIR Badges** — Set target Reps in Reserve per exercise; a color-coded badge keeps intensity honest during your workout.

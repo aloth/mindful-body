@@ -21,6 +21,14 @@ Mindful Body est entièrement localisée en 6 langues : anglais, allemand, espag
 ### Comment fonctionnent les entraînements dans Mindful Body ?
 Crée des routines depuis une bibliothèque d'exercices ou pars de plans de studio. Quand tu t'entraînes, lance une session live et coche les séries une par une. L'app enregistre chaque série de travail pour que tu disposes d'un vrai historique.
 
+Tu peux aussi ajuster une séance pendant qu'elle tourne. « Ajouter une série », sous chaque exercice, ajoute une série et affiche ton temps de repos ; maintiens le bouton pour ajouter un Drop Set à la place. « Ajouter des exercices », après le dernier exercice, ajoute un exercice à cette séance uniquement. Le menu « ... » de chaque carte d'exercice propose « Remplacer l'exercice » et « Retirer l'exercice », qui ne modifient que cette séance et laissent ta routine telle quelle. Quand tu remplaces un exercice, les séries déjà terminées restent avec l'ancien exercice dans ton historique ; « Retirer l'exercice » demande d'abord confirmation si tu as déjà enregistré des séries.
+
+### Comment fonctionnent les supersets ?
+Un superset regroupe des exercices que tu enchaînes : une paire, un triset ou jusqu'à quatre exercices. Pendant une séance, touche « ... » sur une carte d'exercice, choisis « Créer un superset... » et sélectionne deux exercices ou plus. Dans l'éditeur de routine, la même option se trouve dans le menu « ... » de chaque exercice, et le superset est enregistré avec la routine ; un superset créé pendant une séance ne s'applique qu'à cette séance. Les exercices regroupés se suivent sous une barre de couleur commune avec l'en-tête « Superset » et le nombre de tours. Tes séries alternent entre les exercices (A1, B1, A2, B2), sans repos entre eux et avec un repos après chaque tour, et le minuteur de repos indique l'exercice suivant. Si un exercice a plus de séries, il continue seul une fois les autres terminés. Quand les exercices regroupés sollicitent le même groupe musculaire, un court message rappelle que moins de répétitions, c'est normal. « Retirer du superset » sort un exercice du groupe.
+
+### Puis-je ajouter des notes à un exercice ?
+Oui. Le menu « ... » de chaque carte d'exercice propose deux types de notes. « Ajouter une note » garde une note pour cette séance uniquement. « Ajouter une note épinglée » reste attachée à l'exercice et s'affiche chaque fois qu'il revient, pratique pour un réglage de siège ou un conseil technique.
+
 ### C'est quoi la « progression intelligente » ?
 Après chaque session, Mindful Body regarde ta dernière performance et propose le prochain palier. L'incrément dépend de l'équipement : barre, machine et poulie avancent par 2,5 kg ; haltères et kettlebell par 1,0 kg ; poids du corps et cardio ne changent pas. La règle : si chaque série top a atteint la rep haute, on monte. Si chaque série top a touché la rep basse, on garde. Sinon, on déloade d'un cran.
 

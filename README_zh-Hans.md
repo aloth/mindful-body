@@ -10,7 +10,7 @@
   <img src="docs/assets/hero-devices.png" alt="Mindful Body 训练、习惯与身体成分追踪应用，支持 iPhone、HealthKit 和 iCloud 同步" width="760">
 </p>
 
-**[aloth.github.io/mindful-body](https://aloth.github.io/mindful-body/)** · **[Privacy Policy](https://aloth.github.io/mindful-body/privacy.html)**
+**[mindfulbody.alexloth.com](https://mindfulbody.alexloth.com/)** · **[Privacy Policy](https://mindfulbody.alexloth.com/privacy.html)**
 
 **训练。记录。蜕变。** 构建训练计划，培养习惯与连续打卡，记录每一项数据，让一个数字 **Body Score** 把所有进展凝聚在一起。
 

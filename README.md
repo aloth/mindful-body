@@ -14,7 +14,7 @@
 
 Mindful Body is the privacy-first workout tracker, habit tracker, and body composition app for iPhone, iPad, and Mac (via iPad compatibility). Full Apple Health integration, iCloud sync, and zero ads.
 
-**[Website](https://aloth.github.io/mindful-body/)** · **[Privacy Policy](https://aloth.github.io/mindful-body/privacy.html)** · Part of the **Mindful Apps** family, alongside [Mindful Coffee](https://github.com/aloth/mindful-coffee).
+**[Website](https://mindfulbody.alexloth.com/)** · **[Privacy Policy](https://mindfulbody.alexloth.com/privacy.html)** · Part of the **Mindful Apps** family, alongside [Mindful Coffee](https://github.com/aloth/mindful-coffee).
 
 ## Why Mindful Body?
 

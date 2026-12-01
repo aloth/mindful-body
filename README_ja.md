@@ -10,7 +10,7 @@
   <img src="docs/assets/hero-devices.png" alt="Mindful Body - HealthKit と iCloud 同期に対応した iPhone 用ワークアウト・習慣・体組成トラッキングアプリ" width="760">
 </p>
 
-**[aloth.github.io/mindful-body](https://aloth.github.io/mindful-body/)** · **[Privacy Policy](https://aloth.github.io/mindful-body/privacy.html)**
+**[mindfulbody.alexloth.com](https://mindfulbody.alexloth.com/)** · **[Privacy Policy](https://mindfulbody.alexloth.com/privacy.html)**
 
 **Train. Track. Transform.（鍛える、記録する、変える）** ワークアウトルーティンを作り、習慣とストリークを積み重ね、すべての計測を記録し、それらを束ねるひとつの数字 **Body Score** を見守ります。
 

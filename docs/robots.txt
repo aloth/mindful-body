@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://aloth.github.io/mindful-body/sitemap.xml
+Sitemap: https://mindfulbody.alexloth.com/sitemap.xml

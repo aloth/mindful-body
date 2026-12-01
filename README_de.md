@@ -10,7 +10,7 @@
   <img src="docs/assets/hero-devices.png" alt="Mindful Body Workout-Tracker, Gewohnheits-Tracker und Körperzusammensetzungs-App für iPhone mit HealthKit und iCloud-Sync" width="760">
 </p>
 
-**[aloth.github.io/mindful-body](https://aloth.github.io/mindful-body/)** · **[Privacy Policy](https://aloth.github.io/mindful-body/privacy.html)**
+**[mindfulbody.alexloth.com](https://mindfulbody.alexloth.com/)** · **[Privacy Policy](https://mindfulbody.alexloth.com/privacy.html)**
 
 **Trainieren. Tracken. Transformieren.** Erstelle Trainingsroutinen, baue Gewohnheiten und Streaks auf, erfasse jede Messung und beobachte, wie eine einzige Zahl, dein **Body Score**, alles zusammenführt.
 

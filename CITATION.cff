@@ -9,7 +9,7 @@ authors:
 version: "6.4"
 date-released: "2026-11-30"
 repository-code: "https://github.com/aloth/mindful-body"
-url: "https://aloth.github.io/mindful-body/"
+url: "https://mindfulbody.alexloth.com/"
 abstract: >
   An iOS workout and habit tracker with body-composition trends, HealthKit integration
   and on-device analysis. All calculations run locally on the user's device.

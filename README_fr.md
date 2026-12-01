@@ -10,7 +10,7 @@
   <img src="docs/assets/hero-devices.png" alt="Mindful Body, app d'entraînement, d'habitudes et de composition corporelle pour iPhone avec HealthKit et synchronisation iCloud" width="760">
 </p>
 
-**[aloth.github.io/mindful-body](https://aloth.github.io/mindful-body/)** · **[Privacy Policy](https://aloth.github.io/mindful-body/privacy.html)**
+**[mindfulbody.alexloth.com](https://mindfulbody.alexloth.com/)** · **[Privacy Policy](https://mindfulbody.alexloth.com/privacy.html)**
 
 **Entraîne. Mesure. Transforme.** Crée des routines d'entraînement, construis des habitudes et des séries, enregistre chaque mesure et observe comment un seul nombre, ton **Body Score**, capture le tout.
 

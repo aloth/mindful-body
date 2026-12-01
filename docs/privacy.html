@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Privacy Policy - Mindful Body</title>
+<meta name="description" content="Privacy Policy for Mindful Body: on-device workout, habit, and body composition tracking with optional Apple Health and private iCloud sync. Zero ads or third-party tracking.">
+<link rel="canonical" href="https://aloth.github.io/mindful-body/privacy.html">
+<link rel="icon" type="image/png" href="assets/favicon.png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<style>
+:root{--bg:#0b110e;--surface:#131d18;--border:#213229;--text:#edf5f0;--muted:#a4bab0;--accent:#3cc88c}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--text);line-height:1.65;-webkit-font-smoothing:antialiased}
+.wrap{max-width:760px;margin:0 auto;padding:48px 24px 72px}
+.top{display:flex;align-items:center;gap:14px;margin-bottom:28px}
+.top img{width:44px;height:44px;border-radius:11px}
+.top a{color:var(--accent);text-decoration:none;font-weight:600;font-size:14px}
+h1{font-size:clamp(28px,5vw,38px);line-height:1.15;margin-bottom:8px;letter-spacing:-0.02em}
+.updated{color:var(--muted);font-size:14px;margin-bottom:32px}
+.callout{background:var(--surface);border:1px solid var(--border);border-left:3px solid var(--accent);border-radius:12px;padding:18px 20px;margin-bottom:28px;font-weight:500}
+h2{font-size:21px;margin:30px 0 12px;color:#fff}
+p{color:var(--muted);margin-bottom:14px}
+ul{margin:0 0 16px 20px;color:var(--muted)}
+li{margin-bottom:8px}
+li strong{color:var(--text)}
+table{width:100%;border-collapse:collapse;margin:14px 0 22px;background:var(--surface);border:1px solid var(--border);border-radius:10px;overflow:hidden}
+th,td{text-align:left;padding:11px 14px;border-bottom:1px solid var(--border);font-size:14px}
+th{color:#fff;font-weight:600;background:#17241e}
+td{color:var(--muted)}
+tr:last-child td{border-bottom:none}
+a{color:var(--accent)}
+footer{margin-top:48px;padding-top:24px;border-top:1px solid var(--border);font-size:14px;color:var(--muted);display:flex;flex-wrap:wrap;gap:14px;justify-content:space-between}
+</style>
+</head>
+<body>
+<main class="wrap">
+  <div class="top">
+    <img src="assets/app-icon.png" alt="Mindful Body app icon" width="44" height="44">
+    <div>
+      <a href="index.html">&larr; Back to Mindful Body</a>
+    </div>
+  </div>
+
+  <h1>Privacy Policy</h1>
+  <p class="updated">Last Updated: March 24, 2026</p>
+
+  <div class="callout">
+    Mindful Body does not collect, transmit, or share any personal data with third parties. No analytics, advertising, or tracking SDKs are used, and this website sets no cookies.
+  </div>
+
+  <h2>Overview</h2>
+  <p>Mindful Body ("the App") is developed by Alexander Loth. This privacy policy explains how the App handles your data.</p>
+
+  <h2>Data Collection</h2>
+  <p>All data stays on your device or in your private iCloud account:</p>
+  <ul>
+    <li><strong>Body measurements</strong> (weight, body fat, muscle mass, circumferences, workouts, and habits) are stored locally using SwiftData.</li>
+    <li><strong>Progress photos</strong> are stored in the app's private sandboxed container - never in your camera roll or photo library.</li>
+    <li><strong>iCloud Sync</strong> (optional) uses Apple's CloudKit to sync data between your own devices only.</li>
+    <li><strong>Apple Health</strong> data is read and written only with your explicit permission via HealthKit.</li>
+  </ul>
+
+  <h2>Data Storage</h2>
+  <table>
+    <thead>
+      <tr><th>Data Type</th><th>Storage Location</th><th>Synced via iCloud?</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>Measurements &amp; Workouts</td><td>SwiftData (on-device)</td><td>Yes, if enabled</td></tr>
+      <tr><td>Goals &amp; Habits</td><td>SwiftData (on-device)</td><td>Yes, if enabled</td></tr>
+      <tr><td>Progress Photos</td><td>App private container</td><td>Yes, via CKAsset</td></tr>
+      <tr><td>Settings</td><td>UserDefaults (on-device)</td><td>No</td></tr>
+      <tr><td>Subscription / Purchase</td><td>StoreKit (Apple)</td><td>Via Apple ID</td></tr>
+    </tbody>
+  </table>
+
+  <h2>Third-Party Services</h2>
+  <ul>
+    <li><strong>Apple HealthKit</strong> - Read/write health data with your permission.</li>
+    <li><strong>Apple CloudKit</strong> - Private iCloud sync across your devices with your permission.</li>
+    <li><strong>Apple StoreKit</strong> - In-app purchases and subscriptions handled by Apple.</li>
+  </ul>
+  <p>No third-party analytics, advertising, or tracking SDKs are used.</p>
+
+  <h2>Progress Photos</h2>
+  <p>Progress photos are stored in the app's private sandboxed container, not in your photo library or camera roll. Photos can be additionally protected with Face ID or device passcode. When iCloud Sync is enabled, photos sync as encrypted CloudKit assets.</p>
+
+  <h2>Your Rights</h2>
+  <ul>
+    <li>You can delete all your data at any time from within the app.</li>
+    <li>You can disable iCloud Sync at any time.</li>
+    <li>You can revoke HealthKit permissions in iOS Settings.</li>
+    <li>You can export your data from within the app.</li>
+  </ul>
+
+  <h2>Contact</h2>
+  <p>If you have questions about this privacy policy:</p>
+  <p><strong>Email:</strong> <a href="mailto:support@alexloth.com">support@alexloth.com</a><br>
+     <strong>Website:</strong> <a href="https://alexloth.com/">https://alexloth.com/</a></p>
+
+  <footer>
+    <span>Mindful Body by Alexander Loth</span>
+    <span><a href="index.html">Home</a> &middot; <a href="https://apps.apple.com/app/id6760477510">App Store</a> &middot; <a href="https://github.com/aloth/mindful-body">GitHub</a></span>
+  </footer>
+</main>
+</body>
+</html>

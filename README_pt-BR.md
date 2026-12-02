@@ -1,0 +1,206 @@
+🇺🇸 [English](README.md) | 🇩🇪 [Deutsch](README_de.md) | 🇪🇸 [Español](README_es.md) | 🇫🇷 [Français](README_fr.md) | 🇮🇹 [Italiano](README_it.md) | 🇯🇵 [日本語](README_ja.md) | 🇰🇷 [한국어](README_ko.md) | 🇳🇴 [Norsk](README_nb.md) | 🇧🇷 **Português** | 🇸🇪 [Svenska](README_sv.md) | 🇨🇳 [中文](README_zh-Hans.md)
+
+# <img src="docs/assets/app-icon.png" alt="" width="34" align="absmiddle"> Mindful Body - Rastreador de Treinos, Hábitos e Composição Corporal para iPhone, iPad e Mac
+
+[![App Store](https://img.shields.io/badge/App_Store-Download-blue?logo=apple&logoColor=white)](https://apps.apple.com/app/id6760477510)
+[![Swift](https://img.shields.io/badge/Swift-6.0-orange?logo=swift&logoColor=white)](https://swift.org)
+[![Platform](https://img.shields.io/badge/Platform-iOS_17+-lightgrey?logo=apple)](https://developer.apple.com/ios/)
+
+<p align="center">
+  <img src="docs/assets/hero-devices.png" alt="Mindful Body rastreador de treinos, hábitos e composição corporal para iPhone com HealthKit e sincronização via iCloud" width="760">
+</p>
+
+**Treine. Acompanhe. Transforme.** Monte rotinas de Treino a partir de 128 exercícios ilustrados, veja os músculos trabalhados em um Mapa corporal interativo de 13 zonas, crie hábitos diários, registre cada medida e acompanhe um único número - seu **Body Score** - que reúne todo o progresso.
+
+Mindful Body é o app focado em privacidade para acompanhar Treinos, hábitos e composição corporal no iPhone, iPad e Mac (via compatibilidade com iPad). Integração completa com o Apple Saúde, sincronização privada via iCloud e zero anúncios.
+
+**[Site](https://mindfulbody.alexloth.com/)** · **[Política de Privacidade](https://mindfulbody.alexloth.com/privacy.html)** · Parte da família **Mindful Apps**, ao lado de [Mindful Coffee](https://github.com/aloth/mindful-coffee).
+
+- 📖 **FAQ:** [English](FAQ.md) | [Deutsch](FAQ_de.md) | [Español](FAQ_es.md) | [Français](FAQ_fr.md) | [Italiano](FAQ_it.md) | [日本語](FAQ_ja.md) | [한국어](FAQ_ko.md) | [Norsk](FAQ_nb.md) | **Português** ([FAQ](FAQ_pt-BR.md)) | [Svenska](FAQ_sv.md) | [中文](FAQ_zh-Hans.md)
+
+## Por que o Mindful Body?
+
+A maioria dos apps fitness obriga você a escolher: registro de treinos, rastreador de hábitos ou app de composição corporal. O Mindful Body reúne os três em um único pacote focado em privacidade, conectado por um único número que mostra como você realmente está evoluindo. Seja em cutting, bulking, ganhando força ou apenas mantendo a constância, o Mindful Body mostra o quadro completo e o próximo passo.
+
+## Principais Recursos
+
+### 🏋️ Treinos que Evoluem com Você
+
+- **128 Exercícios Ilustrados** - Monte rotinas a partir de uma biblioteca equilibrada com ilustrações vetoriais Open-Exercise-Art, filtre por grupo muscular ou comece com planos prontos de academia
+- **Mapa muscular de 7 dias e Resumo Pós-Treino** - Mapas interativos de frente e costas mostram seu volume semanal efetivo em músculos primários e secundários
+- **Sessões ao Vivo** - Execute Treinos e marque as séries uma a uma com um timer de descanso em Atividade ao Vivo
+- **Superséries** - Combine exercícios ou monte trisséries (até quatro exercícios) com "Criar supersérie..." no menu "..." de um card de exercício ou no editor de rotinas. Suas séries se alternam entre eles, com um descanso após cada rodada, e o timer de descanso mostra o nome do próximo exercício.
+- **Séries por Tempo e Timer de Isometria** - Mude qualquer exercício de Repetições para Tempo (de 5 segundos até 60 minutos) para pranchas, isometrias e aquecimentos ou desaquecimentos aeróbicos
+- **Ajuste Durante o Treino** - "Adicionar Série" fica abaixo de cada exercício e mostra seu tempo de descanso; toque e segure para adicionar um drop set. Use "Adicionar exercícios" durante um Treino, ou "Remover exercício" e "Substituir exercício" apenas para aquele Treino, sem alterar sua rotina.
+- **Notas** - "Adicionar nota" salva uma anotação apenas para este Treino. "Adicionar nota fixa" permanece no exercício e aparece toda vez que ele surge, ideal para ajuste de banco ou dica de execução.
+- **Progressão Inteligente** - Sugestões adaptadas ao equipamento com base no seu último desempenho (barra, halter, máquina, cabo, kettlebell, peso corporal), com arredondamento limpo de 0,5 lb no modo Imperial
+- **Drop Sets** - Estagnação detectada? O app sugere um drop set com -20 % de carga, direto na sua sessão. Toque para adicionar.
+- **Selos de RIR** - Defina a meta de Repetições em Reserva por exercício; um selo codificado por cores mantém a intensidade sob controle durante o Treino.
+- **Detecção de Estagnação** - Alertas automáticos de platô quando sua carga máxima não sobe há várias sessões.
+- **Sparkline de Volume e Insights de Massa Magra** - Acompanhe tendências de volume por exercício e veja como seus Treinos se refletem na composição corporal ao longo do tempo
+- **Métrico ou Imperial** - Alterne a qualquer momento em Configurações, mantendo o histórico consistente (armazenamento em kg, exibição na sua unidade)
+
+### 🔥 Hábitos e Sequências
+
+- **Três Modos** - Evitar (ex.: "Sem álcool"), Fazer (ex.: "Caminhada diária") ou Medir (ex.: "10.000 passos")
+- **Seis Categorias** - Nutrição, recuperação, movimento, mentalidade, substâncias, personalizado
+- **Modelos Prontos** - Comece rápido com definições de hábitos testadas
+- **Sequências** - Recompense a constância sem punir deslizes
+- **Integração com HealthKit** - Importe passos, minutos de atenção plena, protetor solar e mais
+
+### 💯 Seu Body Score - Um Único Número
+
+- **Pontuação de 0 a 100** - Combina percentual de gordura, relação cintura-altura e índice de massa magra
+- **Ajustado para Idade e Sexo** - Calibrado com referências de Gallagher (2000) e da AHA
+- **Sparkline de 30 Dias** - Veja mudanças reais, não estimativas suavizadas
+- **Faixas Honestas** - Atlético, saudável, médio, atenção, risco
+- **Sem Penalidade por Dados Ausentes** - Medições ausentes reduzem o denominador, não a sua pontuação
+
+### 📊 Acompanhamento Corporal Completo e Mapa corporal Interativo
+
+- **Mapa corporal Interativo de 13 Zonas** - Veja atividade muscular, circunferências e tendências de Simetria esquerda/direita de relance
+- **Peso e IMC** - Registre o peso com cálculo automático de IMC com base na sua altura
+- **Composição Corporal** - Acompanhe percentual de gordura, massa muscular, gordura visceral e taxa metabólica basal
+- **Circunferências** - Ombros, peito, cintura, quadril, pescoço, braços, antebraços, coxas e panturrilhas em um só lugar
+- **Unidades Inteligentes** - Alterne facilmente entre Métrico (kg/cm) e Imperial (lb/in)
+
+### 📈 Insights e Tendências
+
+- **Agora vs. Tendências** - Um resumo diário em "Hoje" mais uma aba dedicada de "Tendências" com gráficos, Mapa corporal e insights
+- **Gráficos de Tendência Precisos** - Gráficos interativos com eixo Y focado, linhas de meta e períodos personalizáveis (incluindo visão de 3 meses)
+- **Simetria e Evolução Corporal** - Compare medidas dos lados esquerdo e direito e acompanhe mudanças na composição corporal ao longo do tempo
+- **Insights Baseados em Ciência** - Explicações com referências sobre recomposição corporal, mudanças metabólicas e tendências de circunferência
+- **Sequências de Registro** - Mantenha a motivação com sequências e celebrações de marcos
+
+### 🎯 Definição de Metas
+
+- **Metas Flexíveis** - Defina objetivos para peso, gordura corporal, circunferência da cintura ou qualquer métrica acompanhada
+- **Marcos e Ritmo** - Prazos opcionais com ritmo restante e celebrações ao alcançar cada conquista
+
+### 📸 Fotos de Progresso
+
+- **Proteção com Face ID** - Suas Fotos permanecem privadas com autenticação biométrica
+- **Organização por Pose** - Separe por frente, costas, lado esquerdo e lado direito
+- **Antes e Depois** - Progresso visual lado a lado com suas medidas
+- **Sincronização via iCloud** - Fotos sincronizam com segurança entre seus dispositivos pelo CloudKit
+
+### 💊 Controle de Suplementos
+
+- **Suplementos Personalizados** - Crie os seus (proteína, creatina, vitaminas) com doses padrão
+- **Dicas de Horário** - Defina quando tomar cada suplemento (manhã, pré-treino, pós-treino, antes de dormir e mais)
+- **Agendamentos Flexíveis** - Diário, dias específicos, a cada N dias, ciclos ou pausa até uma data escolhida
+- **Registro em Um Toque** - Registre rapidamente a dose padrão ou informe uma quantidade personalizada
+- **Status Inteligente** - Veja o que vence hoje, já foi tomado, não está agendado ou está pausado
+- **Lembretes por Suplemento** - Horário de notificação individual para cada suplemento
+- **Histórico Unificado** - Medidas e suplementos em uma única linha do tempo
+
+### ❤️ Integração com Apple Saúde
+
+- **Sincronização Bidirecional** - Leia e grave dados no Apple Saúde automaticamente
+- **Sincronização Incremental Automática** - Usa observadores do HealthKit e janelas incrementais (com execução escalonada após a abertura para manter o início instantâneo)
+- **Importar Histórico** - Puxe até 365 dias de peso, gordura corporal, massa magra e cintura do HealthKit sob demanda
+- **Várias Métricas** - Peso, gordura corporal, IMC, massa corporal magra, circunferência da cintura, TMB, passos, minutos de atenção plena
+
+### ☁️ Sincronização via iCloud
+
+- **Contínuo em Múltiplos Dispositivos** - Medidas, Metas, Treinos, hábitos e Fotos de progresso sincronizam pelo CloudKit
+- **Painel de Status da Sincronização** - Veja o status, o horário da última sincronização e force a sincronização sob demanda
+- **Ferramenta de Desduplicação** - Manutenção em segundo plano para manter os registros sincronizados limpos
+
+### 🔔 Lembretes Inteligentes
+
+- **Pesagem Diária** - Lembrete suave para subir na balança toda manhã
+- **Check-in Semanal** - Lembrete para registro completo de composição corporal
+- **Foto Mensal de Progresso** - Não esqueça de registrar sua evolução visual
+- **Lembretes de Hábitos** - Avisos por hábito com horários personalizados
+- **Lembrete de Protetor Solar** - Vinculado às condições climáticas
+
+### 🧭 Cinco Abas Claras
+
+**Hoje** (check-in diário e Body Score) · **Tendências** (gráficos, Mapa corporal e insights) · **Registro** (hub unificado para Treinos, medidas, hábitos e suplementos) · **Fotos** (progresso visual) · **Metas** (objetivos e marcos)
+
+### 🌍 Idiomas
+
+- **11 Idiomas** - Inglês, alemão, espanhol, francês, italiano, japonês, coreano, norueguês, português (Brasil), sueco e chinês (simplificado)
+
+## Capturas de Tela
+
+<table>
+<tr>
+<td width="33%" align="center">
+
+### Treinos ao Vivo e Superséries
+<img src="docs/assets/gallery/01-workout.png" alt="Sessão de Treino ao vivo no Mindful Body com superséries e exercícios ilustrados" width="240"/>
+
+</td>
+<td width="33%" align="center">
+
+### Hoje e Body Score
+<img src="docs/assets/gallery/02-today.png" alt="Aba Hoje do Mindful Body com Body Score e check-in diário" width="240"/>
+
+</td>
+<td width="33%" align="center">
+
+### Mapa corporal de 13 Zonas
+<img src="docs/assets/gallery/03-bodymap.png" alt="Mapa corporal interativo de 13 zonas e Simetria no Mindful Body" width="240"/>
+
+</td>
+</tr>
+<tr>
+<td width="33%" align="center">
+
+### Hub de Registro Rápido
+<img src="docs/assets/gallery/04-log.png" alt="Hub unificado de Registro do Mindful Body para treinos, medidas, hábitos e suplementos" width="240"/>
+
+</td>
+<td width="33%" align="center">
+
+### Tendências e Insights
+<img src="docs/assets/gallery/05-trends.png" alt="Gráficos de Tendências do Mindful Body com linhas de meta e insights de composição corporal" width="240"/>
+
+</td>
+<td width="33%" align="center">
+
+### Metas e Marcos
+<img src="docs/assets/gallery/06-goals.png" alt="Metas do Mindful Body com marcos e ritmo restante" width="240"/>
+
+</td>
+</tr>
+</table>
+
+## Privacidade
+
+O Mindful Body leva sua privacidade a sério:
+
+- **Sem acesso à galeria para salvar** - Fotos de progresso ficam no contêiner privado do app, nunca na sua fototeca
+- **Proteção com Face ID** - Fotos de progresso podem ser bloqueadas com autenticação biométrica
+- **Processamento no dispositivo** - Todos os cálculos de Body Score, mapa muscular e tendências acontecem localmente
+- **Sem analytics, sem rastreamento, sem anúncios** - Zero SDKs de terceiros
+- **Criptografia do iCloud** - Dados sincronizados são criptografados em trânsito e em repouso
+- **Seus dados são seus** - Exportação completa de dados disponível
+
+## Feedback e Suporte
+
+Ajude a deixar o Mindful Body ainda melhor:
+
+- **Relatar um Bug:** [Abrir uma Issue](https://github.com/aloth/mindful-body/issues/new?template=bug_report.yml)
+- **Sugerir um Recurso:** [Enviar uma Sugestão](https://github.com/aloth/mindful-body/issues/new?template=feature_request.yml)
+- **Suporte por E-mail:** [support@alexloth.com](mailto:support@alexloth.com)
+
+## Projetos Relacionados
+
+- [**Mindful Coffee**](https://github.com/aloth/mindful-coffee) - Rastreamento inteligente de cafeína com previsão de sono e modelagem do ritmo de cortisol
+- [**Trackless Links**](https://github.com/aloth/trackless-links) - Extensão do Safari para remover rastreadores de URLs
+
+## Licença
+
+Este repositório contém documentação, recursos visuais e arquivos de suporte do Mindful Body.
+O código-fonte do aplicativo é proprietário. © 2026 Alexander Loth. Todos os direitos reservados.
+
+---
+
+<p align="center">
+  <a href="https://apps.apple.com/app/id6760477510">
+    <img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg" alt="Baixe o Mindful Body, rastreador de treinos, hábitos e composição corporal, na App Store" height="50">
+  </a>
+</p>

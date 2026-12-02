@@ -1,11 +1,11 @@
-🇺🇸 **English** | 🇩🇪 [Deutsch](FAQ_de.md) | 🇪🇸 [Español](FAQ_es.md) | 🇫🇷 [Français](FAQ_fr.md) | 🇯🇵 [日本語](FAQ_ja.md) | 🇨🇳 [中文](FAQ_zh-Hans.md)
+🇺🇸 **English** | 🇩🇪 [Deutsch](FAQ_de.md) | 🇪🇸 [Español](FAQ_es.md) | 🇫🇷 [Français](FAQ_fr.md) | 🇮🇹 [Italiano](FAQ_it.md) | 🇯🇵 [日本語](FAQ_ja.md) | 🇰🇷 [한국어](FAQ_ko.md) | 🇳🇴 [Norsk](FAQ_nb.md) | 🇧🇷 [Português](FAQ_pt-BR.md) | 🇸🇪 [Svenska](FAQ_sv.md) | 🇨🇳 [中文](FAQ_zh-Hans.md)
 
 # Frequently Asked Questions
 
 ## General
 
 ### What is Mindful Body?
-Mindful Body is an iOS app that combines a workout tracker, habit tracker, and body composition tracker in one privacy-first package. Build routines, track daily habits, log measurements, and watch one number, your Body Score, capture how it all comes together.
+Mindful Body is an iOS app that combines a workout tracker, habit tracker, and body composition tracker in one privacy-first package. Build routines from 128 illustrated exercises, track daily habits, log measurements on an interactive Body Map, and watch one number, your Body Score, capture how it all comes together.
 
 ### Is Mindful Body free?
 Mindful Body offers a 7-day free trial. After that, you can continue with a monthly or annual subscription, or with a one-time lifetime purchase.
@@ -19,12 +19,18 @@ Mindful Body is fully localized in 11 languages: English, German, Spanish, Frenc
 ## Workouts
 
 ### How do workouts work in Mindful Body?
-Build routines from a curated exercise library or start from sample studio plans. When you train, run a live session and check off sets one by one. The app records every working set so you have a real history to learn from.
+Build routines from 128 illustrated exercises (with Open-Exercise-Art vector artwork and muscle filtering) or start from sample studio plans. When you train, run a live session and check off sets one by one. The app records every working set so you have a real history to learn from.
 
 You can also adjust a workout while it runs. "Add Set" under every exercise adds a set and shows your rest time; touch and hold it to add a drop set instead. "Add Exercises" after the last exercise adds an exercise to this workout only. The "..." menu on each exercise card offers "Replace Exercise" and "Remove Exercise", which change this workout only and leave your routine as it is. When you replace an exercise, sets you already finished stay with the old exercise in your history; "Remove Exercise" asks first if you already logged sets.
 
 ### How do supersets work?
 A superset groups exercises that you train back to back: a pair, a triset, or up to four exercises. During a workout, tap "..." on an exercise card, choose "Create Superset...", and select two or more exercises. In the routine builder, the same option is in the "..." menu of each exercise, and the superset is saved with the routine; a superset created during a workout applies to that workout only. Grouped exercises sit next to each other under one colored bar with a "Superset" header and the number of rounds. Your sets alternate between the exercises (A1, B1, A2, B2) with no rest in between and one rest after each round, and the rest timer names the exercise that comes next. If one exercise has more sets, it continues on its own once the others are done. When the grouped exercises train the same muscle group, a short hint reminds you that fewer reps are normal. "Remove from Superset" takes an exercise out of the group.
+
+### How do timed sets and cardio durations work?
+In the routine builder, switch any exercise from "Reps" to "Time" and choose a target duration from 5 seconds up to 60 minutes. Isometric holds (such as planks and wall sits) and cardio machines default to Time automatically (10 minutes for cardio). During a workout, tap the hold timer to run the countdown or edit the recorded time directly. Timed sets stay separate from weight-volume statistics and are included in JSON, CSV, and PDF exports.
+
+### How do the 7-Day Muscle Map and Body Map work?
+In Workouts, the "7-Day Muscle Map" highlights which muscle groups you trained over the past week using effective working sets (1.0x for primary muscles, 0.5x for secondary muscles), and you get a front/back muscle summary when finishing a workout. In Trends, the interactive 13-zone "Body Map" brings together muscle activity, circumference measurements, and left/right "Symmetry" comparisons.
 
 ### Can I add notes to an exercise?
 Yes. The "..." menu on each exercise card has two kinds of notes. "Add Note" keeps a note for this workout only. "Add Sticky Note" stays with the exercise and shows every time it comes up, which is handy for a seat setting or a form cue.
@@ -36,7 +42,7 @@ After each session, Mindful Body looks at your last performance and suggests the
 Yes. The Trends tab surfaces lean-mass cross-insights tied to your training volume so you can see how the work shows up on the body, not just on the bar.
 
 ### Does Mindful Body support imperial units in workouts?
-Yes. Toggle Metric or Imperial in Settings and weights, set entry, last-session hints, and volume badges all switch. Storage stays in kg behind the scenes so your history stays consistent if you ever switch back.
+Yes. Toggle "Metric" or "Imperial" in Settings and weights, set entry, progression and drop-set hints, plate calculator, and volume badges all switch to lb with clean 0.5 lb rounding. Storage stays in kg behind the scenes so your history stays consistent if you ever switch back.
 
 ## Habits & Streaks
 
@@ -55,16 +61,16 @@ Yes. The HealthKit bridge can pull in steps, mindful minutes, sunscreen and othe
 The Body Score is a single number from 0 to 100 that combines body fat percentage (40%), waist-to-height ratio (30%), and lean mass index (20%). When body fat is missing, BMI fills in (30%). A 30-day trend bonus contributes up to 10%.
 
 ### Is the Body Score age- and sex-aware?
-Yes. The score is calibrated against Gallagher (2000) and AHA references and adjusts for age (18–39 baseline; 40–59 +1 percentage point ideal / +2 acceptable upper; 60+ +3/+4) and biological sex.
+Yes. The score is calibrated against Gallagher (2000) and AHA references and adjusts for age (18-39 baseline; 40-59 +1 percentage point ideal / +2 acceptable upper; 60+ +3/+4) and biological sex.
 
 ### Why is my score not lower when I'm missing data?
 By design. Missing components reduce the denominator instead of zeroing out the score. You won't be punished for not having a body-fat scale yet.
 
 ### What do the tiers mean?
 - 85+ Athletic
-- 70–84 Healthy
-- 55–69 Average
-- 40–54 Watch
+- 70-84 Healthy
+- 55-69 Average
+- 40-54 Watch
 - < 40 Risk
 
 The labels are honest, not flattering. They're meant to help, not sell.
@@ -72,19 +78,19 @@ The labels are honest, not flattering. They're meant to help, not sell.
 ## Tracking
 
 ### What metrics can I track?
-- Weight (kg or lbs)
+- Weight (kg or lb)
 - Body fat percentage
 - Muscle mass percentage
 - Visceral fat level
 - Basal metabolic rate (BMR)
 - BMI (calculated automatically)
-- Circumferences: chest, waist, hips, neck, arms, thighs
+- Circumferences: shoulders, chest, waist, hips, neck, arms, forearms, thighs, calves
 
 ### Do I need a smart scale?
 No. You can enter all measurements manually. If you use a smart scale that writes to Apple Health, Mindful Body imports automatically.
 
 ### Can I import my existing weight data?
-Yes. Mindful Body imports up to 365 days of weight, body fat, lean mass, and waist history from Apple Health in one tap.
+Yes. Mindful Body imports up to 365 days of weight, body fat, lean mass, and waist history from Apple Health in one tap from Settings.
 
 ## Supplements
 
@@ -130,16 +136,19 @@ Weight, body fat percentage, BMI, lean body mass, waist circumference, steps, an
 ### What data does Mindful Body write to Apple Health?
 Weight, body fat, BMI, lean body mass, waist circumference, and basal energy burned. You can toggle this per measurement.
 
+### How does automatic Apple Health sync work on launch?
+Automatic sync uses HealthKit observers and only fetches changes since your last sync (with a short cushion, capped at 90 days), running staggered after the first frame so the app opens smoothly. The full 365-day backfill only runs when you trigger a manual import in Settings.
+
 ## Advanced Training
 
 ### What are drop sets and how does Mindful Body use them?
-A drop set means finishing your last working set, immediately reducing the weight by about 20%, and repping to near failure without rest. It's a proven plateau-breaker for hypertrophy. Mindful Body detects when an exercise has stagnated (same weight for multiple sessions) and suggests a drop set with the exact reduced weight — right inside your live workout session. Tap the suggestion chip and the drop set is added automatically. You can also configure persistent drop sets per exercise in your routine settings.
+A drop set means finishing your last working set, immediately reducing the weight by about 20%, and repping to near failure without rest. It's a proven plateau-breaker for hypertrophy. Mindful Body detects when an exercise has stagnated (same weight for multiple sessions) and suggests a drop set with the exact reduced weight - right inside your live workout session. Tap the suggestion chip and the drop set is added automatically. You can also configure persistent drop sets per exercise in your routine settings.
 
 ### What is RIR and why does it matter?
-RIR stands for Reps in Reserve — how many reps you could still do after finishing a set. RIR 2 means you stopped with two reps left in the tank. Lower RIR means higher intensity and more stimulus for growth. Mindful Body lets you set a target RIR per exercise (suggested automatically based on movement type) and shows it as a color-coded badge during your workout so you always know how hard to push: green for comfortable reserve, yellow for moderate, red for max effort.
+RIR stands for Reps in Reserve - how many reps you could still do after finishing a set. RIR 2 means you stopped with two reps left in the tank. Lower RIR means higher intensity and more stimulus for growth. Mindful Body lets you set a target RIR per exercise (suggested automatically based on movement type) and shows it as a color-coded badge during your workout so you always know how hard to push: green for comfortable reserve, yellow for moderate, red for max effort.
 
 ### How does stagnation detection work?
-Mindful Body tracks your top working weight per exercise across sessions. When it notices you've been stuck at the same weight for multiple sessions in a row, it flags the exercise as stagnating and suggests a drop set to break through the plateau. The suggestion appears as a tappable purple chip in your workout — tap it and the drop set is added with the pre-calculated weight. This works alongside the existing smart progression system (bump / hold / deload) and only appears when the progression engine confirms you're not ready to increase weight.
+Mindful Body tracks your top working weight per exercise across sessions. When it notices you've been stuck at the same weight for multiple sessions in a row, it flags the exercise as stagnating and suggests a drop set to break through the plateau. The suggestion appears as a tappable purple chip in your workout - tap it and the drop set is added with the pre-calculated weight. This works alongside the existing smart progression system (bump / hold / deload) and only appears when the progression engine confirms you're not ready to increase weight.
 
 ### What's the difference between movement types (compound, isolation, isometric)?
 Compound exercises use multiple joints (squats, bench press, rows). Isolation exercises target a single muscle (bicep curls, leg extensions). Isometric exercises involve holding a position without movement (planks, wall sits). Mindful Body uses this classification to suggest appropriate rest times, RIR targets, and progression increments. You can set the movement type for custom exercises.
@@ -147,7 +156,7 @@ Compound exercises use multiple joints (squats, bench press, rows). Isolation ex
 ## Support
 
 ### How do I contact support?
-[Open an issue on GitHub](https://github.com/aloth/mindful-body/issues/new/choose) or use the Contact option in Settings.
+[Open an issue on GitHub](https://github.com/aloth/mindful-body/issues/new/choose), email [support@alexloth.com](mailto:support@alexloth.com), or use the Contact option in Settings.
 
 ### How do I report a bug?
 [Open a bug report on GitHub](https://github.com/aloth/mindful-body/issues/new?template=bug_report.yml). You can also use the "Report a Bug" option in Settings.

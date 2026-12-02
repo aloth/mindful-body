@@ -1,0 +1,206 @@
+🇺🇸 [English](README.md) | 🇩🇪 [Deutsch](README_de.md) | 🇪🇸 [Español](README_es.md) | 🇫🇷 [Français](README_fr.md) | 🇮🇹 [Italiano](README_it.md) | 🇯🇵 [日本語](README_ja.md) | 🇰🇷 [한국어](README_ko.md) | 🇳🇴 **Norsk** | 🇧🇷 [Português](README_pt-BR.md) | 🇸🇪 [Svenska](README_sv.md) | 🇨🇳 [中文](README_zh-Hans.md)
+
+# <img src="docs/assets/app-icon.png" alt="" width="34" align="absmiddle"> Mindful Body - Treningslogg, vane-tracker og kroppssammensetning for iPhone, iPad og Mac
+
+[![App Store](https://img.shields.io/badge/App_Store-Download-blue?logo=apple&logoColor=white)](https://apps.apple.com/app/id6760477510)
+[![Swift](https://img.shields.io/badge/Swift-6.0-orange?logo=swift&logoColor=white)](https://swift.org)
+[![Platform](https://img.shields.io/badge/Platform-iOS_17+-lightgrey?logo=apple)](https://developer.apple.com/ios/)
+
+<p align="center">
+  <img src="docs/assets/hero-devices.png" alt="Mindful Body treningslogg, vane-tracker og app for kroppssammensetning for iPhone med HealthKit og iCloud-synkronisering" width="760">
+</p>
+
+**Tren. Logg. Transformer.** Bygg treningsrutiner fra 128 illustrerte øvelser, se trente muskler på et interaktivt Kroppskart med 13 soner, bygg daglige vaner, loggfør hver måling og se ett tall - din **Body Score** - samle helheten.
+
+Mindful Body er den personvernfokuserte treningsloggen, vane-trackeren og appen for kroppssammensetning for iPhone, iPad og Mac (via iPad-kompatibilitet). Full Apple Health-integrasjon, privat iCloud-synkronisering og null reklame.
+
+**[Nettside](https://mindfulbody.alexloth.com/)** · **[Personvernerklæring](https://mindfulbody.alexloth.com/privacy.html)** · En del av **Mindful Apps**-familien, sammen med [Mindful Coffee](https://github.com/aloth/mindful-coffee).
+
+- 📖 **FAQ:** [English](FAQ.md) | [Deutsch](FAQ_de.md) | [Español](FAQ_es.md) | [Français](FAQ_fr.md) | [Italiano](FAQ_it.md) | [日本語](FAQ_ja.md) | [한국어](FAQ_ko.md) | **Norsk** ([FAQ](FAQ_nb.md)) | [Português](FAQ_pt-BR.md) | [Svenska](FAQ_sv.md) | [中文](FAQ_zh-Hans.md)
+
+## Hvorfor Mindful Body?
+
+De fleste treningsapper tvinger deg til å velge: treningslogg, vane-tracker eller kroppssammensetning. Mindful Body samler alle tre i én personvernfokusert app, bundet sammen av ett enkelt tall som viser hvordan det faktisk går. Enten du deffer, bulker, bygger styrke eller bare vil være konsekvent, gir Mindful Body deg hele bildet og neste steg.
+
+## Hovedfunksjoner
+
+### 🏋️ Treningsøkter som vokser med deg
+
+- **128 illustrerte øvelser** - Bygg rutiner fra et balansert bibliotek med Open-Exercise-Art-vektorillustrasjoner, filtrer etter muskelgruppe eller start fra ferdige treningsplaner
+- **7-dagers muskelkart og oppsummering etter økten** - Interaktive muskelkart for forside og bakside viser effektivt ukesvolum for primær- og sekundærmuskler
+- **Direkte Treningsøkter** - Gjennomfør økter og kryss av sett ett etter ett med en Live Activity-pausetidtaker
+- **Supersett** - Par øvelser eller lag trisett (opptil fire øvelser) med "Lag supersett..." i "..."-menyen på et øvelseskort eller i rutinebyggeren. Settene veksler mellom øvelsene, med én pause etter hver runde, og pausetidtakeren viser hvilken øvelse som kommer neste.
+- **Tidsbaserte sett og holdetidtaker** - Bytt hvilken som helst øvelse fra Reps til Tid (5 sekunder opptil 60 minutter) for planke, isometriske hold samt kondisjonsoppvarming og nedtrapping
+- **Juster mens du trener** - "Legg til Sett" ligger under hver øvelse og viser pausetiden din; trykk og hold for å legge til et droppsett. Bruk "Legg til øvelser" under en Treningsøkt, eller bruk "Fjern øvelse" og "Erstatt øvelse" kun for denne økten, uten å endre rutinen.
+- **Notater** - "Legg til notat" lagrer et notat kun for denne økten. "Legg til festet notat" følger øvelsen og vises hver gang den dukker opp, perfekt for seteinnstilling eller teknikktips.
+- **Smart progresjon** - Utstyrstilpassede forslag basert på forrige økt (vektstang, manualer, apparat, kabel, kettlebell, kroppsvekt), med ren 0,5 lb-avrunding i Imperial-modus
+- **Droppsett** - Oppdages stagnasjon? Appen foreslår et droppsett med -20 % vekt rett i økten. Trykk for å legge til.
+- **RIR-merker** - Angi mål for Reps i reserve per øvelse; et fargekodet merke holder intensiteten ærlig under treningen.
+- **Stagnasjonsdeteksjon** - Automatiske platåvarsler når toppvekten din ikke har økt over flere økter.
+- **Volum-sparkline og innsikt i muskelmasse** - Se volumtrender per øvelse og hvordan treningen påvirker kroppssammensetningen over tid
+- **Metrik eller Imperial** - Bytt når som helst i Innstillinger, historikken forblir konsistent (lagres i kg, vises i din enhet)
+
+### 🔥 Vaner og serier
+
+- **Tre moduser** - Unngå (f.eks. "Ingen alkohol"), Gjør det (f.eks. "Daglig gåtur") eller Mål (f.eks. "10 000 skritt")
+- **Seks kategorier** - Ernæring, restitusjon, bevegelse, tankesett, rusmidler, egendefinert
+- **Utvalgte maler** - Kom raskt i gang med velprøvde vanedefinisjoner
+- **Serier** - Belønner jevnhet uten å straffe glipper
+- **HealthKit-bro** - Hent inn skritt, oppmerksomme minutter, solkrem og mer
+
+### 💯 Din Body Score - ett enkelt tall
+
+- **Poengsum fra 0 til 100** - Kombinerer fettprosent, midje-til-høyde-forhold og fettfri masseindeks
+- **Tilpasset alder og kjønn** - Kalibrert mot Gallagher (2000) og AHA-referanser
+- **30-dagers sparkline** - Se reell bevegelse, ikke utjevnede anslag
+- **Ærlig nivåtilbakemelding** - Atletisk, sunn, gjennomsnittlig, obs, risiko
+- **Ingen straff for manglende data** - Manglende målinger reduserer nevneren, ikke poengsummen din
+
+### 📊 Komplett kroppssporing og interaktivt Kroppskart
+
+- **Interaktivt Kroppskart med 13 soner** - Se muskelaktivitet, omkretser og venstre/høyre Symmetri-trender med ett blikk
+- **Vekt og BMI** - Loggfør vekt med automatisk BMI-beregning basert på høyden din
+- **Kroppssammensetning** - Følg fettprosent, muskelmasse, visceralt fettnivå og basalforbrenning
+- **Omkretser** - Skuldre, bryst, midje, hofter, nakke, armer, underarmer, lår og legger på ett sted
+- **Smarte enheter** - Bytt sømløst mellom Metrik (kg/cm) og Imperial (lb/in)
+
+### 📈 Innsikt og Trender
+
+- **Nå mot Trender** - Et "I dag"-øyeblikksbilde pluss en egen "Trender"-visning med grafer, Kroppskart og innsikt
+- **Presise trendgrafer** - Interaktive grafer med fokusert Y-akseskala, mållinjer og tilpassbare tidsperioder (inkludert 3-måneders visning)
+- **Symmetri og kroppsfremgang** - Sammenlign venstre og høyre side og følg endringer i kroppssammensetning over tid
+- **Vitenskapsbasert innsikt** - Kildeførte forklaringer på kroppsrekomposisjon, metabolske endringer og omkretstrender
+- **Loggserier** - Hold motivasjonen oppe med seriesporing og feiring av milepæler
+
+### 🎯 Målsetting
+
+- **Fleksible Mål** - Sett mål for vekt, fettprosent, midjemål eller enhver annen måling
+- **Milepæler og tempo** - Valgfrie tidsfrister med gjenværende tempo og feiring når du når målet
+
+### 📸 Fremgangsbilder (Fotos)
+
+- **Beskyttet med Face ID** - Bilder forblir private med biometrisk autentisering
+- **Poseringsbevisst** - Organiser etter forside, bakside, venstre side og høyre side
+- **Før og etter** - Visuell fremgang side om side med målingene dine
+- **iCloud-synkronisering** - Bilder synkroniseres trygt på tvers av enhetene dine via CloudKit
+
+### 💊 Kosttilskuddssporing
+
+- **Egne kosttilskudd** - Opprett dine egne (protein, kreatin, vitaminer) med standarddoser
+- **Tidspunktstips** - Angi når hvert kosttilskudd skal tas (morgen, før trening, etter trening, før leggetid m.m.)
+- **Fleksible planer** - Daglig, bestemte dager, hver N-te dag, sykluser eller pause til en valgt dato
+- **Ett-trykks logging** - Hurtiglogg standarddoser eller legg inn egendefinerte mengder
+- **Smart status** - Se hva som skal tas i dag, allerede er tatt, ikke er planlagt eller er satt på pause
+- **Egne påminnelser per tilskudd** - Personlig varslingstidspunkt for hvert kosttilskudd
+- **Samlet historikk** - Målinger og kosttilskudd i én felles tidslinje
+
+### ❤️ Apple Health-integrasjon
+
+- **Toveissynkronisering** - Les fra og skriv til Apple Health automatisk
+- **Inkrementell autosynkronisering** - Bruker HealthKit-observatører og inkrementelle synkroniseringsvinduer (med forsinket oppstartssynk slik at appen åpner umiddelbart)
+- **Importer historikk** - Hent opptil 365 dager med vekt, fettprosent, fettfri masse og midjemål fra HealthKit ved behov
+- **Flere målinger** - Vekt, fettprosent, BMI, fettfri kroppsmasse, midjemål, basalforbrenning, skritt, oppmerksomme minutter
+
+### ☁️ iCloud-synkronisering
+
+- **Sømløst på tvers av enheter** - Målinger, Mål, Treningsøkter, vaner og fremgangsbilder synkroniseres via CloudKit
+- **Synkroniseringsoversikt** - Se synkroniseringsstatus, tidspunkt for siste synk og tving synkronisering ved behov
+- **Dedupliseringsverktøy** - Bakgrunnsvedlikehold som holder synkroniserte oppføringer ryddige
+
+### 🔔 Smarte påminnelser
+
+- **Daglig veiing** - Vennlig påminnelse om å gå på vekten hver morgen
+- **Ukentlig innsjekk** - Påminnelse om fullstendig logging av kroppssammensetning
+- **Månedlig fremgangsbilde** - Ikke glem å dokumentere den visuelle fremgangen din
+- **Vanepåminnelser** - Egne påminnelser per vane med valgfrie tidspunkter
+- **Solkrempåminnelse** - Koblet til værforholdene
+
+### 🧭 Fem tydelige faner
+
+**I dag** (daglig innsjekk og Body Score) · **Trender** (grafer, Kroppskart og innsikt) · **Logg** (samlet oversikt for Treningsøkter, målinger, vaner og kosttilskudd) · **Fotos** (visuell fremgang) · **Mål** (mål og milepæler)
+
+### 🌍 Lokalisering
+
+- **11 språk** - Engelsk, tysk, spansk, fransk, italiensk, japansk, koreansk, norsk, portugisisk (brasiliansk), svensk og kinesisk (forenklet)
+
+## Skjermbilder
+
+<table>
+<tr>
+<td width="33%" align="center">
+
+### Direkte Treningsøkter og supersett
+<img src="docs/assets/gallery/01-workout.png" alt="Mindful Body direkte treningsøkt med supersett og illustrerte øvelser" width="240"/>
+
+</td>
+<td width="33%" align="center">
+
+### I dag og Body Score
+<img src="docs/assets/gallery/02-today.png" alt="Mindful Body I dag-fanen med Body Score og daglig innsjekk" width="240"/>
+
+</td>
+<td width="33%" align="center">
+
+### Kroppskart med 13 soner
+<img src="docs/assets/gallery/03-bodymap.png" alt="Mindful Body interaktivt Kroppskart med 13 soner og Symmetri" width="240"/>
+
+</td>
+</tr>
+<tr>
+<td width="33%" align="center">
+
+### Rask Logg-oversikt
+<img src="docs/assets/gallery/04-log.png" alt="Mindful Body samlet Logg-visning for treningsøkter, målinger, vaner og kosttilskudd" width="240"/>
+
+</td>
+<td width="33%" align="center">
+
+### Trender og innsikt
+<img src="docs/assets/gallery/05-trends.png" alt="Mindful Body Trender-grafer med mållinjer og innsikt i kroppssammensetning" width="240"/>
+
+</td>
+<td width="33%" align="center">
+
+### Mål og milepæler
+<img src="docs/assets/gallery/06-goals.png" alt="Mindful Body Mål med milepæler og gjenværende tempo" width="240"/>
+
+</td>
+</tr>
+</table>
+
+## Personvern
+
+Mindful Body tar personvernet ditt på alvor:
+
+- **Ingen lagring i kamerarullen** - Fremgangsbilder ligger i appens private beholder, aldri i bildebiblioteket ditt
+- **Face ID-beskyttelse** - Fremgangsbilder kan låses bak biometrisk autentisering
+- **Behandling på enheten** - Alle beregninger for Body Score, muskelkart og trender skjer lokalt
+- **Ingen analyse, ingen sporing, ingen reklame** - Null tredjeparts-SDK-er
+- **iCloud-kryptering** - Synkroniserte data er kryptert under overføring og ved lagring
+- **Dine data er dine** - Full støtte for dataeksport
+
+## Tilbakemelding og støtte
+
+Hjelp oss å gjøre Mindful Body enda bedre:
+
+- **Rapporter en feil:** [Åpne en feilrapport](https://github.com/aloth/mindful-body/issues/new?template=bug_report.yml)
+- **Foreslå en funksjon:** [Send et funksjonsforslag](https://github.com/aloth/mindful-body/issues/new?template=feature_request.yml)
+- **E-poststøtte:** [support@alexloth.com](mailto:support@alexloth.com)
+
+## Relaterte prosjekter
+
+- [**Mindful Coffee**](https://github.com/aloth/mindful-coffee) - Smart koffeinsporing med søvnprediksjon og modellering av kortisolrytme
+- [**Trackless Links**](https://github.com/aloth/trackless-links) - Safari-utvidelse som fjerner sporingsparametere fra nettadresser
+
+## Lisens
+
+Dette repositoriet inneholder dokumentasjon, ressurser og støttefiler for Mindful Body.
+Appens kildekode er proprietær. © 2026 Alexander Loth. Alle rettigheter forbeholdt.
+
+---
+
+<p align="center">
+  <a href="https://apps.apple.com/app/id6760477510">
+    <img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg" alt="Last ned Mindful Body trenings-, vane- og kroppssammensetningsapp på App Store" height="50">
+  </a>
+</p>

@@ -1,11 +1,11 @@
-🇺🇸 [English](FAQ.md) | 🇩🇪 **Deutsch** | 🇪🇸 [Español](FAQ_es.md) | 🇫🇷 [Français](FAQ_fr.md) | 🇯🇵 [日本語](FAQ_ja.md) | 🇨🇳 [中文](FAQ_zh-Hans.md)
+🇺🇸 [English](FAQ.md) | 🇩🇪 **Deutsch** | 🇪🇸 [Español](FAQ_es.md) | 🇫🇷 [Français](FAQ_fr.md) | 🇮🇹 [Italiano](FAQ_it.md) | 🇯🇵 [日本語](FAQ_ja.md) | 🇰🇷 [한국어](FAQ_ko.md) | 🇳🇴 [Norsk](FAQ_nb.md) | 🇧🇷 [Português](FAQ_pt-BR.md) | 🇸🇪 [Svenska](FAQ_sv.md) | 🇨🇳 [中文](FAQ_zh-Hans.md)
 
 # Häufig gestellte Fragen
 
 ## Allgemein
 
 ### Was ist Mindful Body?
-Mindful Body ist eine iOS-App, die Workout-Tracker, Gewohnheits-Tracker und Körperzusammensetzungs-Tracker in einem datenschutzorientierten Paket vereint. Erstelle Routinen, verfolge tägliche Gewohnheiten, erfasse Messungen und beobachte, wie eine einzige Zahl, dein Body Score, alles zusammenführt.
+Mindful Body ist eine iOS-App, die Workout-Tracker, Gewohnheits-Tracker und Körperzusammensetzungs-Tracker in einem datenschutzorientierten Paket vereint. Erstelle Routinen aus 128 illustrierten Übungen, verfolge tägliche Gewohnheiten, erfasse Messungen auf einer interaktiven Körperkarte und beobachte, wie eine einzige Zahl, dein Body Score, alles zusammenführt.
 
 ### Ist Mindful Body kostenlos?
 Mindful Body bietet eine 7-tägige kostenlose Testphase. Danach kannst du mit einem Monats- oder Jahresabo weitermachen oder einen einmaligen Lifetime-Kauf tätigen.
@@ -14,37 +14,43 @@ Mindful Body bietet eine 7-tägige kostenlose Testphase. Danach kannst du mit ei
 Mindful Body läuft auf iPhone, iPad und modernen Macs (per iPad-Kompatibilität) mit iOS 17 oder neuer.
 
 ### Welche Sprachen unterstützt die App?
-Mindful Body ist vollständig in 6 Sprachen lokalisiert: Englisch, Deutsch, Spanisch, Französisch, Japanisch und Chinesisch (Vereinfacht).
+Mindful Body ist vollständig in 11 Sprachen lokalisiert: Englisch, Deutsch, Spanisch, Französisch, Italienisch, Japanisch, Koreanisch, Norwegisch, Portugiesisch (Brasilien), Schwedisch und Chinesisch (Vereinfacht).
 
 ## Workouts
 
 ### Wie funktionieren Workouts in Mindful Body?
-Erstelle Routinen aus einer kuratierten Übungsbibliothek oder starte mit Studio-Vorlagen. Beim Training startest du eine Live-Session und hakst Sätze einzeln ab. Die App zeichnet jeden Arbeitssatz auf, sodass du eine echte Historie zum Lernen hast.
+Erstelle Routinen aus 128 illustrierten Übungen (mit Open-Exercise-Art-Vektorgrafiken und Muskel-Filter) oder starte mit Studio-Beispielplänen. Beim Training startest du eine Live-Session und hakst Sätze einzeln ab. Die App zeichnet jeden Arbeitssatz auf, sodass du eine echte Historie zum Lernen hast.
 
 Du kannst ein Workout auch anpassen, während es läuft. „Satz hinzufügen“ unter jeder Übung fügt einen Satz hinzu und zeigt deine Pausenzeit; halte den Knopf gedrückt, um stattdessen einen Drop Set anzulegen. „Übungen hinzufügen“ nach der letzten Übung ergänzt eine Übung nur für dieses Workout. Im „...“-Menü jeder Übungskarte findest du „Übung ersetzen“ und „Übung entfernen“; beides gilt nur für dieses Workout, deine Routine bleibt unverändert. Beim Ersetzen bleiben bereits erledigte Sätze bei der alten Übung in deinem Verlauf; „Übung entfernen“ fragt vorher nach, wenn du schon Sätze eingetragen hast.
 
 ### Wie funktionieren Supersets?
 Ein Superset fasst Übungen zusammen, die du direkt nacheinander trainierst: ein Paar, ein Triset oder bis zu vier Übungen. Tippe während eines Workouts auf „...“ an einer Übungskarte, wähle „Superset erstellen...“ und markiere zwei oder mehr Übungen. Im Routinen-Editor findest du dieselbe Option im „...“-Menü jeder Übung, und das Superset wird mit der Routine gespeichert; ein während des Workouts erstelltes Superset gilt nur für dieses Workout. Gruppierte Übungen stehen nebeneinander unter einem gemeinsamen farbigen Balken mit der Überschrift „Superset“ und der Anzahl der Runden. Deine Sätze wechseln sich ab (A1, B1, A2, B2), ohne Pause dazwischen und mit einer Pause nach jeder Runde, und der Pausentimer nennt die nächste Übung. Hat eine Übung mehr Sätze, geht sie allein weiter, sobald die anderen fertig sind. Trainieren die gruppierten Übungen dieselbe Muskelgruppe, erinnert ein kurzer Hinweis daran, dass weniger Wiederholungen normal sind. „Aus Superset entfernen“ nimmt eine Übung wieder aus der Gruppe.
 
+### Wie funktionieren Zeitsätze und Cardio-Dauern?
+Im Routinen-Editor kannst du jede Übung von „Wdh.“ auf „Zeit“ umstellen und eine Zieldauer von 5 Sekunden bis 60 Minuten wählen. Isometrische Halteübungen (wie Planks und Wall Sits) sowie Cardio-Geräte stehen automatisch auf Zeit (10 Minuten für Cardio). Tippe während eines Workouts auf den Halte-Timer, um den Countdown zu starten, oder bearbeite die erfasste Zeit direkt. Zeitsätze bleiben getrennt von Gewichts-Volumen-Statistiken und sind in JSON-, CSV- und PDF-Exporten enthalten.
+
+### Wie funktionieren die 7-Tage-Muskelkarte und die Körperkarte?
+In Workouts hebt die „7-Tage-Muskelkarte“ hervor, welche Muskelgruppen du in der letzten Woche trainiert hast, basierend auf effektiven Arbeitssätzen (1,0x für primäre Muskeln, 0,5x für sekundäre Muskeln), und nach Abschluss eines Workouts erhältst du eine Muskelzusammenfassung für Vorder- und Rückseite. In Trends führt die interaktive 13-Zonen-„Körperkarte“ Muskelaktivität, Umfangsmessungen und Links/Rechts-„Symmetrie“-Vergleiche zusammen.
+
 ### Kann ich Notizen zu einer Übung hinzufügen?
 Ja. Das „...“-Menü jeder Übungskarte bietet zwei Arten von Notizen. „Notiz hinzufügen“ gilt nur für dieses Workout. „Fixierte Notiz hinzufügen“ bleibt bei der Übung und erscheint jedes Mal, wenn sie drankommt, praktisch für deine Sitzeinstellung oder einen Technik-Hinweis.
 
-### Was ist „smarte Progression"?
+### Was ist „smarte Progression“?
 Nach jeder Session schaut Mindful Body auf deine letzte Leistung und schlägt den nächsten Sprung vor. Das Inkrement ist geräte-bewusst: Langhantel, Maschine und Kabel bewegen sich in 2,5-kg-Schritten; Kurzhantel und Kettlebell in 1,0 kg; Eigengewicht und Cardio ändern kein Gewicht. Die Regel: Wenn jeder Top-Satz deine obere Wiederholungszahl getroffen hat, hochgehen. Wenn jeder Top-Satz die untere getroffen hat, halten. Sonst um einen Schritt deloaden.
 
 ### Kann ich sehen, wie sich mein Training auf die Körperzusammensetzung auswirkt?
 Ja. Der Trends-Tab zeigt Lean-Mass-Cross-Insights, die mit deinem Trainingsvolumen verknüpft sind, sodass du sehen kannst, wie sich die Arbeit am Körper niederschlägt, nicht nur an der Hantel.
 
 ### Unterstützt Mindful Body imperiale Einheiten beim Training?
-Ja. Schalte in den Einstellungen zwischen metrisch und imperial um, und Gewichte, Satz-Eingabe, Last-Session-Hinweise und Volumen-Badges schalten mit. Die Speicherung bleibt im Hintergrund in kg, sodass deine Historie konsistent bleibt, falls du wieder zurückwechselst.
+Ja. Schalte in den Einstellungen auf „Metrisch“ oder „Imperial“ um, und Gewichte, Satz-Eingabe, Progressions- und Drop-Set-Hinweise, Scheibenrechner und Volumen-Badges wechseln alle auf lb mit sauberer 0,5-lb-Rundung. Die Speicherung bleibt im Hintergrund in kg, sodass deine Historie konsistent bleibt, falls du wieder zurückwechselst.
 
 ## Gewohnheiten & Streaks
 
 ### Wie funktionieren Gewohnheiten?
-Gewohnheiten gibt es in drei Modi: Vermeiden (z. B. „Kein Alkohol"), Tun (z. B. „Tägliche Spaziergang") und Messen (z. B. „10.000 Schritte"). Wähle aus kuratierten Vorlagen in den Kategorien Ernährung, Erholung, Bewegung, Mindset und Substanzen oder erstelle deine eigenen.
+Gewohnheiten gibt es in drei Modi: Vermeiden (z. B. „Kein Alkohol“), Tun (z. B. „Täglicher Spaziergang“) und Messen (z. B. „10.000 Schritte“). Wähle aus kuratierten Vorlagen in den Kategorien Ernährung, Erholung, Bewegung, Mindset und Substanzen oder erstelle deine eigenen.
 
 ### Wie werden Streaks gezählt?
-Jede Gewohnheit hat einen Streak, der Konsistenz belohnt. Ausrutscher bestrafen dich nicht für immer, der Streak setzt sich einfach zurück und du fängst neu an.
+Jede Gewohnheit hat einen Streak, der Beständigkeit belohnt. Ausrutscher bestrafen dich nicht für immer, der Streak setzt sich einfach zurück und du fängst neu an.
 
 ### Können Gewohnheiten aus Apple Health lesen?
 Ja. Die HealthKit-Brücke kann Schritte, Achtsamkeitsminuten, Sonnenschutz und andere unterstützte Messgrößen übernehmen, sodass passende Gewohnheiten automatisch aktualisiert werden.
@@ -55,16 +61,16 @@ Ja. Die HealthKit-Brücke kann Schritte, Achtsamkeitsminuten, Sonnenschutz und a
 Der Body Score ist eine einzige Zahl von 0 bis 100, die Körperfettanteil (40 %), Taille-zu-Größe (30 %) und Lean-Mass-Index (20 %) kombiniert. Wenn Körperfett fehlt, springt BMI ein (30 %). Ein 30-Tage-Trend-Bonus trägt bis zu 10 % bei.
 
 ### Ist der Body Score alters- und geschlechtsabhängig?
-Ja. Der Score ist nach Gallagher (2000) und AHA-Referenzen kalibriert und passt sich an Alter (18–39 Baseline; 40–59 +1 Prozentpunkt Ideal / +2 akzeptable Obergrenze; 60+ +3/+4) und biologisches Geschlecht an.
+Ja. Der Score ist nach Gallagher (2000) und AHA-Referenzen kalibriert und passt sich an Alter (18-39 Baseline; 40-59 +1 Prozentpunkt Ideal / +2 akzeptable Obergrenze; 60+ +3/+4) und biologisches Geschlecht an.
 
 ### Warum ist mein Score nicht niedriger, wenn Daten fehlen?
 Absicht. Fehlende Komponenten reduzieren den Nenner, statt den Score auf null zu setzen. Du wirst nicht bestraft, weil du noch keine Körperfettwaage hast.
 
-### Was bedeuten die Tier-Stufen?
+### Was bedeuten die Stufen?
 - 85+ Athletisch
-- 70–84 Gesund
-- 55–69 Durchschnittlich
-- 40–54 Beobachten
+- 70-84 Gesund
+- 55-69 Durchschnittlich
+- 40-54 Beobachten
 - < 40 Risiko
 
 Die Bezeichnungen sind ehrlich, nicht schmeichelnd. Sie sollen helfen, nicht verkaufen.
@@ -72,24 +78,24 @@ Die Bezeichnungen sind ehrlich, nicht schmeichelnd. Sie sollen helfen, nicht ver
 ## Tracking
 
 ### Welche Messgrößen kann ich verfolgen?
-- Gewicht (kg oder lbs)
+- Gewicht (kg oder lb)
 - Körperfettanteil
 - Muskelmasse-Prozent
 - Viszerales Fett-Level
 - Grundumsatz (BMR)
 - BMI (automatisch berechnet)
-- Körpermaße: Brust, Taille, Hüfte, Hals, Arme, Oberschenkel
+- Umfänge: Schultern, Brust, Taille, Hüfte, Hals, Arme, Unterarme, Oberschenkel, Waden
 
 ### Brauche ich eine smarte Waage?
 Nein. Du kannst alle Messungen manuell eingeben. Wenn du eine smarte Waage nutzt, die in Apple Health schreibt, importiert Mindful Body automatisch.
 
 ### Kann ich meine bestehenden Gewichtsdaten importieren?
-Ja. Mindful Body importiert mit einem Tipp bis zu 365 Tage Gewicht, Körperfett, Lean Mass und Taillen-Verlauf aus Apple Health.
+Ja. Mindful Body importiert mit einem Tipp in den Einstellungen bis zu 365 Tage Gewicht, Körperfett, Lean Mass und Taillen-Verlauf aus Apple Health.
 
 ## Supplements
 
 ### Wie tracke ich Supplements?
-Geh zum Supplements-Bereich, erstelle eigene (Protein, Kreatin, Vitamine) mit Standarddosis. Erfasse Einnahme mit einem Tipp oder gib eine eigene Menge ein.
+Geh zum Supplements-Bereich, erstelle eigene (Protein, Kreatin, Vitamine) mit Standarddosis. Erfasse Einnahmen mit einem Tipp oder gib eine eigene Menge ein.
 
 ### Kann ich mehrere Dosen pro Tag erfassen?
 Ja. Das Dashboard zeigt deine Gesamteinnahme pro Supplement.
@@ -98,7 +104,7 @@ Ja. Das Dashboard zeigt deine Gesamteinnahme pro Supplement.
 Ja. Supplement-Logs synchronisieren nahtlos per CloudKit, genauso wie Messungen, Workouts, Gewohnheiten und Ziele.
 
 ### Kann ich festlegen, wann ich jedes Supplement nehme?
-Ja. Füge Timing-Hinweise hinzu wie „morgens", „vor dem Training", „nach dem Training" oder „vor dem Schlafen". Mehrere Zeitpunkte sind erlaubt und du kannst eigene Einträge hinzufügen.
+Ja. Füge Timing-Hinweise hinzu wie „morgens“, „vor dem Workout“, „nach dem Workout“ oder „vor dem Schlafen“. Mehrere Zeitpunkte sind erlaubt und du kannst eigene Einträge hinzufügen.
 
 ### Kann ich Supplement-Pläne erstellen?
 Ja. Täglich, bestimmte Tage, alle N Tage oder Zyklen wie X Tage an / Y Tage aus. Du kannst ein Supplement auch bis zu einem gewählten Datum pausieren. Die App zeigt, ob etwas heute fällig, bereits genommen, nicht geplant oder pausiert ist.
@@ -114,7 +120,7 @@ Ja. Mit aktiviertem iCloud-Sync werden Fortschrittsfotos sicher per CloudKit als
 ## iCloud-Sync
 
 ### Was wird per iCloud synchronisiert?
-Messungen, Ziele, Workouts, Gewohnheiten, Supplement-Logs und Fortschrittsfotos synchronisieren per CloudKit über iPhone, iPad und moderne Macs (per iPad-Kompatibilität).
+Messungen, Ziele, Workouts, Gewohnheiten, Supplement-Logs und Fortschrittsfotos synchronisieren alle per CloudKit über iPhone, iPad und moderne Macs (per iPad-Kompatibilität).
 
 ### Was bleibt auf meinem Gerät?
 Einstellungen, Präferenzen, HealthKit-Daten und Abo-Status bleiben lokal.
@@ -130,27 +136,30 @@ Gewicht, Körperfettanteil, BMI, Lean Body Mass, Taillenumfang, Schritte und Ach
 ### Welche Daten schreibt Mindful Body in Apple Health?
 Gewicht, Körperfett, BMI, Lean Body Mass, Taillenumfang und Grundumsatz. Du kannst dies pro Messung umschalten.
 
+### Wie funktioniert der automatische Apple-Health-Sync beim Start?
+Der automatische Sync nutzt HealthKit-Observer und holt nur Änderungen seit deinem letzten Sync ab (mit einem kurzen Puffer, begrenzt auf 90 Tage), gestaffelt nach dem ersten Frame, damit die App flüssig öffnet. Der vollständige 365-Tage-Import läuft nur, wenn du ihn in den Einstellungen manuell anstößt.
+
 ## Fortgeschrittenes Training
 
 ### Was sind Drop Sets und wie nutzt Mindful Body sie?
-Ein Drop Set bedeutet: letzten Arbeitssatz beenden, Gewicht sofort um ca. 20 % reduzieren und ohne Pause bis kurz vor Muskelversagen weitertrainieren. Das ist ein bewährter Plateau-Brecher für Hypertrophie. Mindful Body erkennt, wenn eine Übung stagniert (gleiches Gewicht über mehrere Sessions) und schlägt dir einen Drop Set mit dem exakt berechneten Gewicht vor — direkt im Workout. Tippe auf den Vorschlag und der Drop Set wird automatisch hinzugefügt. Du kannst Drop Sets auch dauerhaft pro Übung in deiner Routine konfigurieren.
+Ein Drop Set bedeutet: letzten Arbeitssatz beenden, Gewicht sofort um ca. 20 % reduzieren und ohne Pause bis kurz vor Muskelversagen weitertrainieren. Das ist ein bewährter Plateau-Brecher für Hypertrophie. Mindful Body erkennt, wenn eine Übung stagniert (gleiches Gewicht über mehrere Sessions) und schlägt dir einen Drop Set mit dem exakt berechneten Gewicht vor - direkt in deiner Live-Workout-Session. Tippe auf den Vorschlag-Chip und der Drop Set wird automatisch hinzugefügt. Du kannst Drop Sets auch dauerhaft pro Übung in deinen Routinen-Einstellungen konfigurieren.
 
 ### Was ist RIR und warum ist es wichtig?
-RIR steht für Reps in Reserve — wie viele Wiederholungen du nach einem Satz noch schaffen könntest. RIR 2 bedeutet: du hast mit 2 Wiederholungen Reserve aufgehört. Niedrigerer RIR = höhere Intensität = mehr Wachstumsreiz. Mindful Body lässt dich pro Übung ein Ziel-RIR festlegen (automatisch vorgeschlagen je nach Bewegungstyp) und zeigt es als farbcodiertes Badge im Workout: Grün für komfortable Reserve, Gelb für moderat, Rot für maximale Anstrengung.
+RIR steht für Reps in Reserve - wie viele Wiederholungen du nach einem Satz noch schaffen könntest. RIR 2 bedeutet: Du hast mit zwei Wiederholungen Reserve aufgehört. Niedrigerer RIR bedeutet höhere Intensität und mehr Wachstumsreiz. Mindful Body lässt dich pro Übung ein Ziel-RIR festlegen (automatisch vorgeschlagen je nach Bewegungstyp) und zeigt es als farbcodiertes Badge im Workout an, damit du immer weißt, wie hart du pushen solltest: Grün für komfortable Reserve, Gelb für moderat, Rot für maximale Anstrengung.
 
 ### Wie funktioniert die Stagnationserkennung?
-Mindful Body verfolgt dein höchstes Arbeitsgewicht pro Übung über Sessions hinweg. Wenn es erkennt, dass du mehrere Sessions hintereinander beim gleichen Gewicht geblieben bist, markiert es die Übung als stagnierend und schlägt einen Drop Set vor. Der Vorschlag erscheint als antippbarer lila Chip im Workout — tippe drauf und der Drop Set wird mit dem vorberechneten Gewicht hinzugefügt.
+Mindful Body verfolgt dein höchstes Arbeitsgewicht pro Übung über Sessions hinweg. Wenn es erkennt, dass du mehrere Sessions hintereinander beim gleichen Gewicht geblieben bist, markiert es die Übung als stagnierend und schlägt einen Drop Set vor, um das Plateau zu durchbrechen. Der Vorschlag erscheint als antippbarer lila Chip im Workout - tippe drauf und der Drop Set wird mit dem vorberechneten Gewicht hinzugefügt. Das funktioniert zusammen mit der smarten Progression (Steigern / Halten / Deload) und erscheint nur, wenn die Progressions-Engine bestätigt, dass du noch nicht bereit für mehr Gewicht bist.
 
 ### Was ist der Unterschied zwischen Bewegungstypen (Compound, Isolation, Isometrisch)?
-Compound-Übungen nutzen mehrere Gelenke (Kniebeugen, Bankdrücken, Rudern). Isolationsübungen zielen auf einen einzelnen Muskel (Bizeps-Curls, Beinstrecker). Isometrische Übungen halten eine Position ohne Bewegung (Planks, Wall Sits). Mindful Body nutzt diese Klassifizierung für passende Pausenzeiten, RIR-Ziele und Progressions-Schritte.
+Compound-Übungen nutzen mehrere Gelenke (Kniebeugen, Bankdrücken, Rudern). Isolationsübungen zielen auf einen einzelnen Muskel (Bizeps-Curls, Beinstrecker). Isometrische Übungen halten eine Position ohne Bewegung (Planks, Wall Sits). Mindful Body nutzt diese Klassifizierung für passende Pausenzeiten, RIR-Ziele und Progressions-Schritte. Du kannst den Bewegungstyp auch für eigene Übungen festlegen.
 
 ## Support
 
 ### Wie kontaktiere ich den Support?
-[Issue auf GitHub öffnen](https://github.com/aloth/mindful-body/issues/new/choose) oder die Kontakt-Option in den Einstellungen nutzen.
+[Issue auf GitHub öffnen](https://github.com/aloth/mindful-body/issues/new/choose), eine E-Mail an [support@alexloth.com](mailto:support@alexloth.com) schreiben oder die Kontakt-Option in den Einstellungen nutzen.
 
 ### Wie melde ich einen Bug?
-[Bug Report auf GitHub öffnen](https://github.com/aloth/mindful-body/issues/new?template=bug_report.yml). Du kannst auch die „Bug melden"-Option in den Einstellungen nutzen.
+[Bug Report auf GitHub öffnen](https://github.com/aloth/mindful-body/issues/new?template=bug_report.yml). Du kannst auch die Option „Bug melden“ in den Einstellungen nutzen.
 
 ### Wie schlage ich ein Feature vor?
 [Feature Request auf GitHub öffnen](https://github.com/aloth/mindful-body/issues/new?template=feature_request.yml). Wir lesen jeden Vorschlag!

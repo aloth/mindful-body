@@ -1,4 +1,4 @@
-🇺🇸 **English** | 🇩🇪 [Deutsch](README_de.md) | 🇪🇸 [Español](README_es.md) | 🇫🇷 [Français](README_fr.md) | 🇯🇵 [日本語](README_ja.md) | 🇨🇳 [中文](README_zh-Hans.md)
+🇺🇸 **English** | 🇩🇪 [Deutsch](README_de.md) | 🇪🇸 [Español](README_es.md) | 🇫🇷 [Français](README_fr.md) | 🇮🇹 [Italiano](README_it.md) | 🇯🇵 [日本語](README_ja.md) | 🇰🇷 [한국어](README_ko.md) | 🇳🇴 [Norsk](README_nb.md) | 🇧🇷 [Português](README_pt-BR.md) | 🇸🇪 [Svenska](README_sv.md) | 🇨🇳 [中文](README_zh-Hans.md)
 
 # <img src="docs/assets/app-icon.png" alt="" width="34" align="absmiddle"> Mindful Body - Workout Tracker, Habit Tracker & Body Composition App for iPhone, iPad & Mac
 
@@ -10,11 +10,13 @@
   <img src="docs/assets/hero-devices.png" alt="Mindful Body workout tracker, habit tracker and body composition app for iPhone with HealthKit and iCloud sync" width="760">
 </p>
 
-**Train. Track. Transform.** Build workout routines, run habits and streaks, log every measurement, and watch one number - your **Body Score** - capture how it all comes together.
+**Train. Track. Transform.** Build workout routines from 128 illustrated exercises, see trained muscles on an interactive 13-zone Body Map, build daily habits, log every measurement, and watch one number - your **Body Score** - capture how it all comes together.
 
-Mindful Body is the privacy-first workout tracker, habit tracker, and body composition app for iPhone, iPad, and Mac (via iPad compatibility). Full Apple Health integration, iCloud sync, and zero ads.
+Mindful Body is the privacy-first workout tracker, habit tracker, and body composition app for iPhone, iPad, and Mac (via iPad compatibility). Full Apple Health integration, private iCloud sync, and zero ads.
 
 **[Website](https://mindfulbody.alexloth.com/)** · **[Privacy Policy](https://mindfulbody.alexloth.com/privacy.html)** · Part of the **Mindful Apps** family, alongside [Mindful Coffee](https://github.com/aloth/mindful-coffee).
+
+- 📖 **FAQ:** **English** ([FAQ](FAQ.md)) | [Deutsch](FAQ_de.md) | [Español](FAQ_es.md) | [Français](FAQ_fr.md) | [Italiano](FAQ_it.md) | [日本語](FAQ_ja.md) | [한국어](FAQ_ko.md) | [Norsk](FAQ_nb.md) | [Português](FAQ_pt-BR.md) | [Svenska](FAQ_sv.md) | [中文](FAQ_zh-Hans.md)
 
 ## Why Mindful Body?
 
@@ -24,17 +26,18 @@ Most fitness apps make you choose: workout logger, habit tracker, or body-comp a
 
 ### 🏋️ Workouts That Grow With You
 
-- **Routines** - Build them from a curated exercise library or start from sample studio plans
-- **Live Sessions** - Run workouts and check off sets one by one
+- **128 Illustrated Exercises** - Build routines from a balanced library with Open-Exercise-Art vector illustrations, filter by muscle group, or start from sample studio plans
+- **7-Day Muscle Map & Post-Workout Summary** - Interactive front/back muscle heatmaps show your effective weekly volume across primary and secondary muscles
+- **Live Sessions** - Run workouts and check off sets one by one with a Live Activity rest timer
 - **Supersets** - Pair exercises or build trisets (up to four exercises) with "Create Superset..." in the "..." menu of an exercise card or in the routine builder. Your sets alternate between them, with one rest after each round, and the rest timer names the exercise that comes next.
+- **Timed Sets & Hold Timer** - Switch any exercise from Reps to Time (5 seconds up to 60 minutes) for planks, isometric holds, and cardio warm-ups or cool-downs
 - **Adjust While You Train** - "Add Set" sits under every exercise and shows your rest time; touch and hold it to add a drop set. Add exercises during a workout, or remove and replace an exercise for this workout only, without changing your routine.
 - **Notes** - "Add Note" keeps a note for this workout only. "Add Sticky Note" stays with the exercise and shows every time it comes up, perfect for a seat setting or a form cue.
-- **Smart Progression** - Equipment-aware suggestions based on your last performance (barbell, dumbbell, machine, cable, kettlebell, bodyweight)
-- **Drop Sets** - Stagnation detected? The app suggests a drop set with −20 % weight, right in your session. Tap to add.
+- **Smart Progression** - Equipment-aware suggestions based on your last performance (barbell, dumbbell, machine, cable, kettlebell, bodyweight), with clean 0.5 lb rounding in imperial mode
+- **Drop Sets** - Stagnation detected? The app suggests a drop set with -20 % weight, right in your session. Tap to add.
 - **RIR Badges** - Set target Reps in Reserve per exercise; a color-coded badge keeps intensity honest during your workout.
 - **Stagnation Detection** - Automatic plateau alerts when your top weight hasn't moved in multiple sessions.
-- **Volume Sparkline** - See training volume trends per exercise
-- **Lean-Mass Cross-Insights** - How your training tracks against body composition over time
+- **Volume Sparkline & Lean-Mass Cross-Insights** - See training volume trends per exercise and how your training tracks against body composition over time
 - **Metric or Imperial** - Switch any time, history stays consistent (storage in kg, display in your unit)
 
 ### 🔥 Habits & Streaks
@@ -53,27 +56,26 @@ Most fitness apps make you choose: workout logger, habit tracker, or body-comp a
 - **Honest Tier Feedback** - Athletic, healthy, average, watch, risk
 - **No Component Penalty** - Missing inputs reduce the denominator, not your score
 
-### 📊 Complete Body Tracking
+### 📊 Complete Body Tracking & Interactive Body Map
 
+- **Interactive 13-Zone Body Map** - Inspect muscle activity, circumferences, and left/right symmetry trends at a glance
 - **Weight & BMI** - Log weight with automatic BMI calculation based on your height
 - **Body Composition** - Track body fat percentage, muscle mass, visceral fat level, and basal metabolic rate
-- **Circumferences** - Chest, waist, hips, neck, arms, and thighs in one place
-- **Smart Units** - Seamlessly switch between metric (kg/cm) and imperial (lbs/in)
+- **Circumferences** - Shoulders, chest, waist, hips, neck, arms, forearms, thighs, and calves in one place
+- **Smart Units** - Seamlessly switch between metric (kg/cm) and imperial (lb/in)
 
 ### 📈 Insights & Trends
 
-- **Now vs. Trends** - A "Today" snapshot plus a separate "Trends" view for long-term movement
-- **Trend Charts** - Interactive charts for every metric with customizable time ranges
-- **Selectable KPI Chart** - Tap a stat card on Today to swap the chart instantly
+- **Now vs. Trends** - A "Today" check-in snapshot plus a dedicated "Trends" view with charts, Body Map, and insights
+- **Tight Trend Charts** - Interactive charts with focused Y-axis scaling, goal target lines, and customizable time ranges (including 3-month view)
+- **Symmetry & Body Progress** - Compare left and right limb measurements and review body composition shifts over time
 - **Science-Backed Insights** - Cited explanations for body recomposition, metabolic changes, and circumference trends
 - **Logging Streaks** - Stay motivated with streak tracking and milestone celebrations
-- **Goal-Aware Dashboard** - Cards turn green when you're on track toward your targets
 
 ### 🎯 Goal Setting
 
 - **Flexible Goals** - Set targets for weight, body fat, waist circumference, or any tracked metric
-- **Deadlines** - Optional deadline tracking to keep you accountable
-- **Achievement Tracking** - Celebrate when you hit your goals
+- **Milestones & Pace** - Optional deadlines with remaining pace and achievement celebrations
 
 ### 📸 Progress Photos
 
@@ -95,15 +97,15 @@ Most fitness apps make you choose: workout logger, habit tracker, or body-comp a
 ### ❤️ Apple Health Integration
 
 - **Two-Way Sync** - Read from and write to Apple Health automatically
-- **Auto-Sync** - Checks Apple Health every 30 seconds while the app is active
-- **Import History** - Pull up to 365 days of weight, body fat, lean mass, and waist data from HealthKit
+- **Incremental Auto-Sync** - Uses HealthKit observers and incremental sync windows (with staggered launch sync so startup stays instant)
+- **Import History** - Pull up to 365 days of weight, body fat, lean mass, and waist data from HealthKit on demand
 - **Multiple Metrics** - Weight, body fat, BMI, lean body mass, waist circumference, BMR, steps, mindful minutes
 
 ### ☁️ iCloud Sync
 
 - **Seamless Multi-Device** - Measurements, goals, workouts, habits, and progress photos sync via CloudKit
 - **Sync Status Dashboard** - See sync status, last sync time, and force sync on demand
-- **Deduplication Tool** - Built-in maintenance to clean up duplicate records
+- **Deduplication Tool** - Background maintenance to keep synced records clean
 
 ### 🔔 Smart Reminders
 
@@ -115,66 +117,52 @@ Most fitness apps make you choose: workout logger, habit tracker, or body-comp a
 
 ### 🧭 Five Clear Tabs
 
-**Today** (right-now snapshot) · **Trends** (over-time analysis) · **Log** (everything you can record) · **Photos** (visual progress) · **Goals** (targets and achievements)
+**Today** (daily check-in & Body Score) · **Trends** (charts, Body Map & insights) · **Log** (unified bento hub for workouts, measurements, habits & supplements) · **Photos** (visual progress) · **Goals** (targets and milestones)
 
 ### 🌍 Localization
 
-- **6 Languages** - English, German, Spanish, French, Japanese, Chinese (Simplified)
+- **11 Languages** - English, German, Spanish, French, Italian, Japanese, Korean, Norwegian, Portuguese (Brazilian), Swedish, and Chinese (Simplified)
 
 ## Screenshots
 
 <table>
 <tr>
-<td width="50%">
+<td width="33%" align="center">
 
-### Today: Your Right-Now Snapshot
-Body Score, key stats, today's supplements, caffeine, goals, and your last entry - at a glance.
-
-<img src="screenshots/mindful-body-dashboard-weight-body-fat-bmi-tracking.png" alt="Mindful Body Today tab with Body Score, weight, body fat and BMI tracking" width="400"/>
+### Live Workouts & Supersets
+<img src="docs/assets/gallery/01-workout.png" alt="Mindful Body live workout session with supersets and illustrated exercises" width="240"/>
 
 </td>
-<td width="50%">
+<td width="33%" align="center">
 
-### Beautiful in Dark Mode
-Designed for day and night with a stunning dark theme that's easy on the eyes.
-
-<img src="screenshots/mindful-body-dark-mode-dashboard-trend-charts.png" alt="Mindful Body in Dark Mode with trend charts and Body Score" width="400"/>
+### Today & Body Score
+<img src="docs/assets/gallery/02-today.png" alt="Mindful Body Today tab with Body Score and daily check-in" width="240"/>
 
 </td>
-</tr>
-<tr>
-<td width="50%">
+<td width="33%" align="center">
 
-### Trends: Over-Time Movement
-Composition Score sparkline plus seven trend cards - week, month, all-time. Cited insights tell you what's actually changing.
-
-<img src="screenshots/mindful-body-insights-body-composition-analysis.png" alt="Mindful Body Trends tab with body composition analysis, sparkline and logging streaks" width="400"/>
-
-</td>
-<td width="50%">
-
-### Log Everything
-Weight, body fat, muscle mass, BMR, visceral fat, circumferences, workouts, habits, supplements - one log hub.
-
-<img src="screenshots/mindful-body-log-weight-muscle-mass-circumferences.png" alt="Mindful Body Log hub for tracking weight, body composition, workouts and habits" width="400"/>
+### 13-Zone Body Map
+<img src="docs/assets/gallery/03-bodymap.png" alt="Mindful Body interactive 13-zone muscle Body Map and symmetry" width="240"/>
 
 </td>
 </tr>
 <tr>
-<td width="50%">
+<td width="33%" align="center">
 
-### Visual Progress
-Capture your transformation with Face ID-protected progress photos organized by pose.
-
-<img src="screenshots/mindful-body-progress-photos-face-id-protected.png" alt="Mindful Body progress photos with Face ID protection and pose categories" width="400"/>
+### Fast Log Hub
+<img src="docs/assets/gallery/04-log.png" alt="Mindful Body unified Log hub for workouts, measurements, habits, and supplements" width="240"/>
 
 </td>
-<td width="50%">
+<td width="33%" align="center">
 
-### Set Goals, Stay Motivated
-Track progress toward your targets with visual indicators and achievement celebrations.
+### Trends & Insights
+<img src="docs/assets/gallery/05-trends.png" alt="Mindful Body Trends charts with target lines and body composition insights" width="240"/>
 
-<img src="screenshots/mindful-body-goals-target-tracking-achievements.png" alt="Mindful Body Goals showing target tracking and achievements" width="400"/>
+</td>
+<td width="33%" align="center">
+
+### Goals & Milestones
+<img src="docs/assets/gallery/06-goals.png" alt="Mindful Body Goals with milestones and remaining pace" width="240"/>
 
 </td>
 </tr>
@@ -186,7 +174,7 @@ Mindful Body takes your privacy seriously:
 
 - **No camera roll access for saving** - Progress photos live in the app's private container, never in your photo library
 - **Face ID protection** - Progress photos can be locked behind biometric authentication
-- **On-device processing** - All Body Score and trend calculations happen locally
+- **On-device processing** - All Body Score, muscle map, and trend calculations happen locally
 - **No analytics, no tracking, no ads** - Zero third-party SDKs
 - **iCloud encryption** - Synced data is encrypted in transit and at rest
 - **Your data is yours** - Full data export capability

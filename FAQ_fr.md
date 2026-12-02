@@ -1,156 +1,165 @@
-🇺🇸 [English](FAQ.md) | 🇩🇪 [Deutsch](FAQ_de.md) | 🇪🇸 [Español](FAQ_es.md) | 🇫🇷 **Français** | 🇯🇵 [日本語](FAQ_ja.md) | 🇨🇳 [中文](FAQ_zh-Hans.md)
+🇺🇸 [English](FAQ.md) | 🇩🇪 [Deutsch](FAQ_de.md) | 🇪🇸 [Español](FAQ_es.md) | 🇫🇷 **Français** | 🇮🇹 [Italiano](FAQ_it.md) | 🇯🇵 [日本語](FAQ_ja.md) | 🇰🇷 [한국어](FAQ_ko.md) | 🇳🇴 [Norsk](FAQ_nb.md) | 🇧🇷 [Português](FAQ_pt-BR.md) | 🇸🇪 [Svenska](FAQ_sv.md) | 🇨🇳 [中文](FAQ_zh-Hans.md)
 
 # Foire aux questions
 
 ## Général
 
 ### Qu'est-ce que Mindful Body ?
-Mindful Body est une application iOS qui combine un tracker d'entraînement, un tracker d'habitudes et un tracker de composition corporelle dans un seul package axé sur la confidentialité. Crée des routines, suis tes habitudes quotidiennes, enregistre tes mesures et observe comment un seul nombre, ton Body Score, capture le tout.
+Mindful Body est une application iOS qui combine suivi d'entraînement, suivi d'habitudes et suivi de la composition corporelle dans un seul ensemble respectueux de la confidentialité. Crée des routines à partir de 128 exercices illustrés, suis tes habitudes quotidiennes, enregistre tes mesures sur une Carte corporelle interactive et observe un seul chiffre, ton Body Score, résumer l'ensemble de ta progression.
 
 ### Mindful Body est-elle gratuite ?
 Mindful Body propose un essai gratuit de 7 jours. Ensuite, tu peux continuer avec un abonnement mensuel ou annuel, ou avec un achat unique à vie.
 
-### Quels appareils sont compatibles ?
-Mindful Body fonctionne sur iPhone, iPad et Macs récents (via la compatibilité iPad) avec iOS 17 ou plus.
+### Quels appareils sont compatibles avec Mindful Body ?
+Mindful Body fonctionne sur iPhone, iPad et les Mac récents (via la compatibilité iPad) avec iOS 17 ou une version ultérieure.
 
-### Quelles langues l'app prend-elle en charge ?
-Mindful Body est entièrement localisée en 6 langues : anglais, allemand, espagnol, français, japonais et chinois (simplifié).
+### Quelles langues l'application prend-elle en charge ?
+Mindful Body est entièrement localisée en 11 langues : anglais, allemand, espagnol, français, italien, japonais, coréen, norvégien, portugais (Brésil), suédois et chinois (simplifié).
 
 ## Entraînements
 
 ### Comment fonctionnent les entraînements dans Mindful Body ?
-Crée des routines depuis une bibliothèque d'exercices ou pars de plans de studio. Quand tu t'entraînes, lance une session live et coche les séries une par une. L'app enregistre chaque série de travail pour que tu disposes d'un vrai historique.
+Crée des routines à partir de 128 exercices illustrés (avec illustrations vectorielles Open-Exercise-Art et filtrage par groupe musculaire) ou démarre avec des plans de studio prêts à l'emploi. Quand tu t'entraînes, lance une séance en direct et coche tes séries une par une. L'application enregistre chaque série de travail afin que tu disposes d'un véritable historique pour progresser.
 
-Tu peux aussi ajuster une séance pendant qu'elle tourne. « Ajouter une série », sous chaque exercice, ajoute une série et affiche ton temps de repos ; maintiens le bouton pour ajouter un Drop Set à la place. « Ajouter des exercices », après le dernier exercice, ajoute un exercice à cette séance uniquement. Le menu « ... » de chaque carte d'exercice propose « Remplacer l'exercice » et « Retirer l'exercice », qui ne modifient que cette séance et laissent ta routine telle quelle. Quand tu remplaces un exercice, les séries déjà terminées restent avec l'ancien exercice dans ton historique ; « Retirer l'exercice » demande d'abord confirmation si tu as déjà enregistré des séries.
+Tu peux aussi ajuster un entraînement en cours de séance. « Ajouter une série » sous chaque exercice ajoute une série et affiche ton temps de repos ; maintiens le bouton pour ajouter un drop set à la place. « Ajouter des exercices » après le dernier exercice ajoute un exercice pour cet entraînement uniquement. Le menu « ... » sur chaque carte d'exercice propose « Remplacer l'exercice » et « Retirer l'exercice », qui modifient uniquement cette séance sans toucher à ta routine. Lorsque tu remplaces un exercice, les séries déjà terminées restent enregistrées sous l'ancien exercice dans ton historique ; « Retirer l'exercice » demande confirmation si tu as déjà validé des séries.
 
 ### Comment fonctionnent les supersets ?
-Un superset regroupe des exercices que tu enchaînes : une paire, un triset ou jusqu'à quatre exercices. Pendant une séance, touche « ... » sur une carte d'exercice, choisis « Créer un superset... » et sélectionne deux exercices ou plus. Dans l'éditeur de routine, la même option se trouve dans le menu « ... » de chaque exercice, et le superset est enregistré avec la routine ; un superset créé pendant une séance ne s'applique qu'à cette séance. Les exercices regroupés se suivent sous une barre de couleur commune avec l'en-tête « Superset » et le nombre de tours. Tes séries alternent entre les exercices (A1, B1, A2, B2), sans repos entre eux et avec un repos après chaque tour, et le minuteur de repos indique l'exercice suivant. Si un exercice a plus de séries, il continue seul une fois les autres terminés. Quand les exercices regroupés sollicitent le même groupe musculaire, un court message rappelle que moins de répétitions, c'est normal. « Retirer du superset » sort un exercice du groupe.
+Un superset regroupe des exercices que tu enchaînes sans pause : une paire, un triset ou jusqu'à quatre exercices. Pendant un entraînement, touche « ... » sur une carte d'exercice, choisis « Créer un superset... » et sélectionne deux exercices ou plus. Dans l'éditeur de routine, la même option se trouve dans le menu « ... » de chaque exercice, et le superset est enregistré avec la routine ; un superset créé pendant un entraînement ne s'applique qu'à cette séance. Les exercices groupés apparaissent côte à côte sous une même barre colorée avec un en-tête « Superset » et le nombre de tours. Tes séries alternent entre les exercices (A1, B1, A2, B2) sans repos entre eux et avec un seul repos après chaque tour, et le minuteur de repos indique l'exercice suivant. Si un exercice comporte plus de séries, il se poursuit seul une fois les autres terminés. Lorsque les exercices groupés sollicitent le même groupe musculaire, une courte indication rappelle qu'un nombre réduit de répétitions est normal. « Retirer du superset » sort un exercice du groupe.
+
+### Comment fonctionnent les séries chronométrées et les durées cardio ?
+Dans l'éditeur de routine, passe n'importe quel exercice de « Reps » à « Durée » et choisis une durée cible entre 5 secondes et 60 minutes. Les exercices isométriques (comme le gainage et la chaise) ainsi que les appareils cardio passent automatiquement en Durée par défaut (10 minutes pour le cardio). Pendant un entraînement, touche le minuteur de maintien pour lancer le compte à rebours ou modifie directement la durée enregistrée. Les séries chronométrées restent séparées des statistiques de volume soulevé et sont incluses dans les exports JSON, CSV et PDF.
+
+### Comment fonctionnent la Carte musculaire 7 jours et la Carte corporelle ?
+Dans Entraînements, la « Carte musculaire 7 jours » met en évidence les groupes musculaires sollicités au cours de la semaine écoulée grâce aux séries de travail effectives (1,0x pour les muscles principaux, 0,5x pour les muscles secondaires), et tu obtiens un résumé musculaire avant/arrière à la fin d'une séance. Dans Tendances, la « Carte corporelle » interactive à 13 zones rassemble l'activité musculaire, les mensurations et les comparaisons de « Symétrie » gauche/droite.
 
 ### Puis-je ajouter des notes à un exercice ?
-Oui. Le menu « ... » de chaque carte d'exercice propose deux types de notes. « Ajouter une note » garde une note pour cette séance uniquement. « Ajouter une note épinglée » reste attachée à l'exercice et s'affiche chaque fois qu'il revient, pratique pour un réglage de siège ou un conseil technique.
+Oui. Le menu « ... » sur chaque carte d'exercice propose deux types de notes. « Ajouter une note » conserve une note pour cet entraînement uniquement. « Ajouter une note épinglée » reste attachée à l'exercice et s'affiche à chaque séance, ce qui est pratique pour un réglage de siège ou un repère technique.
 
-### C'est quoi la « progression intelligente » ?
-Après chaque session, Mindful Body regarde ta dernière performance et propose le prochain palier. L'incrément dépend de l'équipement : barre, machine et poulie avancent par 2,5 kg ; haltères et kettlebell par 1,0 kg ; poids du corps et cardio ne changent pas. La règle : si chaque série top a atteint la rep haute, on monte. Si chaque série top a touché la rep basse, on garde. Sinon, on déloade d'un cran.
+### Qu'est-ce que la « progression intelligente » ?
+Après chaque séance, Mindful Body analyse ta dernière performance et suggère la prochaine charge. L'incrément s'adapte à l'équipement : barre, machine et poulie progressent par paliers de 2,5 kg ; haltères et kettlebell par 1,0 kg ; le poids du corps et le cardio ne changent pas de charge. La règle : si toutes les séries principales atteignent la borne haute de répétitions, tu augmentes. Si toutes atteignent la borne basse, tu maintiens. Sinon, tu réduis d'un palier.
 
-### Puis-je voir comment mon entraînement affecte ma compo corporelle ?
-Oui. L'onglet Tendances affiche des cross-insights de masse maigre liés à ton volume d'entraînement, pour voir comment le travail se traduit sur le corps, pas seulement sur la barre.
+### Puis-je voir l'impact de mon entraînement sur ma composition corporelle ?
+Oui. L'onglet Tendances affiche des analyses croisées de masse maigre reliées à ton volume d'entraînement afin que tu voies comment tes efforts se traduisent sur ton corps, pas seulement sur la barre.
 
-### Mindful Body gère-t-elle les unités impériales en entraînement ?
-Oui. Bascule Métrique ou Impérial dans Réglages et les poids, la saisie des séries, les indications de la dernière session et les badges de volume basculent. Le stockage reste en kg en arrière-plan, ton historique reste cohérent si tu reviens en arrière.
+### Mindful Body prend-elle en charge les unités impériales pour les entraînements ?
+Oui. Bascule entre « Métrique » et « Impérial » dans Réglages pour que les charges, la saisie des séries, les suggestions de progression et de drop set, le calculateur de disques et les badges de volume passent en lb avec un arrondi propre à 0,5 lb. Le stockage reste en kg en arrière-plan afin que ton historique demeure cohérent si tu changes d'unité plus tard.
 
 ## Habitudes et séries
 
 ### Comment fonctionnent les habitudes ?
-Les habitudes ont trois modes : Éviter (par ex. « Pas d'alcool »), Faire (par ex. « Marche quotidienne ») et Mesurer (par ex. « 10 000 pas »). Choisis parmi des modèles en nutrition, récupération, mouvement, mental et substances, ou crée les tiens.
+Les habitudes existent en trois modes : Éviter (ex. « Sans alcool »), Faire (ex. « Marche quotidienne ») et Mesurer (ex. « 10 000 pas »). Choisis parmi des modèles prêts à l'emploi dans les catégories nutrition, récupération, mouvement, état d'esprit et substances, ou crée tes propres habitudes.
 
-### Comment les streaks sont-ils comptés ?
-Chaque habitude a un streak qui récompense la régularité. Les faux pas ne te punissent pas pour toujours, le streak se réinitialise et tu repars.
+### Comment les séries (streaks) sont-elles comptées ?
+Chaque habitude suit une série qui récompense la régularité. Un écart ne te punit pas pour toujours : la série repart simplement à zéro et tu redémarres sur de bonnes bases.
 
-### Les habitudes peuvent-elles lire dans Apple Santé ?
-Oui. Le pont HealthKit peut récupérer pas, minutes de pleine conscience, crème solaire et d'autres métriques pour que les habitudes éligibles se mettent à jour automatiquement.
+### Les habitudes peuvent-elles lire les données d'Apple Santé ?
+Oui. La passerelle HealthKit peut récupérer les pas, les minutes de pleine conscience, la crème solaire et d'autres mesures prises en charge afin que les habitudes correspondantes se mettent à jour automatiquement.
 
 ## Body Score
 
 ### Qu'est-ce que le Body Score ?
-Le Body Score est un seul nombre de 0 à 100 qui combine pourcentage de masse grasse (40 %), ratio tour de taille / taille (30 %) et indice de masse maigre (20 %). Quand la masse grasse manque, l'IMC prend le relais (30 %). Un bonus de tendance sur 30 jours apporte jusqu'à 10 %.
+Le Body Score est un chiffre unique de 0 à 100 qui combine le pourcentage de masse grasse (40 %), le rapport tour de taille/taille (30 %) et l'indice de masse maigre (20 %). Lorsque la masse grasse n'est pas renseignée, l'IMC prend le relais (30 %). Un bonus de tendance sur 30 jours apporte jusqu'à 10 %.
 
 ### Le Body Score tient-il compte de l'âge et du sexe ?
-Oui. Le score est calibré sur Gallagher (2000) et les références AHA et s'ajuste en fonction de l'âge (18–39 base ; 40–59 +1 point pour idéal / +2 limite acceptable ; 60+ +3/+4) et du sexe biologique.
+Oui. Le score est calibré d'après les références de Gallagher (2000) et de l'AHA, et s'ajuste selon l'âge (18-39 ans en référence ; 40-59 ans +1 point idéal / +2 limite haute acceptable ; 60 ans et plus +3/+4) et le sexe biologique.
 
-### Pourquoi mon score n'est-il pas plus bas quand il manque des données ?
-C'est voulu. Les composants manquants réduisent le dénominateur au lieu de mettre le score à zéro. Tu n'es pas pénalisé parce que tu n'as pas encore de balance impédancemètre.
+### Pourquoi mon score n'est-il pas pénalisé s'il me manque des données ?
+C'est voulu. Les composantes manquantes réduisent le dénominateur au lieu de faire chuter le score à zéro. Tu n'es pas pénalisé si tu ne possèdes pas encore de balance impédancemètre.
 
-### Que veulent dire les niveaux ?
+### Que signifient les niveaux ?
 - 85+ Athlétique
-- 70–84 En bonne santé
-- 55–69 Moyen
-- 40–54 À surveiller
-- < 40 À risque
+- 70-84 Sain
+- 55-69 Moyen
+- 40-54 À surveiller
+- < 40 Risque
 
-Les libellés sont honnêtes, pas flatteurs. Ils sont là pour aider, pas pour vendre.
+Les libellés sont honnêtes, pas flatteurs. Ils sont là pour t'aider, pas pour vendre.
 
-## Suivi
+## Suivi corporel
 
-### Quelles métriques puis-je suivre ?
-- Poids (kg ou lbs)
+### Quelles mesures puis-je suivre ?
+- Poids (kg ou lb)
 - Pourcentage de masse grasse
 - Pourcentage de masse musculaire
 - Niveau de graisse viscérale
-- Métabolisme de base (BMR)
+- Métabolisme basal (BMR)
 - IMC (calculé automatiquement)
-- Circonférences : poitrine, taille, hanches, cou, bras, cuisses
+- Mensurations : épaules, poitrine, taille, hanches, cou, bras, avant-bras, cuisses, mollets
 
 ### Ai-je besoin d'une balance connectée ?
-Non. Tu peux saisir toutes les mesures manuellement. Si tu utilises une balance connectée qui écrit dans Apple Santé, Mindful Body importe automatiquement.
+Non. Tu peux saisir toutes les mesures manuellement. Si tu utilises une balance connectée qui écrit dans Apple Santé, Mindful Body importe les données automatiquement.
 
-### Puis-je importer mes données de poids existantes ?
-Oui. Mindful Body importe jusqu'à 365 jours de poids, masse grasse, masse maigre et tour de taille depuis Apple Santé en un seul toucher.
+### Puis-je importer mon historique de poids existant ?
+Oui. Mindful Body importe jusqu'à 365 jours d'historique de poids, masse grasse, masse maigre et tour de taille depuis Apple Santé en un seul geste dans Réglages.
 
 ## Compléments
 
-### Comment suivre les compléments ?
-Va dans la section Compléments, crée les tiens (protéine, créatine, vitamines) avec une dose par défaut. Note la prise en un toucher ou saisis une quantité personnalisée.
+### Comment suivre mes compléments ?
+Ouvre la section Compléments, crée les tiens (protéines, créatine, vitamines) avec une dose par défaut. Enregistre une prise en un geste ou saisis une quantité personnalisée.
 
 ### Puis-je enregistrer plusieurs doses par jour ?
-Oui. Le tableau de bord affiche ta consommation totale par complément.
+Oui. Le tableau de bord affiche ta prise totale pour chaque complément.
 
-### Les journaux de compléments se synchronisent-ils via iCloud ?
-Oui. Ils se synchronisent via CloudKit, comme les mesures, entraînements, habitudes et objectifs.
+### Les prises de compléments se synchronisent-elles via iCloud ?
+Oui. Les journaux de compléments se synchronisent automatiquement via CloudKit, tout comme les mesures, les entraînements, les habitudes et les objectifs.
 
-### Puis-je définir quand prendre chaque complément ?
-Oui. Ajoute des indications comme « matin », « avant l'entraînement », « après l'entraînement » ou « avant le coucher ». Plusieurs horaires sont autorisés et tu peux ajouter des entrées personnalisées.
+### Puis-je indiquer quand prendre chaque complément ?
+Oui. Ajoute des moments de prise comme « matin », « avant l'entraînement », « après l'entraînement » ou « avant le coucher ». Plusieurs moments sont possibles et tu peux créer des entrées personnalisées.
 
-### Puis-je créer des plans de compléments ?
-Oui. Quotidien, jours spécifiques, tous les N jours ou cycles X jours on / Y jours off. Tu peux aussi mettre un complément en pause jusqu'à une date. L'app indique si quelque chose est dû aujourd'hui, déjà pris, non programmé ou en pause.
+### Puis-je créer des planifications pour mes compléments ?
+Oui. Quotidien, certains jours, tous les N jours, ou par cycles comme X jours de prise / Y jours de pause. Tu peux aussi mettre un complément en pause jusqu'à une date choisie. L'application indique si une prise est prévue aujourd'hui, déjà prise, non planifiée ou en pause.
 
 ## Photos de progression
 
 ### Mes photos de progression sont-elles privées ?
-Absolument. Les photos vivent dans le conteneur privé de l'app, jamais dans ta pellicule ou photothèque. La protection Face ID ou code ajoute une couche supplémentaire.
+Tout à fait. Les photos restent dans le conteneur privé de l'application, jamais dans ta pellicule ni dans ta photothèque. La protection par Face ID ou code ajoute une sécurité supplémentaire.
 
-### Les photos de progression se synchronisent-elles entre appareils ?
-Oui. Avec la sync iCloud activée, les photos se synchronisent en sécurité via CloudKit comme actifs chiffrés.
+### Les photos de progression se synchronisent-elles entre mes appareils ?
+Oui. Lorsque la synchronisation iCloud est activée, les photos de progression se synchronisent de manière sécurisée via CloudKit sous forme de fichiers chiffrés.
 
 ## Synchronisation iCloud
 
 ### Qu'est-ce qui se synchronise via iCloud ?
-Mesures, objectifs, entraînements, habitudes, journaux de compléments et photos de progression se synchronisent via CloudKit sur iPhone, iPad et Macs récents (via la compatibilité iPad).
+Les mesures, objectifs, entraînements, habitudes, journaux de compléments et photos de progression se synchronisent tous via CloudKit sur iPhone, iPad et les Mac récents (via la compatibilité iPad).
 
 ### Qu'est-ce qui reste sur mon appareil ?
-Réglages, préférences, données HealthKit et statut de l'abonnement restent locaux.
+Les Réglages, les préférences, les données HealthKit et le statut de l'abonnement restent en local.
 
-### Pourquoi dois-je redémarrer l'app après avoir activé iCloud ?
-La configuration de la base de données (locale vs cloud) est définie au lancement. Un redémarrage applique le changement.
+### Pourquoi dois-je redémarrer l'application après avoir activé iCloud ?
+La configuration de la base de données (locale ou cloud) est initialisée au lancement de l'application. Un redémarrage applique le changement.
 
 ## Apple Santé
 
-### Quelles données Mindful Body lit-elle d'Apple Santé ?
-Poids, pourcentage de masse grasse, IMC, masse maigre, tour de taille, pas et minutes de pleine conscience (pour les habitudes).
+### Quelles données Mindful Body lit-elle depuis Apple Santé ?
+Le poids, le pourcentage de masse grasse, l'IMC, la masse maigre, le tour de taille, les pas et les minutes de pleine conscience (pour les habitudes).
 
 ### Quelles données Mindful Body écrit-elle dans Apple Santé ?
-Poids, masse grasse, IMC, masse maigre, tour de taille et énergie de base brûlée. Tu peux activer/désactiver par mesure.
+Le poids, la masse grasse, l'IMC, la masse maigre, le tour de taille et les calories au repos (métabolisme basal). Tu peux activer ou désactiver cela mesure par mesure.
 
-## Entraînement Avancé
+### Comment fonctionne la synchronisation automatique Apple Santé au lancement ?
+La synchronisation automatique utilise les observateurs HealthKit et récupère uniquement les changements depuis la dernière synchronisation (avec une petite marge, plafonnée à 90 jours), en s'exécutant de façon décalée après le premier affichage pour que l'app s'ouvre de manière fluide. L'import complet sur 365 jours ne s'exécute que lorsque tu lances une importation manuelle dans Réglages.
 
-### Que sont les drop sets et comment Mindful Body les utilise-t-il ?
-Un drop set consiste à terminer ta dernière série de travail, réduire immédiatement le poids d’environ 20 % et continuer presque jusqu’à l’échec sans repos. C’est une technique éprouvée pour briser les plateaux en hypertrophie. Mindful Body détecte quand un exercice stagne (même poids sur plusieurs séances) et te propose un drop set avec le poids réduit exact directement dans ta séance. Touche la suggestion et le drop set est ajouté automatiquement. Tu peux aussi configurer des drop sets permanents par exercice dans ta routine.
+## Entraînement avancé
 
-### Qu’est-ce que le RIR et pourquoi c’est important ?
-RIR signifie Reps in Reserve — combien de répétitions tu pourrais encore faire après ta série. RIR 2 signifie que tu t’es arrêté avec 2 répétitions en réserve. Un RIR plus bas = intensité plus élevée = plus de stimulus. Mindful Body te permet de définir un RIR cible par exercice (suggéré automatiquement selon le type de mouvement) et l’affiche sous forme de badge coloré pendant ton entraînement.
+### Que sont les drop sets et comment Mindful Body les utilise-t-elle ?
+Un drop set consiste à terminer ta dernière série de travail, réduire immédiatement la charge d'environ 20 %, puis enchaîner des répétitions presque jusqu'à l'échec sans repos. C'est une méthode éprouvée pour casser un plateau en hypertrophie. Mindful Body détecte lorsqu'un exercice stagne (même charge sur plusieurs séances) et suggère un drop set avec la charge réduite exacte - directement dans ta séance en direct. Touche la puce de suggestion pour ajouter automatiquement le drop set. Tu peux aussi configurer des drop sets permanents par exercice dans les réglages de ta routine.
+
+### Qu'est-ce que le RIR et pourquoi est-ce important ?
+RIR signifie Reps in Reserve - le nombre de répétitions que tu aurais encore pu faire après avoir terminé une série. RIR 2 signifie que tu t'es arrêté avec deux répétitions en réserve. Plus le RIR est bas, plus l'intensité et le stimulus de croissance sont élevés. Mindful Body te permet de définir un RIR cible par exercice (suggéré automatiquement selon le type de mouvement) et l'affiche sous forme de badge coloré pendant ton entraînement afin que tu saches toujours à quel point pousser : vert pour une marge confortable, jaune pour un effort modéré, rouge pour un effort maximal.
 
 ### Comment fonctionne la détection de stagnation ?
-Mindful Body suit ton poids de travail maximal par exercice au fil des séances. Quand il détecte que tu es resté au même poids pendant plusieurs séances consécutives, il signale l’exercice comme stagnant et suggère un drop set pour franchir le plateau. La suggestion apparaît comme un chip tappable dans ton entraînement.
+Mindful Body suit ta charge maximale de travail par exercice d'une séance à l'autre. Lorsqu'elle constate que tu stagnes au même poids sur plusieurs séances consécutives, elle signale l'exercice comme stagnant et suggère un drop set pour franchir le plateau. La suggestion apparaît sous forme de puce violette cliquable dans ton entraînement - touche-la et le drop set est ajouté avec le poids précalculé. Ce mécanisme fonctionne en complément du système de progression intelligente (augmenter / maintenir / décharger) et n'apparaît que lorsque le moteur de progression confirme que tu n'es pas prêt à augmenter la charge.
 
-### Quelle est la différence entre les types de mouvement (compound, isolation, isométrique) ?
-Les exercices compound utilisent plusieurs articulations (squats, développé couché, rowing). Les exercices d’isolation ciblent un seul muscle (curl biceps, extensions de jambes). Les exercices isométriques maintiennent une position sans mouvement (planches, wall sits). Mindful Body utilise cette classification pour suggérer des temps de repos, des objectifs RIR et des incréments de progression adaptés.
+### Quelle est la différence entre les types de mouvement (polyarticulaire, isolation, isométrique) ?
+Les exercices polyarticulaires mobilisent plusieurs articulations (squats, développé couché, tirages). Les exercices d'isolation ciblent un seul muscle (curls biceps, leg extensions). Les exercices isométriques consistent à maintenir une position sans mouvement (gainage, chaise). Mindful Body utilise cette classification pour suggérer des temps de repos, des objectifs de RIR et des incréments de progression adaptés. Tu peux définir le type de mouvement pour tes exercices personnalisés.
 
-## Support
+## Assistance
 
-### Comment contacter le support ?
-[Ouvre un issue sur GitHub](https://github.com/aloth/mindful-body/issues/new/choose) ou utilise l'option Contact dans Réglages.
+### Comment contacter l'assistance ?
+[Ouvre un ticket sur GitHub](https://github.com/aloth/mindful-body/issues/new/choose), écris à [support@alexloth.com](mailto:support@alexloth.com), ou utilise l'option Contact dans Réglages.
 
 ### Comment signaler un bug ?
-[Ouvre un bug report sur GitHub](https://github.com/aloth/mindful-body/issues/new?template=bug_report.yml). Tu peux aussi utiliser « Signaler un bug » dans Réglages.
+[Ouvre un rapport de bug sur GitHub](https://github.com/aloth/mindful-body/issues/new?template=bug_report.yml). Tu peux aussi utiliser l'option « Signaler un bug » dans Réglages.
 
 ### Comment suggérer une fonctionnalité ?
-[Ouvre une feature request sur GitHub](https://github.com/aloth/mindful-body/issues/new?template=feature_request.yml). Nous lisons chaque suggestion !
+[Ouvre une demande de fonctionnalité sur GitHub](https://github.com/aloth/mindful-body/issues/new?template=feature_request.yml). Nous lisons chaque suggestion !

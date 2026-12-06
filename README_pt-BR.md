@@ -119,6 +119,12 @@ A maioria dos apps fitness obriga você a escolher: registro de treinos, rastrea
 
 **Hoje** (check-in diário e Body Score) · **Tendências** (gráficos, Mapa corporal e insights) · **Registro** (hub unificado para Treinos, medidas, hábitos e suplementos) · **Fotos** (progresso visual) · **Metas** (objetivos e marcos)
 
+### 🖥️ Layouts adaptativos para iPhone Duo, iPad e Mac
+
+- **Espaço em várias colunas** - Layouts adaptativos em Hoje, Tendências, Registrar, Fotos e Metas para iPhone Duo, iPad, Split View e Mac com Apple Silicon
+- **Painel Hoje equilibrado** - Telas amplas combinam o Body Score e suas métricas com um minigráfico de tendência de peso de 30 dias e um resumo de treinos e músculos dos últimos 7 dias
+- **Clareza em tela grande** - Espaçamento limpo para o Mapa Corporal de 13 zonas, biblioteca de exercícios e resumos
+
 ### 🌍 Idiomas
 
 - **11 Idiomas** - Inglês, alemão, espanhol, francês, italiano, japonês, coreano, norueguês, português (Brasil), sueco e chinês (simplificado)
@@ -167,6 +173,23 @@ A maioria dos apps fitness obriga você a escolher: registro de treinos, rastrea
 </td>
 </tr>
 </table>
+<table>
+<tr>
+<td width="50%" align="center">
+
+### Hoje adaptativo no iPhone Duo
+<img src="docs/assets/gallery/07-iphone-duo-dashboard.png" alt="Mindful Body 6.5 no iPhone Duo com painel Hoje em várias colunas" width="400"/>
+
+</td>
+<td width="50%" align="center">
+
+### Painel amplo no iPad 13" e Mac
+<img src="docs/assets/gallery/08-ipad-13-dashboard.png" alt="Mindful Body 6.5 no iPad de 13 polegadas com tendência de peso de 30 dias e treinos de 7 dias" width="400"/>
+
+</td>
+</tr>
+</table>
+
 
 ## Privacidade
 

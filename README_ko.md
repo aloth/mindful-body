@@ -119,6 +119,12 @@ Mindful Body는 iPhone, iPad, Mac(iPad 호환 모드 지원)을 위한 개인정
 
 **오늘** (일일 체크인 및 바디 스코어) · **트렌드** (차트, 신체 지도 및 인사이트) · **로그** (운동, 측정, 습관 및 보충제를 위한 통합 벤토 허브) · **사진들** (시각적 변화 기록) · **목표** (목표 및 마일스톤)
 
+### 🖥️ iPhone Duo, iPad 및 Mac용 적응형 레이아웃
+
+- **다중 열 작업 공간** - iPhone Duo, iPad, Split View 및 Apple Silicon Mac에서 오늘, 추세, 기록, 사진, 목표 탭 전반에 적응형 레이아웃 제공
+- **균형 잡힌 오늘 대시보드** - 넓은 화면에서는 Body Score와 체성분 타일 옆에 30일 체중 추세 미니 차트와 최근 7일 운동 및 훈련 근육 요약을 함께 표시
+- **와이드 캔버스 가독성** - 13개 구역 바디 맵, 운동 라이브러리 및 요약 화면에 여유로운 간격 적용
+
 ### 🌍 다국어 지원
 
 - **11개 언어** - 영어, 독일어, 스페인어, 프랑스어, 이탈리아어, 일본어, 한국어, 노르웨이어, 포르투갈어(브라질), 스웨덴어, 중국어(간체)
@@ -167,6 +173,23 @@ Mindful Body는 iPhone, iPad, Mac(iPad 호환 모드 지원)을 위한 개인정
 </td>
 </tr>
 </table>
+<table>
+<tr>
+<td width="50%" align="center">
+
+### iPhone Duo 적응형 오늘 화면
+<img src="docs/assets/gallery/07-iphone-duo-dashboard.png" alt="Mindful Body 6.5 iPhone Duo 다중 열 오늘 대시보드" width="400"/>
+
+</td>
+<td width="50%" align="center">
+
+### iPad 13" 및 Mac 와이드 대시보드
+<img src="docs/assets/gallery/08-ipad-13-dashboard.png" alt="Mindful Body 6.5 iPad 13인치 30일 체중 추세와 7일 운동 요약" width="400"/>
+
+</td>
+</tr>
+</table>
+
 
 ## 개인정보 보호
 

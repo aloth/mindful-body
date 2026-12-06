@@ -119,6 +119,12 @@ La maggior parte delle app di fitness ti costringe a scegliere: diario di allena
 
 **Oggi** (check-in quotidiano e Body Score) · **Tendenze** (grafici, Mappa corporea e approfondimenti) · **Registra** (hub bento unificato per allenamenti, misurazioni, abitudini e integratori) · **Foto** (progressi visivi) · **Obiettivi** (traguardi e tappe)
 
+### 🖥️ Layout adattivi per iPhone Duo, iPad e Mac
+
+- **Spazio multi-colonna** - Layout adattivi su Oggi, Tendenze, Registro, Foto e Obiettivi per iPhone Duo, iPad, Split View e Mac Apple Silicon
+- **Dashboard Oggi bilanciata** - Gli schermi ampi affiancano Body Score e parametri a un grafico del peso a 30 giorni e al riepilogo di allenamenti e muscoli degli ultimi 7 giorni
+- **Chiarezza su grande schermo** - Spaziatura pulita per la Mappa Corporea a 13 zone, la libreria esercizi e i riepiloghi
+
 ### 🌍 Localizzazione
 
 - **11 lingue** - Inglese, tedesco, spagnolo, francese, italiano, giapponese, coreano, norvegese, portoghese (brasiliano), svedese e cinese (semplificato)
@@ -167,6 +173,23 @@ La maggior parte delle app di fitness ti costringe a scegliere: diario di allena
 </td>
 </tr>
 </table>
+<table>
+<tr>
+<td width="50%" align="center">
+
+### Oggi adattivo su iPhone Duo
+<img src="docs/assets/gallery/07-iphone-duo-dashboard.png" alt="Mindful Body 6.5 su iPhone Duo con dashboard Oggi multi-colonna" width="400"/>
+
+</td>
+<td width="50%" align="center">
+
+### Dashboard ampia su iPad 13" e Mac
+<img src="docs/assets/gallery/08-ipad-13-dashboard.png" alt="Mindful Body 6.5 su iPad 13 pollici con trend peso a 30 giorni e allenamenti degli ultimi 7 giorni" width="400"/>
+
+</td>
+</tr>
+</table>
+
 
 ## Privacy
 

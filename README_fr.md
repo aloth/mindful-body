@@ -119,6 +119,12 @@ La plupart des applis de fitness te forcent à choisir : journal d'entraînement
 
 **Aujourd'hui** (bilan quotidien et Body Score) · **Tendances** (graphiques, Carte corporelle et analyses) · **Enregistrer** (hub bento unifié pour entraînements, mesures, habitudes et compléments) · **Photos** (progression visuelle) · **Objectifs** (cibles et jalons)
 
+### 🖥️ Mises en page adaptatives pour iPhone Duo, iPad et Mac
+
+- **Espace multi-colonnes** - Mises en page adaptatives dans Aujourd'hui, Tendances, Journal, Photos et Objectifs pour iPhone Duo, iPad, Split View et Mac Apple Silicon
+- **Tableau de bord Aujourd'hui équilibré** - Sur grand écran, le Body Score et vos mesures s'accompagnent d'une courbe de poids sur 30 jours et d'un résumé des séances et muscles travaillés sur 7 jours
+- **Clarté grand écran** - Mise en page aérée pour la carte corporelle à 13 zones, la bibliothèque d'exercices et les synthèses
+
 ### 🌍 Localisation
 
 - **11 langues** - Anglais, allemand, espagnol, français, italien, japonais, coréen, norvégien, portugais (Brésil), suédois et chinois (simplifié)
@@ -167,6 +173,23 @@ La plupart des applis de fitness te forcent à choisir : journal d'entraînement
 </td>
 </tr>
 </table>
+<table>
+<tr>
+<td width="50%" align="center">
+
+### Aujourd'hui adaptatif sur iPhone Duo
+<img src="docs/assets/gallery/07-iphone-duo-dashboard.png" alt="Mindful Body 6.5 sur iPhone Duo affichant le tableau de bord Aujourd'hui multi-colonnes" width="400"/>
+
+</td>
+<td width="50%" align="center">
+
+### Tableau de bord iPad 13" et Mac
+<img src="docs/assets/gallery/08-ipad-13-dashboard.png" alt="Mindful Body 6.5 sur iPad 13 pouces avec tendance de poids sur 30 jours et séances sur 7 jours" width="400"/>
+
+</td>
+</tr>
+</table>
+
 
 ## Confidentialité
 

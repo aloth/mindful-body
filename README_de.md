@@ -119,6 +119,12 @@ Die meisten Fitness-Apps zwingen dich zur Wahl: Workout-Logger, Gewohnheits-Trac
 
 **Heute** (täglicher Check-in & Body Score) · **Trends** (Diagramme, Körperkarte & Insights) · **Erfassen** (zentraler Bento-Hub für Workouts, Messungen, Gewohnheiten & Supplements) · **Fotos** (visueller Fortschritt) · **Ziele** (Ziele und Meilensteine)
 
+### 🖥️ Adaptive Layouts für iPhone Duo, iPad & Mac
+
+- **Mehrspaltiger Arbeitsbereich** - Adaptive Layouts für Heute, Trends, Erfassen, Fotos und Ziele auf iPhone Duo, iPad, Split View und Apple Silicon Mac
+- **Ausgewogenes Heute-Dashboard** - Breite Displays kombinieren Body Score und Messwerte mit einem 30-Tage-Gewichtstrend und einer 7-Tage-Übersicht über Workouts & trainierte Muskeln
+- **Mehr Platz auf großen Screens** - Großzügige Darstellung für die 13-Zonen-Körperkarte, Übungsbibliothek und Zusammenfassungen
+
 ### 🌍 Lokalisierung
 
 - **11 Sprachen** - Englisch, Deutsch, Spanisch, Französisch, Italienisch, Japanisch, Koreanisch, Norwegisch, Portugiesisch (Brasilien), Schwedisch und Chinesisch (Vereinfacht)
@@ -167,6 +173,23 @@ Die meisten Fitness-Apps zwingen dich zur Wahl: Workout-Logger, Gewohnheits-Trac
 </td>
 </tr>
 </table>
+<table>
+<tr>
+<td width="50%" align="center">
+
+### iPhone Duo Adaptives Heute
+<img src="docs/assets/gallery/07-iphone-duo-dashboard.png" alt="Mindful Body 6.5 auf iPhone Duo mit mehrspaltigem Heute-Dashboard" width="400"/>
+
+</td>
+<td width="50%" align="center">
+
+### iPad 13" & Mac Breitbild-Dashboard
+<img src="docs/assets/gallery/08-ipad-13-dashboard.png" alt="Mindful Body 6.5 auf iPad 13 Zoll mit 30-Tage-Gewichtstrend und 7-Tage-Workouts" width="400"/>
+
+</td>
+</tr>
+</table>
+
 
 ## Datenschutz
 

@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Mindful Body - Workout, Habit &amp; Body Composition Tracker for iOS</title>
-<meta name="description" content="Privacy-first iOS workout tracker, habit tracker, and body composition app with interactive muscle heatmaps, 128 illustrated exercises, Body Score, and Apple Health sync.">
+<meta name="description" content="Privacy-first workout tracker, habit tracker, and body composition app with adaptive layouts for iPhone, iPhone Duo, iPad, and Mac, interactive muscle heatmaps, 128 illustrated exercises, Body Score, and Apple Health sync.">
 <meta name="author" content="Alexander Loth">
 <meta name="robots" content="index, follow, max-image-preview:large">
 <link rel="canonical" href="https://mindfulbody.alexloth.com/">
@@ -19,7 +19,7 @@
 <meta property="og:image:alt" content="Mindful Body on iPhone: workout sessions, 13-zone interactive muscle body map, and daily composition score">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Mindful Body - Workout, Habit &amp; Body Composition Tracker for iOS">
-<meta name="twitter:description" content="Interactive muscle heatmaps, 128 illustrated exercises, habits, and body composition tracking. Privacy-first on iPhone &amp; iPad.">
+<meta name="twitter:description" content="Interactive muscle heatmaps, 128 illustrated exercises, habits, body composition trends, and adaptive multi-column layouts for iPhone, iPhone Duo, iPad &amp; Mac.">
 <meta name="twitter:image" content="https://mindfulbody.alexloth.com/assets/social-preview.jpg">
 <meta name="twitter:creator" content="@xlth">
 <meta name="theme-color" content="#0b110e">
@@ -29,10 +29,10 @@
   "@type": "MobileApplication",
   "name": "Mindful Body",
   "alternateName": "Mindful Body: Train & Track",
-  "description": "Privacy-first workout tracker, habit tracker, and body composition app for iPhone and iPad with interactive muscle heatmaps, 128 illustrated exercises, Body Score (0-100), Apple Health, and private iCloud sync.",
+  "description": "Privacy-first workout tracker, habit tracker, and body composition app for iPhone, iPhone Duo, iPad, and Apple Silicon Mac with adaptive multi-column layouts, interactive muscle heatmaps, 128 illustrated exercises, Body Score (0-100), Apple Health, and private iCloud sync.",
   "applicationCategory": "https://schema.org/HealthApplication",
   "applicationSubCategory": "Fitness",
-  "operatingSystem": "iOS 17+",
+  "operatingSystem": "iOS 17+, iPadOS 17+, macOS (Apple Silicon)",
   "url": "https://mindfulbody.alexloth.com/",
   "installUrl": "https://apps.apple.com/app/id6760477510",
   "image": "https://mindfulbody.alexloth.com/assets/social-preview.jpg",
@@ -164,6 +164,11 @@ section.block{padding:64px 0}
 .shot-card img{width:100%;max-width:240px;height:auto;display:block;margin:0 auto 14px}
 .shot-card h3{font-size:16px;font-weight:700;color:#fff;margin-bottom:4px}
 .shot-card p{font-size:13.5px;color:var(--muted)}
+.wide-grid{display:grid;grid-template-columns:1.25fr 1fr;gap:24px;margin-top:24px}
+.wide-card{background:var(--surface);border:1px solid var(--border);border-radius:18px;padding:22px 18px 18px;text-align:center}
+.wide-card img{width:100%;height:auto;border-radius:12px;display:block;margin:0 auto 14px}
+.wide-card h3{font-size:16px;font-weight:700;color:#fff;margin-bottom:4px}
+.wide-card p{font-size:13.5px;color:var(--muted)}
 
 /* Privacy strip */
 .privacy-box{background:linear-gradient(135deg,var(--surface) 0%,var(--surface-2) 100%);border:1px solid var(--border);border-radius:20px;padding:36px 32px;display:grid;grid-template-columns:1.2fr 1fr;gap:28px;align-items:center}
@@ -190,6 +195,7 @@ footer a:hover{text-decoration:underline}
 
 @media(max-width:860px){
   .feature-grid,.gallery-grid{grid-template-columns:repeat(2,1fr)}
+  .wide-grid{grid-template-columns:1fr}
   .privacy-box{grid-template-columns:1fr}
 }
 @media(max-width:600px){
@@ -217,7 +223,7 @@ footer a:hover{text-decoration:underline}
       <span class="brand-name">Mindful Body</span>
     </div>
     <div>
-      <span class="hero-pill"><span class="dot"></span> iPhone &amp; iPad &middot; Apple Health &middot; Zero Ads</span>
+      <span class="hero-pill"><span class="dot"></span> iPhone, iPhone Duo, iPad &amp; Mac &middot; Apple Health &middot; Zero Ads</span>
     </div>
     <h1>Train with clarity.<br><span>Track the whole body.</span></h1>
     <p class="lead">Workouts with supersets and 128 illustrated exercises, an interactive 13-zone muscle Body Map, daily habits, and body composition trends - unified in one private iOS app.</p>
@@ -270,12 +276,12 @@ footer a:hover{text-decoration:underline}
       <div class="card">
         <span class="card-tag">Insights</span>
         <h3>Tight-Scaled Trends &amp; Goals</h3>
-        <p>See real progress across weight, body fat, muscle mass, and training volume with target lines, milestones, and lean-mass cross-insights.</p>
+        <p>See real progress across weight, body fat, muscle mass, and training volume with target lines, 30-day Weight Trend charts, and 7-day Workouts &amp; Muscles Trained summaries.</p>
       </div>
       <div class="card">
-        <span class="card-tag">Ecosystem</span>
-        <h3>Apple Health &amp; Private iCloud</h3>
-        <p>Two-way HealthKit sync works with Withings, Garmin, Renpho, Eufy, and other smart scales. Optional CloudKit sync keeps iPhone and iPad in step.</p>
+        <span class="card-tag">iPhone Duo, iPad &amp; Mac</span>
+        <h3>Adaptive Layouts &amp; Apple Health</h3>
+        <p>Multi-column dashboards for iPhone Duo, iPad, and Apple Silicon Mac, paired with two-way HealthKit smart-scale sync and optional private iCloud sync.</p>
       </div>
     </div>
   </div>
@@ -317,6 +323,18 @@ footer a:hover{text-decoration:underline}
         <img src="assets/gallery/06-goals.png" alt="Goal tracking with pace and milestones" width="420" height="872" loading="lazy">
         <h3>Goals &amp; Pace</h3>
         <p>Target progress, remaining pace, and milestone celebrations.</p>
+      </div>
+    </div>
+    <div class="wide-grid">
+      <div class="wide-card">
+        <img src="assets/gallery/07-iphone-duo-dashboard.png" alt="Mindful Body 6.5 on iPhone Duo with multi-column Today dashboard, Body Score, and Goals" width="1100" height="774" loading="lazy">
+        <h3>iPhone Duo Adaptive Today</h3>
+        <p>Body Score, key measurements, Today's Check-in, and active Goals side by side.</p>
+      </div>
+      <div class="wide-card">
+        <img src="assets/gallery/08-ipad-13-dashboard.png" alt="Mindful Body 6.5 on iPad 13-inch showing Today dashboard with 30-day Weight Trend and 7-day Workouts and Muscles Trained" width="900" height="1200" loading="lazy">
+        <h3>iPad 13&quot; &amp; Mac Balanced Dashboard</h3>
+        <p>Full measurement grid alongside a 30-day Weight Trend mini-chart and 7-day Workouts &amp; Muscles Trained.</p>
       </div>
     </div>
   </div>
@@ -371,7 +389,7 @@ footer a:hover{text-decoration:underline}
 
 <section class="bottom-cta">
   <h2>Start tracking with clarity</h2>
-  <p>Available for iPhone and iPad in 11 languages, with Apple Health and iCloud sync.</p>
+  <p>Available for iPhone, iPhone Duo, iPad, and Apple Silicon Mac in 11 languages, with Apple Health and iCloud sync.</p>
   <a href="https://apps.apple.com/app/id6760477510" class="app-store-btn">
     <img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg" alt="Download Mindful Body on the App Store">
   </a>

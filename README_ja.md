@@ -119,6 +119,12 @@ Mindful Body は、iPhone・iPad・Mac（iPad 互換）向けの、プライバ�
 
 **今日**（毎日のチェックイン & Body Score）· **傾向**（チャート、ボディマップ & インサイト）· **記録**（ワークアウト、計測、習慣、サプリメントをまとめた統合ハブ）· **写真**（視覚的な進捗）· **目標**（ターゲットとマイルストーン）
 
+### 🖥️ iPhone Duo・iPad・Mac向けアダプティブレイアウト
+
+- **マルチカラムワークスペース** - iPhone Duo、iPad、Split View、Apple Silicon Mac向けに今日、トレンド、記録、写真、目標を最適化
+- **バランスの取れた「今日」ダッシュボード** - ワイド画面ではBody Scoreと体組成タイルに30日間の体重トレンドと過去7日間のワークアウト・鍛えた筋肉のサマリーを併記
+- **大画面でも見やすく** - 13ゾーンボディマップやエクササイズ一覧、サマリー表示をゆったり配置
+
 ### 🌍 ローカライズ
 
 - **11 言語に対応** - 英語、ドイツ語、スペイン語、フランス語、イタリア語、日本語、韓国語、ノルウェー語、ポルトガル語（ブラジル）、スウェーデン語、中国語（簡体字）
@@ -167,6 +173,23 @@ Mindful Body は、iPhone・iPad・Mac（iPad 互換）向けの、プライバ�
 </td>
 </tr>
 </table>
+<table>
+<tr>
+<td width="50%" align="center">
+
+### iPhone Duo アダプティブ「今日」
+<img src="docs/assets/gallery/07-iphone-duo-dashboard.png" alt="Mindful Body 6.5 iPhone Duo マルチカラム今日ダッシュボード" width="400"/>
+
+</td>
+<td width="50%" align="center">
+
+### iPad 13" & Mac ワイドダッシュボード
+<img src="docs/assets/gallery/08-ipad-13-dashboard.png" alt="Mindful Body 6.5 iPad 13インチ 30日間の体重トレンドと7日間のワークアウト概要" width="400"/>
+
+</td>
+</tr>
+</table>
+
 
 ## プライバシー
 

@@ -119,6 +119,12 @@ Mindful Body 是面向 iPhone、iPad 和 Mac（通过 iPad 兼容）的隐私优
 
 **今天**（每日打卡与 Body Score）· **趋势**（图表、身体图与洞察）· **记录**（集训练、测量、习惯与补剂于一体的统一网格中心）· **照片**（视觉进展）· **目标**（目标与里程碑）
 
+### 🖥️ 适配 iPhone Duo、iPad 与 Mac 的自适应布局
+
+- **多栏工作区** - 面向 iPhone Duo、iPad、分屏浏览与 Apple Silicon Mac 优化今日、趋势、记录、照片与目标页面
+- **均衡的今日仪表盘** - 宽屏视图将 Body Score 和体成分磁贴与 30 天体重趋势小图以及近 7 天训练与已练肌群汇总并排展示
+- **大屏更清晰** - 为 13 区身体图、动作库与总结视图提供更宽敞的排版空间
+
 ### 🌍 本地化
 
 - **11 种语言** - 英语、德语、西班牙语、法语、意大利语、日语、韩语、挪威语、葡萄牙语（巴西）、瑞典语和中文（简体）
@@ -167,6 +173,23 @@ Mindful Body 是面向 iPhone、iPad 和 Mac（通过 iPad 兼容）的隐私优
 </td>
 </tr>
 </table>
+<table>
+<tr>
+<td width="50%" align="center">
+
+### iPhone Duo 自适应今日页
+<img src="docs/assets/gallery/07-iphone-duo-dashboard.png" alt="Mindful Body 6.5 在 iPhone Duo 上的多栏今日仪表盘" width="400"/>
+
+</td>
+<td width="50%" align="center">
+
+### iPad 13" 与 Mac 宽屏仪表盘
+<img src="docs/assets/gallery/08-ipad-13-dashboard.png" alt="Mindful Body 6.5 在 13 英寸 iPad 上展示 30 天体重趋势与近 7 天训练汇总" width="400"/>
+
+</td>
+</tr>
+</table>
+
 
 ## 隐私
 

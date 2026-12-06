@@ -119,6 +119,12 @@ De flesta träningsappar tvingar dig att välja: träningslogg, vanespårare ell
 
 **Idag** (daglig incheckning & Body Score) · **Trender** (diagram, Kroppskarta & insikter) · **Logga** (samlad bentohubb för Träningar, mätningar, vanor & kosttillskott) · **Foton** (visuella framsteg) · **Mål** (mål och milstolpar)
 
+### 🖥️ Adaptiva layouter för iPhone Duo, iPad och Mac
+
+- **Flerspaltig arbetsyta** - Adaptiva layouter i Idag, Trender, Logga, Foton och Mål för iPhone Duo, iPad, Split View och Apple Silicon Mac
+- **Balanserad Idag-panel** - Breda skärmar kombinerar Body Score och mätvärden med en 30-dagars vikttrend och en 7-dagars sammanfattning av pass och tränade muskler
+- **Tydlighet på stora skärmar** - Luftigt utrymme för 13-zoners kroppskarta, övningsbibliotek och sammanfattningar
+
 ### 🌍 Lokalisering
 
 - **11 språk** - Engelska, tyska, spanska, franska, italienska, japanska, koreanska, norska, portugisiska (brasiliansk), svenska och kinesiska (förenklad)
@@ -167,6 +173,23 @@ De flesta träningsappar tvingar dig att välja: träningslogg, vanespårare ell
 </td>
 </tr>
 </table>
+<table>
+<tr>
+<td width="50%" align="center">
+
+### iPhone Duo Adaptiv Idag
+<img src="docs/assets/gallery/07-iphone-duo-dashboard.png" alt="Mindful Body 6.5 på iPhone Duo med flerspaltig Idag-panel" width="400"/>
+
+</td>
+<td width="50%" align="center">
+
+### iPad 13" och Mac bred översikt
+<img src="docs/assets/gallery/08-ipad-13-dashboard.png" alt="Mindful Body 6.5 på iPad 13 tum med 30-dagars vikttrend och 7-dagars passöversikt" width="400"/>
+
+</td>
+</tr>
+</table>
+
 
 ## Integritet
 

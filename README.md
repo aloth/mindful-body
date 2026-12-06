@@ -119,6 +119,12 @@ Most fitness apps make you choose: workout logger, habit tracker, or body-comp a
 
 **Today** (daily check-in & Body Score) · **Trends** (charts, Body Map & insights) · **Log** (unified bento hub for workouts, measurements, habits & supplements) · **Photos** (visual progress) · **Goals** (targets and milestones)
 
+### 🖥️ Adaptive Layouts for iPhone Duo, iPad & Mac
+
+- **Multi-Column Workspace** - Adaptive layouts across Today, Trends, Log, Photos, and Goals for iPhone Duo, iPad, Split View, and Apple Silicon Mac
+- **Balanced Today Dashboard** - Wide displays pair your Body Score and composition tiles with a 30-day Weight Trend mini-chart and a 7-day Workouts & Muscles Trained summary
+- **Wide-Canvas Clarity** - Spacious layout for the 13-zone Body Map, workout library, and summary views
+
 ### 🌍 Localization
 
 - **11 Languages** - English, German, Spanish, French, Italian, Japanese, Korean, Norwegian, Portuguese (Brazilian), Swedish, and Chinese (Simplified)
@@ -167,6 +173,23 @@ Most fitness apps make you choose: workout logger, habit tracker, or body-comp a
 </td>
 </tr>
 </table>
+<table>
+<tr>
+<td width="50%" align="center">
+
+### iPhone Duo Adaptive Today
+<img src="docs/assets/gallery/07-iphone-duo-dashboard.png" alt="Mindful Body 6.5 on iPhone Duo showing multi-column Today dashboard with Body Score and Goals" width="400"/>
+
+</td>
+<td width="50%" align="center">
+
+### iPad 13" & Mac Wide Dashboard
+<img src="docs/assets/gallery/08-ipad-13-dashboard.png" alt="Mindful Body 6.5 on iPad 13-inch showing Today dashboard with 30-day Weight Trend and 7-day Workouts and Muscles Trained" width="400"/>
+
+</td>
+</tr>
+</table>
+
 
 ## Privacy
 

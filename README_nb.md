@@ -119,6 +119,12 @@ De fleste treningsapper tvinger deg til å velge: treningslogg, vane-tracker ell
 
 **I dag** (daglig innsjekk og Body Score) · **Trender** (grafer, Kroppskart og innsikt) · **Logg** (samlet oversikt for Treningsøkter, målinger, vaner og kosttilskudd) · **Fotos** (visuell fremgang) · **Mål** (mål og milepæler)
 
+### 🖥️ Adaptive oppsett for iPhone Duo, iPad og Mac
+
+- **Flerspaltet arbeidsflate** - Adaptive oppsett i I dag, Trender, Logg, Bilder og Mål for iPhone Duo, iPad, Split View og Apple Silicon Mac
+- **Balansert I dag-oversikt** - Brede skjermer kombinerer Body Score og målinger med en 30-dagers vekttrend og en 7-dagers oversikt over økter og trente muskler
+- **Ryddig på store skjermer** - Luftig oppsett for 13-soners kroppskart, øvelsesbibliotek og oppsummeringer
+
 ### 🌍 Lokalisering
 
 - **11 språk** - Engelsk, tysk, spansk, fransk, italiensk, japansk, koreansk, norsk, portugisisk (brasiliansk), svensk og kinesisk (forenklet)
@@ -167,6 +173,23 @@ De fleste treningsapper tvinger deg til å velge: treningslogg, vane-tracker ell
 </td>
 </tr>
 </table>
+<table>
+<tr>
+<td width="50%" align="center">
+
+### iPhone Duo Adaptiv I dag
+<img src="docs/assets/gallery/07-iphone-duo-dashboard.png" alt="Mindful Body 6.5 på iPhone Duo med flerspaltet I dag-oversikt" width="400"/>
+
+</td>
+<td width="50%" align="center">
+
+### iPad 13" og Mac bred oversikt
+<img src="docs/assets/gallery/08-ipad-13-dashboard.png" alt="Mindful Body 6.5 på iPad 13 tommer med 30-dagers vekttrend og 7-dagers øktoversikt" width="400"/>
+
+</td>
+</tr>
+</table>
+
 
 ## Personvern
 

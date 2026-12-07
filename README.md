@@ -7,12 +7,12 @@
 [![Platform](https://img.shields.io/badge/Platform-iOS_17+-lightgrey?logo=apple)](https://developer.apple.com/ios/)
 
 <p align="center">
-  <img src="docs/assets/hero-devices.png" alt="Mindful Body workout tracker, habit tracker and body composition app for iPhone with HealthKit and iCloud sync" width="760">
+  <img src="docs/assets/hero-devices.png" alt="Mindful Body workout tracker, habit tracker and body composition app for iPhone with Apple Health and iCloud sync" width="760">
 </p>
 
-**Train. Track. Transform.** Build workout routines from 128 illustrated exercises, see trained muscles on an interactive 13-zone Body Map, build daily habits, log every measurement, and watch one number - your **Body Score** - capture how it all comes together.
+**Train with clarity. See how everything connects.** Build workout routines from 128 illustrated exercises, see trained muscles on an interactive 13-zone Body Map, build daily habits, log every measurement, and follow one honest number - your **Body Score** - as it all comes together.
 
-Mindful Body is the privacy-first workout tracker, habit tracker, and body composition app for iPhone, iPad, and Mac (via iPad compatibility). Full Apple Health integration, private iCloud sync, and zero ads.
+Mindful Body brings your workouts, body measurements, daily habits, and supplements together in one calm, private space for iPhone, iPad, and Mac. Two-way Apple Health sync, optional workout export with Apple Watch duplicate protection, private iCloud sync, and zero ads.
 
 **[Website](https://mindfulbody.alexloth.com/)** · **[Privacy Policy](https://mindfulbody.alexloth.com/privacy.html)** · Part of the **Mindful Apps** family, alongside [Mindful Coffee](https://github.com/aloth/mindful-coffee).
 
@@ -20,19 +20,19 @@ Mindful Body is the privacy-first workout tracker, habit tracker, and body compo
 
 ## Why Mindful Body?
 
-Most fitness apps make you choose: workout logger, habit tracker, or body-comp app. Mindful Body is all three in one privacy-first package, tied together by a single number that tells you how it's actually going. Whether you're cutting, bulking, building strength, or just staying consistent, Mindful Body shows you the full picture and the next move.
+Most fitness apps split your training, daily habits, and body measurements across separate tools. Mindful Body brings them together in one calm, private space, tied together by one clear number that shows how your progress unfolds over time. Whether you are building strength, leaning out, or staying consistent, you see the full picture without clutter.
 
 ## Key Features
 
 ### 🏋️ Workouts That Grow With You
 
-- **128 Illustrated Exercises** - Build routines from a balanced library with Open-Exercise-Art vector illustrations, filter by muscle group, or start from sample studio plans
+- **128 Illustrated Exercises** - Build routines from a balanced library with clear visual exercise guides, filter by muscle group, or start from sample studio plans
 - **7-Day Muscle Map & Post-Workout Summary** - Interactive front/back muscle heatmaps show your effective weekly volume across primary and secondary muscles
 - **Live Sessions** - Run workouts and check off sets one by one with a Live Activity rest timer
 - **Supersets** - Pair exercises or build trisets (up to four exercises) with "Create Superset..." in the "..." menu of an exercise card or in the routine builder. Your sets alternate between them, with one rest after each round, and the rest timer names the exercise that comes next.
 - **Timed Sets & Hold Timer** - Switch any exercise from Reps to Time (5 seconds up to 60 minutes) for planks, isometric holds, and cardio warm-ups or cool-downs
 - **Adjust While You Train** - "Add Set" sits under every exercise and shows your rest time; touch and hold it to add a drop set. Add exercises during a workout, or remove and replace an exercise for this workout only, without changing your routine.
-- **Notes** - "Add Note" keeps a note for this workout only. "Add Sticky Note" stays with the exercise and shows every time it comes up, perfect for a seat setting or a form cue.
+- **Notes & Pinned Cues** - "Add Note" keeps a note for this workout only. "Add Sticky Note" stays with the exercise every time it comes up - ideal for a seat setting or a form cue - and is preserved when exporting and importing routines.
 - **Smart Progression** - Equipment-aware suggestions based on your last performance (barbell, dumbbell, machine, cable, kettlebell, bodyweight), with clean 0.5 lb rounding in imperial mode
 - **Drop Sets** - Stagnation detected? The app suggests a drop set with -20 % weight, right in your session. Tap to add.
 - **RIR Badges** - Set target Reps in Reserve per exercise; a color-coded badge keeps intensity honest during your workout.
@@ -46,12 +46,12 @@ Most fitness apps make you choose: workout logger, habit tracker, or body-comp a
 - **Six Categories** - Nutrition, recovery, movement, mindset, substance, custom
 - **Curated Templates** - Start fast with proven habit definitions
 - **Streaks** - Reward consistency without punishing slip-ups
-- **HealthKit Bridge** - Pull in steps, mindful minutes, sunscreen and more
+- **Apple Health Sync** - Pull in steps, mindful minutes, sunscreen, and more so qualifying habits update automatically
 
 ### 💯 Your Body Score - A Single Number
 
 - **0 to 100 Score** - Combines body fat %, waist-to-height, and lean mass index
-- **Age- and Sex-Aware** - Calibrated against Gallagher (2000) and AHA references
+- **Age- and Sex-Aware** - Calibrated against established clinical body-composition references for your age and biological sex
 - **30-Day Sparkline** - See real movement, not smoothed estimates
 - **Honest Tier Feedback** - Athletic, healthy, average, watch, risk
 - **No Component Penalty** - Missing inputs reduce the denominator, not your score
@@ -69,7 +69,8 @@ Most fitness apps make you choose: workout logger, habit tracker, or body-comp a
 - **Now vs. Trends** - A "Today" check-in snapshot plus a dedicated "Trends" view with charts, Body Map, and insights
 - **Tight Trend Charts** - Interactive charts with focused Y-axis scaling, goal target lines, and customizable time ranges (including 3-month view)
 - **Symmetry & Body Progress** - Compare left and right limb measurements and review body composition shifts over time
-- **Science-Backed Insights** - Cited explanations for body recomposition, metabolic changes, and circumference trends
+- **Science-Backed Insights** - Clear, research-backed explanations for body recomposition, metabolic changes, and circumference trends
+- **Caffeine & Workout Insights (Pro)** - See how your daily caffeine intake from Apple Health relates to your training volume over time, computed privately on your device
 - **Logging Streaks** - Stay motivated with streak tracking and milestone celebrations
 
 ### 🎯 Goal Setting
@@ -82,7 +83,7 @@ Most fitness apps make you choose: workout logger, habit tracker, or body-comp a
 - **Face ID Protected** - Photos stay private with biometric authentication
 - **Pose-Aware** - Organize by front, back, side-left, and side-right
 - **Before & After** - Visual progress alongside your measurements
-- **iCloud Sync** - Photos sync securely across your devices via CloudKit
+- **iCloud Sync** - Photos sync securely across your devices through your private iCloud account
 
 ### 💊 Supplement Tracking
 
@@ -97,13 +98,14 @@ Most fitness apps make you choose: workout logger, habit tracker, or body-comp a
 ### ❤️ Apple Health Integration
 
 - **Two-Way Sync** - Read from and write to Apple Health automatically
-- **Incremental Auto-Sync** - Uses HealthKit observers and incremental sync windows (with staggered launch sync so startup stays instant)
-- **Import History** - Pull up to 365 days of weight, body fat, lean mass, and waist data from HealthKit on demand
-- **Multiple Metrics** - Weight, body fat, BMI, lean body mass, waist circumference, BMR, steps, mindful minutes
+- **Quiet Automatic Sync** - Keeps new measurements up to date automatically in the background while startup stays instant
+- **Import History** - Pull up to 365 days of weight, body fat, lean mass, and waist data from Apple Health on demand
+- **Multiple Metrics** - Weight, body fat, BMI, lean body mass, waist circumference, BMR, steps, mindful minutes, and dietary caffeine
+- **Opt-In Workout Export** - Optionally save finished workouts to Apple Health automatically, with built-in Apple Watch duplicate protection so sessions are never counted twice
 
 ### ☁️ iCloud Sync
 
-- **Seamless Multi-Device** - Measurements, goals, workouts, habits, and progress photos sync via CloudKit
+- **Seamless Multi-Device** - Measurements, goals, workouts, habits, and progress photos sync privately across your devices with iCloud
 - **Sync Status Dashboard** - See sync status, last sync time, and force sync on demand
 - **Deduplication Tool** - Background maintenance to keep synced records clean
 
@@ -117,7 +119,7 @@ Most fitness apps make you choose: workout logger, habit tracker, or body-comp a
 
 ### 🧭 Five Clear Tabs
 
-**Today** (daily check-in & Body Score) · **Trends** (charts, Body Map & insights) · **Log** (unified bento hub for workouts, measurements, habits & supplements) · **Photos** (visual progress) · **Goals** (targets and milestones)
+**Today** (daily check-in & Body Score) · **Trends** (charts, Body Map & insights) · **Log** (calm unified hub for workouts, measurements, habits & supplements) · **Photos** (visual progress) · **Goals** (targets and milestones)
 
 ### 🖥️ Adaptive Layouts for iPhone Duo, iPad & Mac
 
@@ -125,9 +127,10 @@ Most fitness apps make you choose: workout logger, habit tracker, or body-comp a
 - **Balanced Today Dashboard** - Wide displays pair your Body Score and composition tiles with a 30-day Weight Trend mini-chart and a 7-day Workouts & Muscles Trained summary
 - **Wide-Canvas Clarity** - Spacious layout for the 13-zone Body Map, workout library, and summary views
 
-### 🌍 Localization
+### 🌍 Languages & Access
 
 - **11 Languages** - English, German, Spanish, French, Italian, Japanese, Korean, Norwegian, Portuguese (Brazilian), Swedish, and Chinese (Simplified)
+- **Organization Access** - Redeem an access code from your workplace, university, or partner directly in Settings or on the Pro screen
 
 ## Screenshots
 

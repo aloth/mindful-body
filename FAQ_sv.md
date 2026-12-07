@@ -5,10 +5,13 @@
 ## Allmänt
 
 ### Vad är Mindful Body?
-Mindful Body är en iOS-app som kombinerar träningslogg, vanespårare och kroppssammansättning i ett integritetsfokuserat paket. Bygg rutiner från 128 illustrerade övningar, följ dagliga vanor, logga mätningar på en interaktiv Kroppskarta och se ett enda tal, ditt Body Score, fånga hur allt hänger ihop.
+Mindful Body samlar dina träningar, kroppsmått, dagliga vanor och tillskott på en lugn och privat plats för iPhone, iPad och Mac. Bygg rutiner från 128 illustrerade övningar, följ dagliga vanor, logga mätningar på en interaktiv Kroppskarta och följ ett ärligt tal, ditt Body Score.
 
 ### Är Mindful Body gratis?
 Mindful Body erbjuder en 7 dagars gratis provperiod. Därefter kan du fortsätta med en månads- eller årsprenumeration, eller ett engångsköp för livstidsåtkomst.
+
+### Stöder Mindful Body Organisationsåtkomst?
+Ja. Om din arbetsplats, ditt universitet eller en partnerorganisation ger dig en åtkomstkod kan du lösa in den i Inställningar eller på Pro-skärmen för att låsa upp Mindful Body Pro. Endast aktiveringskoden, valfritt organisationsnamn, app-ID och ett slumpmässigt installations-ID skickas för verifiering - aldrig dina träningspass eller hälsodata.
 
 ### Vilka enheter stöder Mindful Body?
 Mindful Body fungerar på iPhone, iPad och moderna Mac-datorer (via iPad-kompatibilitet) med iOS 17 eller senare.
@@ -19,7 +22,7 @@ Mindful Body är fullt lokaliserad på 11 språk: engelska, tyska, spanska, fran
 ## Träningar
 
 ### Hur fungerar Träningar i Mindful Body?
-Bygg rutiner från 128 illustrerade övningar (med vektorillustrationer från Open-Exercise-Art och muskelfiltrering) eller börja med färdiga studioplaner. När du tränar kör du ett livepass och bockar av set ett i taget. Appen sparar varje arbetsset så att du får en riktig historik att bygga vidare på.
+Bygg rutiner från 128 illustrerade övningar (med tydliga visuella övningsguider och muskelfiltrering) eller börja med färdiga studioplaner. När du tränar kör du ett livepass och bockar av set ett i taget. Appen sparar varje arbetsset så att du får en riktig historik att bygga vidare på.
 
 Du kan också anpassa en Träning medan den pågår. "Lägg till set" under varje övning lägger till ett set och visar din vilotid; håll inne knappen för att lägga till ett dropset i stället. "Lägg till övningar" efter den sista övningen lägger till en övning bara för det här passet. "..."-menyn på varje övningskort erbjuder "Ersätt övning" och "Ta bort övning", som bara ändrar det aktuella passet och lämnar din rutin oförändrad. När du ersätter en övning stannar set du redan slutfört kvar hos den gamla övningen i historiken; "Ta bort övning" frågar först om du redan har loggat set.
 
@@ -33,13 +36,16 @@ I rutinbyggaren byter du valfri övning från "Reps" till "Tid" och väljer en m
 Under Träningar visar "7-dagars muskelkarta" vilka muskelgrupper du har tränat den senaste veckan med effektiva arbetsset (1,0x för primära muskler, 0,5x för sekundära muskler), och du får en muskelöversikt för fram- och baksida när du avslutar en Träning. Under Trender samlar den interaktiva "Kroppskarta" med 13 zoner muskelaktivitet, omkretsmätningar och jämförelser av "Symmetri" mellan vänster och höger sida.
 
 ### Kan jag lägga till anteckningar på en övning?
-Ja. "..."-menyn på varje övningskort har två typer av anteckningar. "Lägg till anteckning" sparar en anteckning bara för det här passet. "Lägg till fäst anteckning" stannar kvar hos övningen och visas varje gång den kommer upp, vilket är smidigt för en sitsinställning eller en teknikpåminnelse.
+Ja. "..."-menyn på varje övningskort har två typer av anteckningar. "Lägg till anteckning" sparar en anteckning bara för det här passet. "Lägg till fäst anteckning" stannar kvar hos övningen och visas varje gång den kommer upp, vilket är smidigt för en sitsinställning eller en teknikpåminnelse. Fästa övningsanteckningar bevaras även när du exporterar och importerar träningsrutiner.
 
 ### Vad är "smart progression"?
 Efter varje pass tittar Mindful Body på din senaste prestation och föreslår nästa höjning. Steget anpassas efter utrustningen: skivstång, maskin och kabel ökar i steg om 2,5 kg; hantel och kettlebell i 1,0 kg; kroppsvikt och kondition ändrar inte vikt. Regeln: om alla toppset nådde ditt övre repsmål, höj vikten. Om alla toppset nådde ditt nedre repsmål, håll kvar. Annars, sänk ett steg.
 
 ### Kan jag se hur min Träning påverkar kroppssammansättningen?
 Ja. Fliken Trender lyfter fram korsinsikter för fettfri massa kopplade till din träningsvolym så att du ser hur arbetet syns på kroppen, inte bara på skivstången.
+
+### Hur fungerar insikter om koffein och träning?
+I Mindful Body Pro jämför Insikter ditt dagliga koffeinintag från Apple Hälsa med din träningsvolym över tid. Allt beräknas privat på din enhet så att du kan se hur koffeinvanor hänger ihop med dina pass.
 
 ### Stöder Mindful Body enheten Imperial i Träningar?
 Ja. Växla mellan "Metrisk" och "Imperial" i Inställningar så byter vikter, setinmatning, förslag för progression och dropset, viktskivekalkylator och volymmärken till lb med ren avrundning på 0,5 lb. Lagringen sker fortsatt i kg i bakgrunden så att din historik förblir konsekvent om du byter tillbaka.
@@ -53,7 +59,7 @@ Vanor finns i tre lägen: Undvik (t.ex. "Ingen alkohol"), Gör det (t.ex. "Dagli
 Varje vana följer en svit som belönar kontinuitet. Tillfälliga snedsteg straffar dig inte för alltid - sviten nollställs bara och du börjar om på nytt.
 
 ### Kan vanor läsa från Apple Health?
-Ja. HealthKit-bryggan kan hämta steg, medvetna minuter, solskydd och andra mätvärden som stöds så att berörda vanor uppdateras automatiskt.
+Ja. Apple Hälsa-synk kan hämta steg, medvetna minuter, solskydd och andra mätvärden som stöds så att berörda vanor uppdateras automatiskt.
 
 ## Body Score
 
@@ -61,7 +67,7 @@ Ja. HealthKit-bryggan kan hämta steg, medvetna minuter, solskydd och andra mät
 Body Score är ett enda tal från 0 till 100 som kombinerar kroppsfettprocent (40 %), midja-till-längd-kvot (30 %) och fettfri massaindex (20 %). När kroppsfett saknas kliver BMI in i stället (30 %). En 30-dagars trendbonus bidrar med upp till 10 %.
 
 ### Tar Body Score hänsyn till ålder och kön?
-Ja. Poängen är kalibrerad mot referenser från Gallagher (2000) och AHA och justeras efter ålder (18-39 baslinje; 40-59 +1 procentenhet ideal / +2 acceptabel övre gräns; 60+ +3/+4) och biologiskt kön.
+Ja. Poängen är kalibrerad mot etablerade kliniska referenser för kroppssammansättning och justeras efter ålder (18-39 baslinje; 40-59 +1 procentenhet ideal / +2 acceptabel övre gräns; 60+ +3/+4) och biologiskt kön.
 
 ### Varför blir inte mitt poäng lägre när jag saknar data?
 Det är avsiktligt. Saknade komponenter minskar nämnaren i stället för att nollställa poängen. Du straffas inte för att du inte har en kroppsfettvåg ännu.
@@ -101,7 +107,7 @@ Gå till avsnittet Kosttillskott och skapa dina egna (protein, kreatin, vitamine
 Ja. Översikten visar ditt totala intag för varje kosttillskott.
 
 ### Synkas kosttillskottsloggar via iCloud?
-Ja. Kosttillskottsloggar synkas sömlöst via CloudKit, precis som mätningar, Träningar, vanor och Mål.
+Ja. Kosttillskottsloggar synkas sömlöst via ditt privata iCloud-konto, precis som mätningar, Träningar, vanor och Mål.
 
 ### Kan jag ange när varje kosttillskott ska tas?
 Ja. Lägg till tidpunktstips som "morgon", "före passet", "efter passet" eller "före läggdags". Du kan ange flera tider och lägga till egna.
@@ -115,15 +121,15 @@ Ja. Dagligen, specifika dagar, var N:te dag eller cykler som X dagar på / Y dag
 Absolut. Foton ligger i appens privata behållare, aldrig i din kamerarulle eller ditt bildbibliotek. Skydd med Face ID/lösenkod ger ett extra lager säkerhet.
 
 ### Synkas framstegsfoton mellan enheter?
-Ja. När iCloud-synkronisering är aktiverat synkas framstegsfoton säkert via CloudKit som krypterade resurser.
+Ja. När iCloud-synkronisering är aktiverat synkas framstegsfoton säkert via ditt privata iCloud-konto som krypterade filer.
 
 ## iCloud-synkronisering
 
 ### Vad synkas via iCloud?
-Mätningar, Mål, Träningar, vanor, kosttillskottsloggar och framstegsfoton synkas via CloudKit mellan iPhone, iPad och moderna Mac-datorer (via iPad-kompatibilitet).
+Mätningar, Mål, Träningar, vanor, kosttillskottsloggar och framstegsfoton synkas via ditt privata iCloud-konto mellan iPhone, iPad och moderna Mac-datorer (via iPad-kompatibilitet).
 
 ### Vad stannar kvar på min enhet?
-Inställningar, preferenser, HealthKit-data och prenumerationsstatus förblir lokala.
+Inställningar, preferenser, Apple Hälsa-data och prenumerationsstatus förblir lokala.
 
 ### Varför måste jag starta om appen efter att ha aktiverat iCloud?
 Databaskonfigurationen (lokal vs. moln) ställs in när appen startar. En omstart tillämpar ändringen.
@@ -131,13 +137,16 @@ Databaskonfigurationen (lokal vs. moln) ställs in när appen startar. En omstar
 ## Apple Health
 
 ### Vilka data läser Mindful Body från Apple Health?
-Vikt, kroppsfettprocent, BMI, fettfri kroppsmassa, midjemått, steg och medvetna minuter (för vanor).
+Vikt, kroppsfettprocent, BMI, fettfri kroppsmassa, midjemått, koffein (för Insikter), steg och medvetna minuter (för vanor).
 
 ### Vilka data skriver Mindful Body till Apple Health?
-Vikt, kroppsfett, BMI, fettfri kroppsmassa, midjemått och basal energiförbrukning. Du kan slå av och på detta per mätvärde.
+Vikt, kroppsfett, BMI, fettfri kroppsmassa, midjemått, basal energiförbrukning och (när det är aktiverat) slutförda träningspass. Du kan slå av och på varje alternativ i Inställningar.
+
+### Kan Mindful Body spara träningar i Apple Hälsa utan att duplicera Apple Watch-pass?
+Ja. Valfri träningsexport loggar slutförda träningspass automatiskt till Apple Hälsa. Inbyggt dubblettskydd för Apple Watch kontrollerar överlappande pass från klockan (både när du avslutar och om ett Watch-pass synkas strax efteråt), så att pass aldrig räknas dubbelt.
 
 ### Hur fungerar automatisk Apple Health-synk vid start?
-Automatisk synk använder HealthKit-observatörer och hämtar bara ändringar sedan senaste synken (med en kort marginal, begränsad till högst 90 dagar), och körs fördröjt efter första bildrutan så att appen öppnas smidigt. Fullständig 365-dagars återfyllnad körs bara när du gör en manuell import i Inställningar.
+Automatisk synk hämtar bara nyliga ändringar sedan senaste uppdateringen (upp till 90 dagar) direkt efter start så att appen öppnas smidigt. Fullständig 365-dagars import körs bara när du gör en manuell import i Inställningar.
 
 ## Avancerad Träning
 

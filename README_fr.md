@@ -7,12 +7,12 @@
 [![Platform](https://img.shields.io/badge/Platform-iOS_17+-lightgrey?logo=apple)](https://developer.apple.com/ios/)
 
 <p align="center">
-  <img src="docs/assets/hero-devices.png" alt="Mindful Body, app de suivi d'entraînement, d'habitudes et de composition corporelle pour iPhone avec HealthKit et synchronisation iCloud" width="760">
+  <img src="docs/assets/hero-devices.png" alt="Mindful Body, app de suivi d'entraînement, d'habitudes et de composition corporelle pour iPhone avec Apple Santé et synchronisation iCloud" width="760">
 </p>
 
-**Entraîne. Mesure. Transforme.** Crée des routines d'entraînement à partir de 128 exercices illustrés, visualise les muscles sollicités sur une Carte corporelle interactive à 13 zones, construis des habitudes quotidiennes, enregistre chaque mesure et regarde un seul chiffre - ton **Body Score** - résumer l'ensemble de ta progression.
+**Entraîne-toi avec clarté. Vois comment tout se relie.** Crée des routines à partir de 128 exercices illustrés, visualise les muscles sollicités sur une Carte corporelle interactive à 13 zones, bâtis des habitudes quotidiennes, enregistre chaque mesure et suis un seul indicateur honnête - ton **Body Score**.
 
-Mindful Body est l'application axée sur la confidentialité pour le suivi d'entraînement, des habitudes et de la composition corporelle sur iPhone, iPad et Mac (via la compatibilité iPad). Intégration complète avec Apple Santé, synchronisation iCloud privée et zéro publicité.
+Mindful Body réunit tes entraînements, tes mensurations, tes habitudes quotidiennes et tes compléments dans un espace calme et privé sur iPhone, iPad et Mac. Synchronisation bidirectionnelle avec Apple Santé, exportation optionnelle des entraînements avec protection contre les doublons de l'Apple Watch, synchronisation iCloud privée et zéro publicité.
 
 **[Site web](https://mindfulbody.alexloth.com/)** · **[Politique de confidentialité](https://mindfulbody.alexloth.com/privacy.html)** · Fait partie de la famille **Mindful Apps**, aux côtés de [Mindful Coffee](https://github.com/aloth/mindful-coffee).
 
@@ -20,19 +20,19 @@ Mindful Body est l'application axée sur la confidentialité pour le suivi d'ent
 
 ## Pourquoi Mindful Body ?
 
-La plupart des applis de fitness te forcent à choisir : journal d'entraînement, suivi d'habitudes ou application de composition corporelle. Mindful Body réunit les trois dans un seul ensemble respectueux de ta vie privée, reliés par un seul chiffre qui te montre où tu en es vraiment. Que tu sois en sèche, en prise de masse, en travail de force ou simplement à la recherche de régularité, Mindful Body te montre la vue d'ensemble et la prochaine étape.
+La plupart des applis de fitness séparent entraînement, habitudes quotidiennes et composition corporelle dans des outils distincts. Mindful Body les rassemble dans un espace calme et privé, reliés par un seul chiffre clair qui reflète ta progression au fil du temps. Que tu travailles la force, la sèche ou la régularité, tu gardes une vue d'ensemble sans superflu.
 
 ## Fonctionnalités principales
 
 ### 🏋️ Des entraînements qui évoluent avec toi
 
-- **128 exercices illustrés** - Crée des routines à partir d'une bibliothèque équilibrée avec des illustrations vectorielles Open-Exercise-Art, filtre par groupe musculaire ou démarre avec des plans de studio prêts à l'emploi
+- **128 exercices illustrés** - Crée des routines à partir d'une bibliothèque équilibrée dotée de repères visuels clairs, filtre par groupe musculaire ou démarre avec des plans de studio prêts à l'emploi
 - **Carte musculaire 7 jours et résumé de séance** - Des cartes thermiques musculaires interactives avant/arrière affichent ton volume hebdomadaire effectif pour les muscles principaux et secondaires
 - **Séances en direct** - Lance tes entraînements et coche tes séries une par une avec un minuteur de repos en Activité en direct
 - **Supersets** - Associe deux exercices ou crée des trisets (jusqu'à quatre exercices) avec « Créer un superset... » dans le menu « ... » d'une carte d'exercice ou dans l'éditeur de routine. Tes séries alternent entre eux, avec un seul temps de repos après chaque tour, et le minuteur de repos affiche l'exercice suivant.
 - **Séries chronométrées et minuteur de maintien** - Passe n'importe quel exercice de Reps à Durée (de 5 secondes à 60 minutes) pour le gainage, les maintiens isométriques et les échauffements ou retours au calme cardio
 - **Ajuste pendant l'entraînement** - « Ajouter une série » se trouve sous chaque exercice et affiche ton temps de repos ; maintiens le bouton pour ajouter un drop set. Ajoute des exercices pendant un entraînement, ou retire et remplace un exercice pour cette séance uniquement, sans modifier ta routine.
-- **Notes** - « Ajouter une note » enregistre une note pour cet entraînement uniquement. « Ajouter une note épinglée » reste attachée à l'exercice et s'affiche à chaque fois, idéal pour un réglage de siège ou un repère technique.
+- **Notes et repères épinglés** - « Ajouter une note » enregistre une note pour cette séance uniquement. « Ajouter une note épinglée » reste attachée à l'exercice à chaque séance - idéal pour un réglage de siège ou un repère technique - et est conservée lors de l'exportation et de l'importation de routines.
 - **Progression intelligente** - Suggestions adaptées à l'équipement selon ta dernière performance (barre, haltères, machine, poulie, kettlebell, poids du corps), avec un arrondi net à 0,5 lb en mode Impérial
 - **Drop sets** - Stagnation détectée ? L'app suggère un drop set à -20 % de poids, directement dans ta séance. Touche pour l'ajouter.
 - **Badges RIR** - Définis un objectif de Reps in Reserve par exercice ; un badge coloré t'aide à garder une intensité honnête pendant l'entraînement.
@@ -46,12 +46,12 @@ La plupart des applis de fitness te forcent à choisir : journal d'entraînement
 - **Six catégories** - Nutrition, récupération, mouvement, état d'esprit, substances, personnalisé
 - **Modèles prêts à l'emploi** - Démarre rapidement avec des habitudes éprouvées
 - **Séries (streaks)** - Récompense la régularité sans punir les écarts
-- **Passerelle HealthKit** - Récupère les pas, les minutes de pleine conscience, la crème solaire et plus encore
+- **Synchronisation Apple Santé** - Récupère les pas, les minutes de pleine conscience, la crème solaire et plus encore pour mettre à jour tes habitudes automatiquement
 
 ### 💯 Ton Body Score - Un seul chiffre
 
 - **Score de 0 à 100** - Combine le pourcentage de masse grasse, le rapport tour de taille/taille et l'indice de masse maigre
-- **Adapté à l'âge et au sexe** - Calibré sur les références de Gallagher (2000) et de l'AHA
+- **Adapté à l'âge et au sexe** - Calibré d'après des références cliniques reconnues en composition corporelle selon ton âge et ton sexe biologique
 - **Courbe sur 30 jours** - Observe la vraie évolution, pas des estimations lissées
 - **Niveaux honnêtes** - Athlétique, Sain, Moyen, À surveiller, Risque
 - **Aucune pénalité en cas d'oubli** - Les données manquantes réduisent le dénominateur, jamais ton score
@@ -69,7 +69,8 @@ La plupart des applis de fitness te forcent à choisir : journal d'entraînement
 - **Aujourd'hui vs Tendances** - Un bilan instantané dans « Aujourd'hui » et une vue dédiée « Tendances » avec graphiques, Carte corporelle et analyses
 - **Graphiques de tendance précis** - Graphiques interactifs avec échelle Y ajustée, lignes d'objectif et périodes personnalisables (dont la vue sur 3 mois)
 - **Symétrie et progression corporelle** - Compare les mensurations gauche et droite et analyse l'évolution de ta composition corporelle dans le temps
-- **Analyses fondées sur la science** - Explications sourcées sur la recomposition corporelle, les changements métaboliques et l'évolution des mensurations
+- **Insights fondés sur la science** - Explications claires et documentées sur la recomposition corporelle, les changements métaboliques et l'évolution des mensurations
+- **Insights caféine et entraînement (Pro)** - Observe comment ta consommation quotidienne de caféine issue d'Apple Santé se relie à ton volume d'entraînement, calculé en toute confidentialité sur ton appareil
 - **Séries d'enregistrement** - Reste motivé grâce au suivi de régularité et aux célébrations de jalons
 
 ### 🎯 Définition d'Objectifs
@@ -82,7 +83,7 @@ La plupart des applis de fitness te forcent à choisir : journal d'entraînement
 - **Protégées par Face ID** - Tes photos restent privées grâce à l'authentification biométrique
 - **Organisées par pose** - Classe tes photos par face, dos, profil gauche et profil droit
 - **Avant et après** - Visualise ta progression aux côtés de tes mesures
-- **Synchronisation iCloud** - Les photos se synchronisent de manière sécurisée entre tes appareils via CloudKit
+- **Synchronisation iCloud** - Les photos se synchronisent de manière sécurisée entre tes appareils via ton compte iCloud privé
 
 ### 💊 Suivi des compléments
 
@@ -97,13 +98,14 @@ La plupart des applis de fitness te forcent à choisir : journal d'entraînement
 ### ❤️ Intégration Apple Santé
 
 - **Synchronisation bidirectionnelle** - Lis et écris automatiquement dans Apple Santé
-- **Synchronisation incrémentale automatique** - Utilise les observateurs HealthKit et des fenêtres incrémentales (avec un lancement différé pour un démarrage instantané)
-- **Importation de l'historique** - Récupère jusqu'à 365 jours de données de poids, masse grasse, masse maigre et tour de taille depuis HealthKit à la demande
-- **Nombreuses mesures** - Poids, masse grasse, IMC, masse maigre, tour de taille, métabolisme basal, pas, minutes de pleine conscience
+- **Synchronisation automatique fluide** - Met à jour tes nouvelles mesures en arrière-plan tout en gardant un démarrage instantané
+- **Importation de l'historique** - Récupère jusqu'à 365 jours de données de poids, masse grasse, masse maigre et tour de taille depuis Apple Santé à la demande
+- **Nombreuses mesures** - Poids, masse grasse, IMC, masse maigre, tour de taille, métabolisme basal, pas, minutes de pleine conscience et caféine
+- **Exportation optionnelle des entraînements** - Enregistre automatiquement tes séances terminées dans Apple Santé, avec protection intégrée contre les doublons de l'Apple Watch pour ne jamais rien compter deux fois
 
 ### ☁️ Synchronisation iCloud
 
-- **Multi-appareils fluide** - Mesures, objectifs, entraînements, habitudes et photos de progression se synchronisent via CloudKit
+- **Multi-appareils fluide** - Mesures, objectifs, entraînements, habitudes et photos de progression se synchronisent de manière privée via iCloud
 - **Tableau d'état de synchronisation** - Consulte l'état, l'heure de la dernière synchronisation et force une synchronisation à la demande
 - **Outil de déduplication** - Maintenance en arrière-plan pour garder tes données synchronisées propres
 
@@ -117,7 +119,7 @@ La plupart des applis de fitness te forcent à choisir : journal d'entraînement
 
 ### 🧭 Cinq onglets clairs
 
-**Aujourd'hui** (bilan quotidien et Body Score) · **Tendances** (graphiques, Carte corporelle et analyses) · **Enregistrer** (hub bento unifié pour entraînements, mesures, habitudes et compléments) · **Photos** (progression visuelle) · **Objectifs** (cibles et jalons)
+**Aujourd'hui** (bilan quotidien et Body Score) · **Tendances** (graphiques, Carte corporelle et Insights) · **Enregistrer** (espace unifié pour entraînements, mesures, habitudes et compléments) · **Photos** (progression visuelle) · **Objectifs** (cibles et jalons)
 
 ### 🖥️ Mises en page adaptatives pour iPhone Duo, iPad et Mac
 
@@ -125,9 +127,10 @@ La plupart des applis de fitness te forcent à choisir : journal d'entraînement
 - **Tableau de bord Aujourd'hui équilibré** - Sur grand écran, le Body Score et vos mesures s'accompagnent d'une courbe de poids sur 30 jours et d'un résumé des séances et muscles travaillés sur 7 jours
 - **Clarté grand écran** - Mise en page aérée pour la carte corporelle à 13 zones, la bibliothèque d'exercices et les synthèses
 
-### 🌍 Localisation
+### 🌍 Langues et accès
 
 - **11 langues** - Anglais, allemand, espagnol, français, italien, japonais, coréen, norvégien, portugais (Brésil), suédois et chinois (simplifié)
+- **Accès organisation** - Active un code fourni par ton entreprise, ton université ou un partenaire directement dans Réglages ou depuis l'écran Pro
 
 ## Captures d'écran
 

@@ -7,12 +7,12 @@
 [![Platform](https://img.shields.io/badge/Platform-iOS_17+-lightgrey?logo=apple)](https://developer.apple.com/ios/)
 
 <p align="center">
-  <img src="docs/assets/hero-devices.png" alt="Mindful Body, app de Workouts, hábitos y composición corporal para iPhone con HealthKit y sincronización iCloud" width="760">
+  <img src="docs/assets/hero-devices.png" alt="Mindful Body, app de entrenamientos, hábitos y composición corporal para iPhone con Apple Salud y sincronización iCloud" width="760">
 </p>
 
-**Entrena. Registra. Transforma.** Crea rutinas de entrenamiento a partir de 128 ejercicios ilustrados, visualiza los músculos trabajados en un Mapa corporal interactivo de 13 zonas, construye hábitos diarios, registra cada medición y observa cómo un solo número - tu **Body Score** - refleja cómo todo encaja.
+**Entrena con claridad. Descubre cómo todo se conecta.** Crea rutinas a partir de 128 ejercicios ilustrados, visualiza los músculos trabajados en un Mapa corporal interactivo de 13 zonas, cultiva hábitos diarios, registra cada medición y sigue un único número honesto - tu **Body Score**.
 
-Mindful Body es la app de Workouts, hábitos y composición corporal centrada en la privacidad para iPhone, iPad y Mac (vía compatibilidad con iPad). Integración completa con Apple Health, sincronización privada en iCloud y cero anuncios.
+Mindful Body reúne tus entrenamientos, medidas corporales, hábitos diarios y suplementos en un espacio sereno y privado para iPhone, iPad y Mac. Sincronización bidireccional con Apple Salud, exportación opcional de entrenamientos con protección frente a duplicados del Apple Watch, sincronización privada en iCloud y cero anuncios.
 
 **[Sitio web](https://mindfulbody.alexloth.com/)** · **[Política de privacidad](https://mindfulbody.alexloth.com/privacy.html)** · Parte de la familia **Mindful Apps**, junto con [Mindful Coffee](https://github.com/aloth/mindful-coffee).
 
@@ -20,19 +20,19 @@ Mindful Body es la app de Workouts, hábitos y composición corporal centrada en
 
 ## ¿Por qué Mindful Body?
 
-La mayoría de las apps de fitness te obligan a elegir: registro de entrenamientos, seguimiento de hábitos o app de composición corporal. Mindful Body reúne las tres en un paquete centrado en la privacidad, conectadas por un solo número que te dice cómo vas realmente. Ya sea definiendo, ganando volumen, desarrollando fuerza o simplemente manteniendo la constancia, Mindful Body te muestra el panorama completo y el siguiente paso.
+La mayoría de las apps de fitness separan entrenamientos, hábitos diarios y medidas corporales en herramientas distintas. Mindful Body los reúne en un espacio sereno y privado, unidos por un único valor claro que refleja tu evolución con el tiempo. Ya sea ganando fuerza, definiendo o manteniendo la constancia, ves el panorama completo sin distracciones.
 
 ## Características clave
 
 ### 🏋️ Workouts que crecen contigo
 
-- **128 ejercicios ilustrados** - Crea rutinas desde una biblioteca equilibrada con ilustraciones vectoriales de Open-Exercise-Art, filtra por grupo muscular o empieza con planes de gimnasio de ejemplo
+- **128 ejercicios ilustrados** - Crea rutinas desde una biblioteca equilibrada con guías visuales claras, filtra por grupo muscular o empieza con planes de gimnasio de ejemplo
 - **Mapa muscular de 7 días y resumen post-Workout** - Mapas de calor musculares interactivos (frontal y posterior) que muestran tu volumen semanal efectivo en músculos primarios y secundarios
 - **Sesiones en vivo** - Ejecuta tus Workouts y marca las series una a una con un temporizador de descanso en Actividad en directo
 - **Superseries** - Combina ejercicios o crea triseries (hasta cuatro ejercicios) con "Crear superserie..." en el menú "..." de una tarjeta de ejercicio o en el editor de rutinas. Tus series se alternan entre ellos, con un descanso tras cada ronda, y el temporizador de descanso indica el siguiente ejercicio.
 - **Series cronometradas y temporizador isométrico** - Cambia cualquier ejercicio de Reps a Tiempo (de 5 segundos hasta 60 minutos) para planchas, ejercicios isométricos y calentamientos o enfriamientos de cardio
 - **Ajusta mientras entrenas** - "Añadir serie" está debajo de cada ejercicio y muestra tu tiempo de descanso; mantenlo pulsado para añadir un drop set. Usa "Añadir ejercicios" durante un Workout, o elige "Quitar ejercicio" y "Reemplazar ejercicio" solo para esta sesión, sin cambiar tu rutina.
-- **Notas** - "Añadir nota" guarda una nota solo para este Workout. "Añadir nota fija" se queda con el ejercicio y aparece cada vez que vuelve a tocar, ideal para el ajuste del asiento o una indicación de técnica.
+- **Notas y recordatorios fijados** - "Añadir nota" guarda una nota solo para este entrenamiento. "Añadir nota fija" se queda con el ejercicio cada vez que vuelve a tocar - ideal para el ajuste del asiento o una indicación de técnica - y se conserva al exportar e importar rutinas.
 - **Progresión inteligente** - Sugerencias adaptadas al equipo según tu último rendimiento (barra, mancuernas, máquina, polea, kettlebell, peso corporal), con redondeo limpio de 0,5 lb en modo Imperial
 - **Drop Sets** - ¿Estancamiento detectado? La app sugiere un drop set con -20 % de peso, directamente en tu sesión. Toca para añadirlo.
 - **Insignias RIR** - Define las Reps en reserva (RIR) objetivo por ejercicio; una insignia con código de color mantiene la intensidad bajo control durante el Workout.
@@ -46,12 +46,12 @@ La mayoría de las apps de fitness te obligan a elegir: registro de entrenamient
 - **Seis categorías** - Nutrición, recuperación, movimiento, mentalidad, sustancias y personalizada
 - **Plantillas seleccionadas** - Empieza rápido con definiciones de hábitos probadas
 - **Rachas** - Premia la constancia sin castigar los tropiezos
-- **Puente con HealthKit** - Importa pasos, minutos de atención plena, protector solar y más
+- **Sincronización con Apple Salud** - Importa pasos, minutos de atención plena, protector solar y más para actualizar tus hábitos automáticamente
 
 ### 💯 Tu Body Score - Un solo número
 
 - **Puntuación de 0 a 100** - Combina porcentaje de grasa corporal, relación cintura-altura e índice de masa magra
-- **Adaptado a edad y sexo** - Calibrado con Gallagher (2000) y referencias de la AHA
+- **Adaptado a edad y sexo** - Calibrado con referencias clínicas consolidadas de composición corporal según tu edad y sexo biológico
 - **Sparkline de 30 días** - Observa el movimiento real, no estimaciones suavizadas
 - **Niveles honestos** - Atlético, saludable, promedio, atención, riesgo
 - **Sin penalización por datos faltantes** - Los valores ausentes reducen el denominador, no tu puntuación
@@ -69,7 +69,8 @@ La mayoría de las apps de fitness te obligan a elegir: registro de entrenamient
 - **Ahora vs. Tendencias** - Un resumen diario en "Hoy" más una vista dedicada en "Tendencias" con gráficos, Mapa corporal e insights
 - **Gráficos de tendencias precisos** - Gráficos interactivos con eje Y ajustado, líneas de objetivo y rangos de tiempo personalizables (incluida la vista de 3 meses)
 - **Simetría y progreso corporal** - Compara mediciones de extremidades izquierdas y derechas y revisa la evolución de tu composición corporal con el tiempo
-- **Insights con base científica** - Explicaciones con citas sobre recomposición corporal, cambios metabólicos y tendencias de circunferencias
+- **Perspectivas con base científica** - Explicaciones claras y respaldadas por estudios sobre recomposición corporal, cambios metabólicos y tendencias de circunferencias
+- **Perspectivas de cafeína y entrenamiento (Pro)** - Descubre cómo se relaciona tu consumo diario de cafeína de Apple Salud con tu volumen de entrenamiento, calculado de forma privada en tu dispositivo
 - **Rachas de registro** - Mantén la motivación con seguimiento de rachas y celebraciones de hitos
 
 ### 🎯 Definición de Objetivos
@@ -82,7 +83,7 @@ La mayoría de las apps de fitness te obligan a elegir: registro de entrenamient
 - **Protegidas con Face ID** - Tus Fotos permanecen privadas mediante autenticación biométrica
 - **Organizadas por pose** - Clasifica por frente, espalda, lateral izquierdo y lateral derecho
 - **Antes y después** - Progreso visual junto a tus mediciones
-- **Sincronización iCloud** - Las Fotos se sincronizan de forma segura entre tus dispositivos vía CloudKit
+- **Sincronización iCloud** - Las Fotos se sincronizan de forma segura entre tus dispositivos a través de tu cuenta privada de iCloud
 
 ### 💊 Seguimiento de suplementos
 
@@ -97,13 +98,14 @@ La mayoría de las apps de fitness te obligan a elegir: registro de entrenamient
 ### ❤️ Integración con Apple Health
 
 - **Sincronización bidireccional** - Lee y escribe en Apple Health automáticamente
-- **Sincronización automática incremental** - Usa observadores de HealthKit y ventanas incrementales (con sincronización escalonada al abrir para mantener un inicio instantáneo)
-- **Importación de historial** - Importa hasta 365 días de peso, grasa corporal, masa magra y cintura desde HealthKit bajo demanda
-- **Múltiples métricas** - Peso, grasa corporal, IMC, masa corporal magra, circunferencia de cintura, TMB, pasos y minutos de atención plena
+- **Sincronización automática discreta** - Mantiene tus nuevas mediciones al día en segundo plano sin ralentizar la apertura de la app
+- **Importación de historial** - Importa hasta 365 días de peso, grasa corporal, masa magra y cintura desde Apple Salud bajo demanda
+- **Múltiples métricas** - Peso, grasa corporal, IMC, masa corporal magra, circunferencia de cintura, TMB, pasos, minutos de atención plena y cafeína
+- **Exportación opcional de entrenamientos** - Guarda automáticamente tus sesiones completadas en Apple Salud, con protección integrada frente a duplicados del Apple Watch para que nada se cuente dos veces
 
 ### ☁️ Sincronización iCloud
 
-- **Multidispositivo sin fricción** - Mediciones, Objetivos, Workouts, hábitos y Fotos de progreso se sincronizan vía CloudKit
+- **Multidispositivo sin fricción** - Mediciones, Objetivos, entrenamientos, hábitos y Fotos de progreso se sincronizan de forma privada mediante iCloud
 - **Panel de estado de sincronización** - Consulta el estado, la última hora de sincronización y fuerza una sincronización cuando quieras
 - **Herramienta de deduplicación** - Mantenimiento en segundo plano para mantener limpios los registros sincronizados
 
@@ -117,7 +119,7 @@ La mayoría de las apps de fitness te obligan a elegir: registro de entrenamient
 
 ### 🧭 Cinco pestañas claras
 
-**Hoy** (resumen diario y Body Score) · **Tendencias** (gráficos, Mapa corporal e insights) · **Registrar** (panel bento unificado para Workouts, mediciones, hábitos y suplementos) · **Fotos** (progreso visual) · **Objetivos** (metas e hitos)
+**Hoy** (resumen diario y Body Score) · **Tendencias** (gráficos, Mapa corporal y Perspectivas) · **Registrar** (espacio unificado para entrenamientos, mediciones, hábitos y suplementos) · **Fotos** (progreso visual) · **Objetivos** (metas e hitos)
 
 ### 🖥️ Diseños adaptables para iPhone Duo, iPad y Mac
 
@@ -125,9 +127,10 @@ La mayoría de las apps de fitness te obligan a elegir: registro de entrenamient
 - **Panel Hoy equilibrado** - En pantallas amplias combina el Body Score y las métricas con un minigráfico de tendencia de peso de 30 días y el resumen de entrenamientos y músculos de los últimos 7 días
 - **Claridad en gran formato** - Espaciado limpio para el Mapa Corporal de 13 zonas, la biblioteca de ejercicios y los resúmenes
 
-### 🌍 Localización
+### 🌍 Idiomas y acceso
 
 - **11 idiomas** - Inglés, alemán, español, francés, italiano, japonés, coreano, noruego, portugués (brasileño), sueco y chino (simplificado)
+- **Acceso para organizaciones** - Canjea un código de tu empresa, universidad o entidad colaboradora directamente en Ajustes o en la pantalla Pro
 
 ## Capturas de pantalla
 

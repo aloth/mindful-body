@@ -5,10 +5,13 @@
 ## Generale
 
 ### Che cos'è Mindful Body?
-Mindful Body è un'app iOS che unisce tracker di allenamenti, tracker di abitudini e tracker della composizione corporea in un unico pacchetto attento alla privacy. Crea routine da 128 esercizi illustrati, monitora le abitudini quotidiane, registra le misurazioni su una Mappa corporea interattiva e osserva un solo numero, il tuo Body Score, riassumere come sta andando il tutto.
+Mindful Body riunisce allenamenti, misure corporee, abitudini quotidiane e integratori in uno spazio calmo e privato per iPhone, iPad e Mac. Crea routine da 128 esercizi illustrati, monitora le abitudini quotidiane, registra le misurazioni su una Mappa corporea interattiva e segui un solo numero chiaro, il tuo Body Score.
 
 ### Mindful Body è gratuita?
 Mindful Body offre una prova gratuita di 7 giorni. In seguito puoi continuare con un abbonamento mensile o annuale, oppure con un acquisto una tantum a vita.
+
+### Mindful Body supporta Accesso organizzazione?
+Sì. Se la tua azienda, università o organizzazione partner fornisce un codice di accesso, puoi riscattarlo in Impostazioni o nella schermata Pro per sbloccare Mindful Body Pro. Per la verifica vengono inviati solo il codice di attivazione, il nome facoltativo dell'organizzazione, l'identificativo dell'app e un identificativo casuale di installazione - mai i tuoi allenamenti o dati sanitari.
 
 ### Quali dispositivi supporta Mindful Body?
 Mindful Body funziona su iPhone, iPad e Mac recenti (tramite compatibilità iPad) con iOS 17 o versioni successive.
@@ -19,7 +22,7 @@ Mindful Body è completamente localizzata in 11 lingue: inglese, tedesco, spagno
 ## Allenamenti
 
 ### Come funzionano gli allenamenti in Mindful Body?
-Crea routine da 128 esercizi illustrati (con illustrazioni vettoriali Open-Exercise-Art e filtro per gruppo muscolare) oppure parti da schede da palestra di esempio. Quando ti alleni, avvia una sessione dal vivo e spunta le serie una alla volta. L'app registra ogni serie allenante così hai una cronologia reale da cui imparare.
+Crea routine da 128 esercizi illustrati (con guide visive chiare e filtro per gruppo muscolare) oppure parti da schede da palestra di esempio. Quando ti alleni, avvia una sessione dal vivo e spunta le serie una alla volta. L'app registra ogni serie allenante così hai una cronologia reale da cui imparare.
 
 Puoi anche modificare un Workout mentre è in corso. "Aggiungi Serie" sotto ogni esercizio aggiunge una serie e mostra il tuo tempo di recupero; tienilo premuto per aggiungere invece una drop set. "Aggiungi esercizi" dopo l'ultimo esercizio aggiunge un esercizio solo a questo allenamento. Il menu "..." su ogni scheda esercizio offre "Sostituisci esercizio" e "Rimuovi esercizio", che modificano solo questa sessione e lasciano intatta la tua routine. Quando sostituisci un esercizio, le serie già completate restano nella cronologia con il vecchio esercizio; "Rimuovi esercizio" chiede conferma se hai già registrato delle serie.
 
@@ -33,13 +36,16 @@ Nel costruttore di routine, passa qualsiasi esercizio da "Rip." a "Tempo" e sceg
 In Allenamenti, la "Mappa muscolare 7 giorni" evidenzia i gruppi muscolari allenati nell'ultima settimana usando le serie allenanti effettive (1,0x per i muscoli primari, 0,5x per i muscoli secondari), e al termine di un allenamento ricevi un riepilogo muscolare fronte/retro. In Tendenze, la "Mappa corporea" interattiva a 13 zone riunisce attività muscolare, misurazioni delle circonferenze e confronti di "Simmetria" sinistra/destra.
 
 ### Posso aggiungere note a un esercizio?
-Sì. Il menu "..." su ogni scheda esercizio offre due tipi di note. "Aggiungi nota" conserva una nota solo per questo allenamento. "Aggiungi nota fissa" resta associata all'esercizio e appare ogni volta che lo ritrovi, molto utile per la regolazione di un sedile o un promemoria sulla tecnica.
+Sì. Il menu "..." su ogni scheda esercizio offre due tipi di note. "Aggiungi nota" conserva una nota solo per questo allenamento. "Aggiungi nota fissa" resta associata all'esercizio e appare ogni volta che lo ritrovi, molto utile per la regolazione di un sedile o un promemoria sulla tecnica. Le note fissate vengono inoltre mantenute quando esporti e importi le routine.
 
 ### Che cos'è la "progressione intelligente"?
 Dopo ogni sessione, Mindful Body analizza la tua ultima prestazione e suggerisce il salto successivo. L'incremento tiene conto dell'attrezzatura: bilanciere, macchina e cavi aumentano a passi di 2,5 kg; manubri e kettlebell di 1,0 kg; corpo libero e cardio non modificano il carico. La regola: se tutte le serie principali raggiungono il limite alto di ripetizioni, aumenta. Se tutte raggiungono il limite basso, mantieni. Altrimenti, scarica di un passo.
 
 ### Posso vedere come il mio allenamento influisce sulla composizione corporea?
 Sì. La scheda Tendenze mostra approfondimenti incrociati sulla massa magra collegati al tuo volume di allenamento, così puoi vedere come il lavoro si riflette sul corpo e non solo sul bilanciere.
+
+### Come funzionano gli Approfondimenti su caffeina e allenamento?
+In Mindful Body Pro, Approfondimenti confronta l'assunzione giornaliera di caffeina da Apple Salute con il tuo volume di allenamento nel tempo. Tutto viene elaborato privatamente sul tuo dispositivo per aiutarti a vedere come la caffeina si collega alle tue sessioni.
 
 ### Mindful Body supporta le unità imperiali negli allenamenti?
 Sì. Passa da "Metrica" a "Imperiale" in Impostazioni e pesi, inserimento delle serie, suggerimenti di progressione e drop set, calcolatore dei dischi e badge del volume passano tutti in lb con un arrotondamento pulito a 0,5 lb. L'archiviazione resta in kg dietro le quinte, così la cronologia rimane coerente se cambi di nuovo unità.
@@ -53,7 +59,7 @@ Le abitudini sono disponibili in tre modalità: Evita (es. "Niente alcol"), Fai 
 Ogni abitudine tiene traccia di una serie che premia la costanza. Uno scivolone non ti punisce per sempre: la serie si azzera semplicemente e ricominci da capo.
 
 ### Le abitudini possono leggere i dati da Apple Salute?
-Sì. Il ponte HealthKit può importare passi, minuti di consapevolezza, protezione solare e altre metriche supportate così che le abitudini compatibili si aggiornino automaticamente.
+Sì. La sincronizzazione con Apple Salute può importare passi, minuti di consapevolezza, protezione solare e altre metriche supportate così che le abitudini compatibili si aggiornino automaticamente.
 
 ## Body Score
 
@@ -61,7 +67,7 @@ Sì. Il ponte HealthKit può importare passi, minuti di consapevolezza, protezio
 Il Body Score è un singolo numero da 0 a 100 che combina percentuale di grasso corporeo (40%), rapporto vita-altezza (30%) e indice di massa magra (20%). Quando manca il grasso corporeo, subentra il BMI (30%). Un bonus di tendenza a 30 giorni contribuisce fino al 10%.
 
 ### Il Body Score tiene conto di età e sesso?
-Sì. Il punteggio è calibrato sui riferimenti di Gallagher (2000) e AHA e si adatta in base all'età (18-39 base; 40-59 +1 punto percentuale ideale / +2 limite superiore accettabile; 60+ +3/+4) e al sesso biologico.
+Sì. Il punteggio è calibrato su riferimenti clinici consolidati di composizione corporea e si adatta in base all'età (18-39 base; 40-59 +1 punto percentuale ideale / +2 limite superiore accettabile; 60+ +3/+4) e al sesso biologico.
 
 ### Perché il mio punteggio non si abbassa se mancano dei dati?
 È una scelta voluta. Le componenti mancanti riducono il denominatore invece di azzerare il punteggio. Non vieni penalizzato se non possiedi ancora una bilancia impedenziometrica.
@@ -101,7 +107,7 @@ Vai nella sezione Integratori, crea i tuoi (proteine, creatina, vitamine) con un
 Sì. La dashboard mostra l'assunzione totale per ogni integratore.
 
 ### Le registrazioni degli integratori si sincronizzano via iCloud?
-Sì. I registri degli integratori si sincronizzano in modo trasparente via CloudKit, proprio come misurazioni, allenamenti, abitudini e obiettivi.
+Sì. I registri degli integratori si sincronizzano in modo trasparente tramite il tuo account iCloud privato, proprio come misurazioni, allenamenti, abitudini e obiettivi.
 
 ### Posso impostare quando assumere ogni integratore?
 Sì. Aggiungi indicazioni di orario come "mattina", "prima dell'allenamento", "dopo l'allenamento" o "prima di dormire". Sono consentiti più orari e puoi creare voci personalizzate.
@@ -115,15 +121,15 @@ Sì. Quotidiano, giorni specifici, ogni N giorni oppure cicli come X giorni sì 
 Assolutamente sì. Le foto vivono nel contenitore privato dell'app, mai nel rullino o nella libreria foto. La protezione con Face ID o codice aggiunge un ulteriore livello di sicurezza.
 
 ### Le foto dei progressi si sincronizzano tra i dispositivi?
-Sì. Con la sincronizzazione iCloud attiva, le foto dei progressi si sincronizzano in sicurezza tramite CloudKit come risorse crittografate.
+Sì. Con la sincronizzazione iCloud attiva, le foto dei progressi si sincronizzano in sicurezza tramite il tuo account iCloud privato come file crittografati.
 
 ## Sincronizzazione iCloud
 
 ### Cosa si sincronizza via iCloud?
-Misurazioni, obiettivi, allenamenti, abitudini, registri degli integratori e foto dei progressi si sincronizzano tutti via CloudKit su iPhone, iPad e Mac recenti (tramite compatibilità iPad).
+Misurazioni, obiettivi, allenamenti, abitudini, registri degli integratori e foto dei progressi si sincronizzano tutti tramite il tuo account iCloud privato su iPhone, iPad e Mac recenti (tramite compatibilità iPad).
 
 ### Cosa resta sul mio dispositivo?
-Impostazioni, preferenze, dati HealthKit e stato dell'abbonamento restano in locale.
+Impostazioni, preferenze, dati di Apple Salute e stato dell'abbonamento restano in locale.
 
 ### Perché devo riavviare l'app dopo aver attivato iCloud?
 La configurazione del database (locale o cloud) viene impostata all'avvio dell'app. Un riavvio applica la modifica.
@@ -131,13 +137,16 @@ La configurazione del database (locale o cloud) viene impostata all'avvio dell'a
 ## Apple Salute
 
 ### Quali dati legge Mindful Body da Apple Salute?
-Peso, percentuale di grasso corporeo, BMI, massa corporea magra, circonferenza vita, passi e minuti di consapevolezza (per le abitudini).
+Peso, percentuale di grasso corporeo, BMI, massa corporea magra, circonferenza vita, caffeina alimentare (per Approfondimenti), passi e minuti di consapevolezza (per le abitudini).
 
 ### Quali dati scrive Mindful Body su Apple Salute?
-Peso, grasso corporeo, BMI, massa corporea magra, circonferenza vita ed energia basale bruciata. Puoi attivare o disattivare questa opzione per singola misurazione.
+Peso, grasso corporeo, BMI, massa corporea magra, circonferenza vita, energia basale bruciata e (se attivato) allenamenti completati. Puoi attivare o disattivare ogni opzione in Impostazioni.
+
+### Mindful Body può salvare gli allenamenti su Apple Salute senza duplicare le sessioni di Apple Watch?
+Sì. L'esportazione opzionale registra automaticamente gli allenamenti completati in Apple Salute. La protezione integrata dai duplicati verifica eventuali sessioni sovrapposte di Apple Watch (sia al termine sia se l'Apple Watch si sincronizza poco dopo), così nulla viene mai contato due volte.
 
 ### Come funziona la sincronizzazione automatica con Apple Salute all'avvio?
-La sincronizzazione automatica usa gli observer di HealthKit e recupera solo le modifiche dall'ultima sincronizzazione (con un breve margine, fino a un massimo di 90 giorni), eseguendosi in modo scaglionato dopo il primo fotogramma così l'app si apre fluidamente. Il recupero completo di 365 giorni avviene solo quando avvii un'importazione manuale in Impostazioni.
+La sincronizzazione automatica recupera solo le modifiche recenti dall'ultimo aggiornamento (fino a 90 giorni) subito dopo l'avvio, così l'app si apre fluidamente. Il recupero completo di 365 giorni avviene solo quando avvii un'importazione manuale in Impostazioni.
 
 ## Allenamento avanzato
 

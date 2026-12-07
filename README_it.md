@@ -7,12 +7,12 @@
 [![Platform](https://img.shields.io/badge/Platform-iOS_17+-lightgrey?logo=apple)](https://developer.apple.com/ios/)
 
 <p align="center">
-  <img src="docs/assets/hero-devices.png" alt="Mindful Body, app per il tracciamento di allenamenti, abitudini e composizione corporea per iPhone con HealthKit e sincronizzazione iCloud" width="760">
+  <img src="docs/assets/hero-devices.png" alt="Mindful Body, app per il tracciamento di allenamenti, abitudini e composizione corporea per iPhone con Apple Salute e sincronizzazione iCloud" width="760">
 </p>
 
-**Allenati. Traccia. Trasformati.** Crea schede di allenamento da 128 esercizi illustrati, osserva i muscoli allenati su una Mappa corporea interattiva a 13 zone, costruisci abitudini quotidiane, registra ogni misurazione e guarda un solo numero - il tuo **Body Score** - riassumere come sta andando il tutto.
+**Allenati con chiarezza. Scopri come tutto si collega.** Crea routine da 128 esercizi illustrati, osserva i muscoli allenati su una Mappa corporea interattiva a 13 zone, coltiva abitudini quotidiane, registra ogni misurazione e segui un solo numero chiaro - il tuo **Body Score**.
 
-Mindful Body è l'app orientata alla privacy per il tracciamento di allenamenti, abitudini e composizione corporea per iPhone, iPad e Mac (tramite compatibilità iPad). Integrazione completa con Apple Salute, sincronizzazione privata via iCloud e zero pubblicità.
+Mindful Body riunisce allenamenti, misure corporee, abitudini quotidiane e integratori in uno spazio calmo e privato per iPhone, iPad e Mac. Sincronizzazione bidirezionale con Apple Salute, esportazione opzionale degli allenamenti con protezione dai duplicati di Apple Watch, sincronizzazione privata via iCloud e zero pubblicità.
 
 **[Sito web](https://mindfulbody.alexloth.com/)** · **[Informativa sulla privacy](https://mindfulbody.alexloth.com/privacy.html)** · Parte della famiglia **Mindful Apps**, insieme a [Mindful Coffee](https://github.com/aloth/mindful-coffee).
 
@@ -20,19 +20,19 @@ Mindful Body è l'app orientata alla privacy per il tracciamento di allenamenti,
 
 ## Perché Mindful Body?
 
-La maggior parte delle app di fitness ti costringe a scegliere: diario di allenamento, tracker di abitudini o app per la composizione corporea. Mindful Body riunisce tutti e tre in un unico pacchetto attento alla privacy, collegati da un solo numero che ti mostra come sta andando davvero. Che tu sia in definizione, in massa, stia costruendo forza o voglia semplicemente restare costante, Mindful Body ti mostra il quadro completo e la prossima mossa.
+La maggior parte delle app di fitness divide allenamenti, abitudini quotidiane e misure corporee in strumenti separati. Mindful Body li riunisce in uno spazio calmo e privato, collegati da un unico numero chiaro che racconta i tuoi progressi nel tempo. Che tu stia costruendo forza, definendo o cercando costanza, vedi il quadro completo senza distrazioni.
 
 ## Funzionalità principali
 
 ### 🏋️ Allenamenti che crescono con te
 
-- **128 esercizi illustrati** - Crea routine da una libreria equilibrata con illustrazioni vettoriali Open-Exercise-Art, filtra per gruppo muscolare o parti da schede da palestra di esempio
+- **128 esercizi illustrati** - Crea routine da una libreria equilibrata con guide visive chiare, filtra per gruppo muscolare o parti da schede da palestra di esempio
 - **Mappa muscolare 7 giorni e riepilogo post-allenamento** - Mappe termiche muscolari interattive fronte/retro mostrano il tuo volume settimanale effettivo sui muscoli primari e secondari
 - **Sessioni dal vivo** - Avvia gli allenamenti e spunta le serie una alla volta con un timer di recupero in Attività dal vivo
 - **Superserie** - Abbina due esercizi o crea triset (fino a quattro esercizi) con "Crea superserie..." nel menu "..." di una scheda esercizio o nel costruttore di routine. Le tue serie si alternano tra gli esercizi, con un unico recupero al termine di ogni giro, e il timer di recupero indica l'esercizio successivo.
 - **Serie a tempo e timer di tenuta** - Passa qualsiasi esercizio da Rip. a Tempo (da 5 secondi fino a 60 minuti) per plank, tenute isometriche e riscaldamento o defaticamento cardio
 - **Modifica mentre ti alleni** - "Aggiungi Serie" si trova sotto ogni esercizio e mostra il tempo di recupero; tienilo premuto per aggiungere una drop set. Aggiungi esercizi durante un allenamento, oppure rimuovi e sostituisci un esercizio solo per questa sessione, senza modificare la routine.
-- **Note** - "Aggiungi nota" salva una nota solo per questo allenamento. "Aggiungi nota fissa" resta legata all'esercizio e appare ogni volta che lo esegui, ideale per una regolazione del sedile o un promemoria tecnico.
+- **Note e promemoria fissati** - "Aggiungi nota" salva una nota solo per questo allenamento. "Aggiungi nota fissa" resta legata all'esercizio ogni volta che lo esegui - ideale per la regolazione del sedile o un promemoria tecnico - e viene mantenuta quando esporti e importi le routine.
 - **Progressione intelligente** - Suggerimenti adattati all'attrezzatura in base alla tua ultima prestazione (bilanciere, manubri, macchina, cavi, kettlebell, corpo libero), con arrotondamento pulito a 0,5 lb in modalità Imperiale
 - **Drop set** - Rilevato uno stallo? L'app suggerisce una drop set con -20 % di carico direttamente nella tua sessione. Tocca per aggiungerla.
 - **Badge RIR** - Imposta l'obiettivo di Reps in Reserve per esercizio; un badge a colori ti aiuta a mantenere un'intensità reale durante il Workout.
@@ -46,12 +46,12 @@ La maggior parte delle app di fitness ti costringe a scegliere: diario di allena
 - **Sei categorie** - Nutrizione, recupero, movimento, mentalità, sostanze, personalizzata
 - **Modelli selezionati** - Inizia subito con abitudini già collaudate
 - **Serie (streak)** - Premia la costanza senza punire gli inciampi
-- **Ponte HealthKit** - Importa passi, minuti di consapevolezza, protezione solare e altro
+- **Sincronizzazione Apple Salute** - Importa passi, minuti di consapevolezza, protezione solare e altro per aggiornare automaticamente le abitudini compatibili
 
 ### 💯 Il tuo Body Score - Un solo numero
 
 - **Punteggio da 0 a 100** - Combina percentuale di grasso corporeo, rapporto vita-altezza e indice di massa magra
-- **Calibrato per età e sesso** - Basato sui riferimenti di Gallagher (2000) e AHA
+- **Calibrato per età e sesso** - Calibrato su riferimenti clinici consolidati di composizione corporea per la tua età e il sesso biologico
 - **Sparkline a 30 giorni** - Osserva i progressi reali, non stime smussate
 - **Fasce oneste** - Atletico, Sano, Nella media, Attenzione, Rischio
 - **Nessuna penalità per dati mancanti** - I valori mancanti riducono il denominatore, mai il punteggio
@@ -69,7 +69,8 @@ La maggior parte delle app di fitness ti costringe a scegliere: diario di allena
 - **Oggi vs Tendenze** - Un riepilogo rapido in "Oggi" più una vista dedicata "Tendenze" con grafici, Mappa corporea e approfondimenti
 - **Grafici di tendenza precisi** - Grafici interattivi con scala Y mirata, linee di obiettivo e intervalli personalizzabili (inclusa la vista a 3 mesi)
 - **Simmetria e progressi corporei** - Confronta le misure di arti sinistri e destri e analizza i cambiamenti della composizione corporea nel tempo
-- **Approfondimenti basati sulla scienza** - Spiegazioni con riferimenti per ricomposizione corporea, variazioni metaboliche e andamento delle circonferenze
+- **Approfondimenti basati sulla scienza** - Spiegazioni chiare e documentate per ricomposizione corporea, variazioni metaboliche e andamento delle circonferenze
+- **Approfondimenti su caffeina e allenamento (Pro)** - Scopri come l'assunzione giornaliera di caffeina da Apple Salute si collega al tuo volume di allenamento, elaborato privatamente sul tuo dispositivo
 - **Serie di registrazione** - Resta motivato con il monitoraggio delle serie e la celebrazione dei traguardi
 
 ### 🎯 Definizione degli Obiettivi
@@ -82,7 +83,7 @@ La maggior parte delle app di fitness ti costringe a scegliere: diario di allena
 - **Protette da Face ID** - Le foto restano private grazie all'autenticazione biometrica
 - **Organizzate per posa** - Ordina per fronte, schiena, lato sinistro e lato destro
 - **Prima e dopo** - Progressi visivi affiancati alle tue misurazioni
-- **Sincronizzazione iCloud** - Le foto si sincronizzano in sicurezza tra i tuoi dispositivi tramite CloudKit
+- **Sincronizzazione iCloud** - Le foto si sincronizzano in sicurezza tra i tuoi dispositivi tramite il tuo account iCloud privato
 
 ### 💊 Tracciamento integratori
 
@@ -97,13 +98,14 @@ La maggior parte delle app di fitness ti costringe a scegliere: diario di allena
 ### ❤️ Integrazione Apple Salute
 
 - **Sincronizzazione bidirezionale** - Leggi e scrivi automaticamente su Apple Salute
-- **Sincronizzazione automatica incrementale** - Usa gli observer di HealthKit e finestre incrementali (con avvio scaglionato per mantenere l'apertura istantanea)
-- **Importazione cronologia** - Importa fino a 365 giorni di dati su peso, grasso corporeo, massa magra e vita da HealthKit su richiesta
-- **Molteplici metriche** - Peso, grasso corporeo, BMI, massa corporea magra, circonferenza vita, BMR, passi, minuti di consapevolezza
+- **Sincronizzazione automatica discreta** - Mantiene aggiornate le nuove misurazioni in background lasciando l'apertura istantanea
+- **Importazione cronologia** - Importa fino a 365 giorni di dati su peso, grasso corporeo, massa magra e vita da Apple Salute su richiesta
+- **Molteplici metriche** - Peso, grasso corporeo, BMI, massa corporea magra, circonferenza vita, BMR, passi, minuti di consapevolezza e caffeina
+- **Esportazione opzionale degli allenamenti** - Salva automaticamente le sessioni completate in Apple Salute, con protezione integrata dai duplicati di Apple Watch per non contare mai nulla due volte
 
 ### ☁️ Sincronizzazione iCloud
 
-- **Multi-dispositivo senza attriti** - Misurazioni, obiettivi, allenamenti, abitudini e foto dei progressi si sincronizzano tramite CloudKit
+- **Multi-dispositivo senza attriti** - Misurazioni, obiettivi, allenamenti, abitudini e foto dei progressi si sincronizzano in modo privato tramite iCloud
 - **Dashboard stato sincronizzazione** - Controlla lo stato, l'ora dell'ultima sincronizzazione e forza la sincronizzazione su richiesta
 - **Strumento di deduplicazione** - Manutenzione in background per mantenere puliti i dati sincronizzati
 
@@ -117,7 +119,7 @@ La maggior parte delle app di fitness ti costringe a scegliere: diario di allena
 
 ### 🧭 Cinque schede chiare
 
-**Oggi** (check-in quotidiano e Body Score) · **Tendenze** (grafici, Mappa corporea e approfondimenti) · **Registra** (hub bento unificato per allenamenti, misurazioni, abitudini e integratori) · **Foto** (progressi visivi) · **Obiettivi** (traguardi e tappe)
+**Oggi** (check-in quotidiano e Body Score) · **Tendenze** (grafici, Mappa corporea e approfondimenti) · **Registra** (spazio unificato per allenamenti, misurazioni, abitudini e integratori) · **Foto** (progressi visivi) · **Obiettivi** (traguardi e tappe)
 
 ### 🖥️ Layout adattivi per iPhone Duo, iPad e Mac
 
@@ -125,9 +127,10 @@ La maggior parte delle app di fitness ti costringe a scegliere: diario di allena
 - **Dashboard Oggi bilanciata** - Gli schermi ampi affiancano Body Score e parametri a un grafico del peso a 30 giorni e al riepilogo di allenamenti e muscoli degli ultimi 7 giorni
 - **Chiarezza su grande schermo** - Spaziatura pulita per la Mappa Corporea a 13 zone, la libreria esercizi e i riepiloghi
 
-### 🌍 Localizzazione
+### 🌍 Lingue e accesso
 
 - **11 lingue** - Inglese, tedesco, spagnolo, francese, italiano, giapponese, coreano, norvegese, portoghese (brasiliano), svedese e cinese (semplificato)
+- **Accesso organizzazione** - Riscatta un codice fornito dalla tua azienda, università o organizzazione partner direttamente in Impostazioni o nella schermata Pro
 
 ## Screenshot
 

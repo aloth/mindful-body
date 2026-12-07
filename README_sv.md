@@ -7,12 +7,12 @@
 [![Platform](https://img.shields.io/badge/Platform-iOS_17+-lightgrey?logo=apple)](https://developer.apple.com/ios/)
 
 <p align="center">
-  <img src="docs/assets/hero-devices.png" alt="Mindful Body träningslogg, vanespårare och kroppssammansättningsapp för iPhone med HealthKit och iCloud-synkronisering" width="760">
+  <img src="docs/assets/hero-devices.png" alt="Mindful Body träningslogg, vanespårare och kroppssammansättningsapp för iPhone med Apple Hälsa och iCloud-synkronisering" width="760">
 </p>
 
-**Träna. Följ. Förändra.** Bygg träningsrutiner från 128 illustrerade övningar, se tränade muskler på en interaktiv Kroppskarta med 13 zoner, bygg dagliga vanor, logga varje mätning och se ett enda tal - ditt **Body Score** - fånga hur allt hänger ihop.
+**Träna med klarhet. Se hur allt hänger ihop.** Bygg träningsrutiner från 128 illustrerade övningar, se tränade muskler på en interaktiv Kroppskarta med 13 zoner, bygg dagliga vanor, logga varje mätning och följ ett ärligt tal - ditt **Body Score**.
 
-Mindful Body är den integritetsfokuserade träningsloggen, vanespåraren och kroppssammansättningsappen för iPhone, iPad och Mac (via iPad-kompatibilitet). Full Apple Health-integration, privat iCloud-synkronisering och noll reklam.
+Mindful Body samlar dina träningar, kroppsmått, dagliga vanor och tillskott på en lugn och privat plats för iPhone, iPad och Mac. Tvåvägssynk med Apple Hälsa, valfri träningsexport med dubblettskydd för Apple Watch, privat iCloud-synkronisering och noll reklam.
 
 **[Webbplats](https://mindfulbody.alexloth.com/)** · **[Integritetspolicy](https://mindfulbody.alexloth.com/privacy.html)** · En del av **Mindful Apps**-familjen, tillsammans med [Mindful Coffee](https://github.com/aloth/mindful-coffee).
 
@@ -20,19 +20,19 @@ Mindful Body är den integritetsfokuserade träningsloggen, vanespåraren och kr
 
 ## Varför Mindful Body?
 
-De flesta träningsappar tvingar dig att välja: träningslogg, vanespårare eller app för kroppssammansättning. Mindful Body kombinerar alla tre i ett integritetsfokuserat paket, sammankopplat av ett enda tal som visar hur det faktiskt går. Oavsett om du deffar, bulkar, bygger styrka eller bara vill hålla i rutinen ger Mindful Body dig helhetsbilden och nästa steg.
+De flesta träningsappar delar upp träning, dagliga vanor och kroppsmått i olika verktyg. Mindful Body samlar allt på en lugn och privat plats, sammankopplat av ett tydligt tal som visar hur din utveckling växer fram över tid. Oavsett om du bygger styrka, deffar eller håller i rutinen ser du helheten utan brus.
 
 ## Huvudfunktioner
 
 ### 🏋️ Träningar som växer med dig
 
-- **128 illustrerade övningar** - Bygg rutiner från ett balanserat bibliotek med vektorillustrationer från Open-Exercise-Art, filtrera efter muskelgrupp eller börja från färdiga studioplaner
+- **128 illustrerade övningar** - Bygg rutiner från ett balanserat bibliotek med tydliga visuella övningsguider, filtrera efter muskelgrupp eller börja från färdiga studioplaner
 - **7-dagars muskelkarta & sammanfattning efter passet** - Interaktiva muskelkartor för fram- och baksida visar din effektiva veckovolym för primära och sekundära muskler
 - **Livepass** - Genomför Träningar och bocka av set ett efter ett med en Live Activity-vilotimer
 - **Superset** - Para ihop övningar eller bygg triset (upp till fyra övningar) med "Skapa superset..." i "..."-menyn på ett övningskort eller i rutinbyggaren. Dina set växlar mellan övningarna med en vila efter varje runda, och vilotimern visar vilken övning som kommer härnäst.
 - **Tidsstyrda set & hålltimer** - Byt vilken övning som helst från Reps till Tid (5 sekunder upp till 60 minuter) för plankor, isometriska övningar samt uppvärmning eller nedvarvning på konditionsmaskiner
 - **Justera medan du tränar** - "Lägg till set" sitter under varje övning och visar din vilotid; håll inne knappen för att lägga till ett dropset. Lägg till övningar under ett pass, eller använd Ta bort övning och Ersätt övning enbart för detta pass utan att ändra din rutin.
-- **Anteckningar** - "Lägg till anteckning" sparar en anteckning bara för det aktuella passet. "Lägg till fäst anteckning" stannar kvar på övningen och visas varje gång den dyker upp, perfekt för en sitsinställning eller en teknikpåminnelse.
+- **Anteckningar och fästa påminnelser** - "Lägg till anteckning" sparar en anteckning bara för det aktuella passet. "Lägg till fäst anteckning" stannar kvar på övningen varje gång den dyker upp - perfekt för en sitsinställning eller en teknikpåminnelse - och bevaras när du exporterar och importerar träningsrutiner.
 - **Smart progression** - Utrustningsanpassade förslag baserade på din senaste prestation (skivstång, hantel, maskin, kabel, kettlebell, kroppsvikt), med ren avrundning på 0,5 lb i läget Imperial
 - **Dropset** - Upptäckt stagnation? Appen föreslår ett dropset med -20 % vikt direkt i ditt pass. Tryck för att lägga till.
 - **RIR-märken** - Ställ in mål för Reps i reserv (RIR) per övning; ett färgkodat märke håller intensiteten ärlig under din Träning.
@@ -46,12 +46,12 @@ De flesta träningsappar tvingar dig att välja: träningslogg, vanespårare ell
 - **Sex kategorier** - Kost, återhämtning, rörelse, mindset, substans, anpassad
 - **Utvalda mallar** - Kom igång snabbt med beprövade vanedefinitioner
 - **Sviter** - Belönar kontinuitet utan att straffa tillfälliga avbrott
-- **HealthKit-brygga** - Hämta steg, medvetna minuter, solskydd med mera
+- **Apple Hälsa-synk** - Hämta steg, medvetna minuter, solskydd med mera så att berörda vanor uppdateras automatiskt
 
 ### 💯 Ditt Body Score - Ett enda tal
 
 - **Poäng 0 till 100** - Kombinerar kroppsfett %, midja-till-längd-kvot och fettfri massaindex
-- **Anpassat efter ålder och kön** - Kalibrerat mot referenser från Gallagher (2000) och AHA
+- **Anpassat efter ålder och kön** - Kalibrerat mot etablerade kliniska referenser för kroppssammansättning utifrån din ålder och biologiskt kön
 - **30-dagars sparkline** - Se verklig rörelse, inte utjämnade uppskattningar
 - **Ärlig nivåbedömning** - Atletisk, hälsosam, genomsnitt, bevaka, risk
 - **Inget avdrag för saknade värden** - Saknade mätningar minskar nämnaren i stället för att sänka ditt poäng
@@ -69,7 +69,8 @@ De flesta träningsappar tvingar dig att välja: träningslogg, vanespårare ell
 - **Nu vs. Trender** - En daglig incheckning i "Idag" plus en dedikerad "Trender"-vy med diagram, Kroppskarta och insikter
 - **Fokuserade trenddiagram** - Interaktiva diagram med skarp Y-axelskalning, mållinjer och anpassningsbara tidsintervall (inklusive 3-månadersvy)
 - **Symmetri & kroppsutveckling** - Jämför mått mellan vänster och höger sida och följ förändringar i kroppssammansättning över tid
-- **Vetenskapsbaserade insikter** - Källbelagda förklaringar av kroppsrekomposition, metabola förändringar och omkretstrender
+- **Vetenskapsbaserade insikter** - Tydliga, forskningsbaserade förklaringar av kroppsrekomposition, metabola förändringar och omkretstrender
+- **Insikter om koffein och träning (Pro)** - Se hur ditt dagliga koffeinintag från Apple Hälsa hänger ihop med din träningsvolym, beräknat helt privat på din enhet
 - **Loggningssviter** - Håll motivationen uppe med svitspårning och firande av milstolpar
 
 ### 🎯 Målsättning
@@ -82,7 +83,7 @@ De flesta träningsappar tvingar dig att välja: träningslogg, vanespårare ell
 - **Skyddade med Face ID** - Foton förblir privata med biometrisk autentisering
 - **Poseringsmedvetna** - Organisera efter framifrån, bakifrån, vänster sida och höger sida
 - **Före & efter** - Visuella framsteg sida vid sida med dina mätningar
-- **iCloud-synkronisering** - Foton synkas säkert mellan dina enheter via CloudKit
+- **iCloud-synkronisering** - Foton synkas säkert mellan dina enheter via ditt privata iCloud-konto
 
 ### 💊 Kosttillskottsspårning
 
@@ -97,13 +98,14 @@ De flesta träningsappar tvingar dig att välja: träningslogg, vanespårare ell
 ### ❤️ Apple Health-integration
 
 - **Tvåvägssynk** - Läs från och skriv till Apple Health automatiskt
-- **Inkrementell autosynk** - Använder HealthKit-observatörer och inkrementella synkfönster (med fördröjd startsynk så appen öppnar direkt)
-- **Importera historik** - Hämta upp till 365 dagars historik för vikt, kroppsfett, fettfri massa och midja från HealthKit vid behov
-- **Flera mätvärden** - Vikt, kroppsfett, BMI, fettfri kroppsmassa, midjemått, BMR, steg, medvetna minuter
+- **Tyst autosynk** - Håller nya mätvärden uppdaterade i bakgrunden samtidigt som appen öppnar direkt
+- **Importera historik** - Hämta upp till 365 dagars historik för vikt, kroppsfett, fettfri massa och midja från Apple Hälsa vid behov
+- **Flera mätvärden** - Vikt, kroppsfett, BMI, fettfri kroppsmassa, midjemått, BMR, steg, medvetna minuter och koffein
+- **Valfri träningsexport** - Spara slutförda träningspass automatiskt i Apple Hälsa, med inbyggt dubblettskydd för Apple Watch så att pass aldrig räknas dubbelt
 
 ### ☁️ iCloud-synkronisering
 
-- **Sömlöst över flera enheter** - Mätningar, Mål, Träningar, vanor och framstegsfoton synkas via CloudKit
+- **Sömlöst över flera enheter** - Mätningar, Mål, Träningar, vanor och framstegsfoton synkas privat via iCloud
 - **Panel för synkstatus** - Se synkstatus, senaste synktid och tvinga synk vid behov
 - **Dubblettrensare** - Bakgrundsunderhåll som håller synkade poster rena
 
@@ -117,7 +119,7 @@ De flesta träningsappar tvingar dig att välja: träningslogg, vanespårare ell
 
 ### 🧭 Fem tydliga flikar
 
-**Idag** (daglig incheckning & Body Score) · **Trender** (diagram, Kroppskarta & insikter) · **Logga** (samlad bentohubb för Träningar, mätningar, vanor & kosttillskott) · **Foton** (visuella framsteg) · **Mål** (mål och milstolpar)
+**Idag** (daglig incheckning & Body Score) · **Trender** (diagram, Kroppskarta & insikter) · **Logga** (lugn samlingsvy för Träningar, mätningar, vanor & kosttillskott) · **Foton** (visuella framsteg) · **Mål** (mål och milstolpar)
 
 ### 🖥️ Adaptiva layouter för iPhone Duo, iPad och Mac
 
@@ -125,9 +127,10 @@ De flesta träningsappar tvingar dig att välja: träningslogg, vanespårare ell
 - **Balanserad Idag-panel** - Breda skärmar kombinerar Body Score och mätvärden med en 30-dagars vikttrend och en 7-dagars sammanfattning av pass och tränade muskler
 - **Tydlighet på stora skärmar** - Luftigt utrymme för 13-zoners kroppskarta, övningsbibliotek och sammanfattningar
 
-### 🌍 Lokalisering
+### 🌍 Språk och åtkomst
 
 - **11 språk** - Engelska, tyska, spanska, franska, italienska, japanska, koreanska, norska, portugisiska (brasiliansk), svenska och kinesiska (förenklad)
+- **Organisationsåtkomst** - Lös in en åtkomstkod från din arbetsplats, ditt universitet eller en partner direkt i Inställningar eller på Pro-skärmen
 
 ## Skärmbilder
 

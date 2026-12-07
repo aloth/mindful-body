@@ -5,10 +5,13 @@
 ## General
 
 ### What is Mindful Body?
-Mindful Body is an iOS app that combines a workout tracker, habit tracker, and body composition tracker in one privacy-first package. Build routines from 128 illustrated exercises, track daily habits, log measurements on an interactive Body Map, and watch one number, your Body Score, capture how it all comes together.
+Mindful Body brings your workouts, body measurements, daily habits, and supplements together in one calm, private space for iPhone, iPad, and Mac. Build routines from 128 illustrated exercises, track daily habits, log measurements on an interactive Body Map, and follow one honest number, your Body Score, as it all comes together.
 
 ### Is Mindful Body free?
 Mindful Body offers a 7-day free trial. After that, you can continue with a monthly or annual subscription, or with a one-time lifetime purchase.
+
+### Does Mindful Body support Organization Access?
+Yes. If your workplace, university, or partner organization provides an access code, you can redeem it in Settings or on the Pro screen to unlock Mindful Body Pro. Only the activation code, optional organization name, app identifier, and a random per-install identifier are sent for verification - never your workouts or health data.
 
 ### What devices does Mindful Body support?
 Mindful Body runs on iPhone, iPad, and modern Macs (via iPad compatibility) with iOS 17 or later.
@@ -19,7 +22,7 @@ Mindful Body is fully localized in 11 languages: English, German, Spanish, Frenc
 ## Workouts
 
 ### How do workouts work in Mindful Body?
-Build routines from 128 illustrated exercises (with Open-Exercise-Art vector artwork and muscle filtering) or start from sample studio plans. When you train, run a live session and check off sets one by one. The app records every working set so you have a real history to learn from.
+Build routines from 128 illustrated exercises (with clear visual exercise guides and muscle filtering) or start from sample studio plans. When you train, run a live session and check off sets one by one. The app records every working set so you have a real history to learn from.
 
 You can also adjust a workout while it runs. "Add Set" under every exercise adds a set and shows your rest time; touch and hold it to add a drop set instead. "Add Exercises" after the last exercise adds an exercise to this workout only. The "..." menu on each exercise card offers "Replace Exercise" and "Remove Exercise", which change this workout only and leave your routine as it is. When you replace an exercise, sets you already finished stay with the old exercise in your history; "Remove Exercise" asks first if you already logged sets.
 
@@ -33,13 +36,16 @@ In the routine builder, switch any exercise from "Reps" to "Time" and choose a t
 In Workouts, the "7-Day Muscle Map" highlights which muscle groups you trained over the past week using effective working sets (1.0x for primary muscles, 0.5x for secondary muscles), and you get a front/back muscle summary when finishing a workout. In Trends, the interactive 13-zone "Body Map" brings together muscle activity, circumference measurements, and left/right "Symmetry" comparisons.
 
 ### Can I add notes to an exercise?
-Yes. The "..." menu on each exercise card has two kinds of notes. "Add Note" keeps a note for this workout only. "Add Sticky Note" stays with the exercise and shows every time it comes up, which is handy for a seat setting or a form cue.
+Yes. The "..." menu on each exercise card has two kinds of notes. "Add Note" keeps a note for this workout only. "Add Sticky Note" stays with the exercise and shows every time it comes up, which is handy for a seat setting or a form cue. Pinned exercise notes are also preserved when you export and import workout routines.
 
 ### What is "smart progression"?
 After each session, Mindful Body looks at your last performance and suggests the next jump. The increment is equipment-aware: barbell, machine and cable lifts move in 2.5 kg steps; dumbbell and kettlebell in 1.0 kg; bodyweight and cardio do not change weight. The rule: if every top set hit your high rep, bump up. If every top set hit your low rep, hold. Otherwise, deload one step.
 
 ### Can I see how my training affects body composition?
 Yes. The Trends tab surfaces lean-mass cross-insights tied to your training volume so you can see how the work shows up on the body, not just on the bar.
+
+### How do caffeine and workout insights work?
+In Mindful Body Pro, Insights compares your daily caffeine intake from Apple Health against your training volume over time. Everything is computed privately on your device, helping you see how caffeine habits relate to your workout performance.
 
 ### Does Mindful Body support imperial units in workouts?
 Yes. Toggle "Metric" or "Imperial" in Settings and weights, set entry, progression and drop-set hints, plate calculator, and volume badges all switch to lb with clean 0.5 lb rounding. Storage stays in kg behind the scenes so your history stays consistent if you ever switch back.
@@ -53,7 +59,7 @@ Habits come in three modes: Avoid (e.g. "No alcohol"), Do It (e.g. "Daily walk")
 Each habit tracks a streak that rewards consistency. Slip-ups don't punish you forever, the streak just resets and you start fresh.
 
 ### Can habits read from Apple Health?
-Yes. The HealthKit bridge can pull in steps, mindful minutes, sunscreen and other supported metrics so qualifying habits update automatically.
+Yes. Apple Health sync can pull in steps, mindful minutes, sunscreen, and other supported metrics so qualifying habits update automatically.
 
 ## Body Score
 
@@ -61,7 +67,7 @@ Yes. The HealthKit bridge can pull in steps, mindful minutes, sunscreen and othe
 The Body Score is a single number from 0 to 100 that combines body fat percentage (40%), waist-to-height ratio (30%), and lean mass index (20%). When body fat is missing, BMI fills in (30%). A 30-day trend bonus contributes up to 10%.
 
 ### Is the Body Score age- and sex-aware?
-Yes. The score is calibrated against Gallagher (2000) and AHA references and adjusts for age (18-39 baseline; 40-59 +1 percentage point ideal / +2 acceptable upper; 60+ +3/+4) and biological sex.
+Yes. The score is calibrated against established clinical body-composition references and adjusts for age (18-39 baseline; 40-59 +1 percentage point ideal / +2 acceptable upper; 60+ +3/+4) and biological sex.
 
 ### Why is my score not lower when I'm missing data?
 By design. Missing components reduce the denominator instead of zeroing out the score. You won't be punished for not having a body-fat scale yet.
@@ -101,7 +107,7 @@ Go to the Supplements section, create your own (protein, creatine, vitamins) wit
 Yes. The dashboard shows your total intake for each supplement.
 
 ### Do supplement logs sync via iCloud?
-Yes. Supplement logs sync seamlessly via CloudKit, just like measurements, workouts, habits, and goals.
+Yes. Supplement logs sync seamlessly through your private iCloud account, just like measurements, workouts, habits, and goals.
 
 ### Can I set when to take each supplement?
 Yes. Add timing hints like "morning", "before workout", "after workout", or "before bed". Multiple timings are allowed and you can add custom entries.
@@ -115,15 +121,15 @@ Yes. Daily, specific days, every N days, or cycles such as X days on / Y days of
 Absolutely. Photos live in the app's private container, never in your camera roll or photo library. Face ID/passcode protection adds an extra layer.
 
 ### Do progress photos sync across devices?
-Yes. With iCloud Sync enabled, progress photos sync securely via CloudKit as encrypted assets.
+Yes. With iCloud Sync enabled, progress photos sync securely through your private iCloud account as encrypted assets.
 
 ## iCloud Sync
 
 ### What syncs via iCloud?
-Measurements, goals, workouts, habits, supplement logs, and progress photos all sync via CloudKit across iPhone, iPad, and modern Macs (via iPad compatibility).
+Measurements, goals, workouts, habits, supplement logs, and progress photos all sync through your private iCloud account across iPhone, iPad, and modern Macs (via iPad compatibility).
 
 ### What stays on my device?
-Settings, preferences, HealthKit data, and subscription status remain local.
+Settings, preferences, Apple Health data, and subscription status remain local.
 
 ### Why do I need to restart the app after enabling iCloud?
 The database configuration (local vs. cloud) is set at app launch. A restart applies the change.
@@ -131,13 +137,16 @@ The database configuration (local vs. cloud) is set at app launch. A restart app
 ## Apple Health
 
 ### What data does Mindful Body read from Apple Health?
-Weight, body fat percentage, BMI, lean body mass, waist circumference, steps, and mindful minutes (for habits).
+Weight, body fat percentage, BMI, lean body mass, waist circumference, dietary caffeine (for Insights), steps, and mindful minutes (for habits).
 
 ### What data does Mindful Body write to Apple Health?
-Weight, body fat, BMI, lean body mass, waist circumference, and basal energy burned. You can toggle this per measurement.
+Weight, body fat, BMI, lean body mass, waist circumference, basal energy burned, and (when enabled) finished workouts. You can toggle each option in Settings.
+
+### Can Mindful Body save workouts to Apple Health without duplicating Apple Watch sessions?
+Yes. Opt-in Apple Health workout export automatically logs finished training sessions to Apple Health. Built-in Apple Watch duplicate protection checks for overlapping workouts recorded on your Watch (both when you finish a session and if a Watch workout syncs shortly afterward), so sessions are never counted twice.
 
 ### How does automatic Apple Health sync work on launch?
-Automatic sync uses HealthKit observers and only fetches changes since your last sync (with a short cushion, capped at 90 days), running staggered after the first frame so the app opens smoothly. The full 365-day backfill only runs when you trigger a manual import in Settings.
+Automatic sync fetches only recent changes since your last update (up to 90 days) right after launch so the app opens smoothly. The full 365-day backfill only runs when you trigger a manual import in Settings.
 
 ## Advanced Training
 

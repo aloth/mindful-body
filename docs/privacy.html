@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Privacy Policy - Mindful Body</title>
-<meta name="description" content="Privacy Policy for Mindful Body: on-device workout, habit, and body composition tracking with optional Apple Health and private iCloud sync. Zero ads or third-party tracking.">
+<meta name="description" content="Privacy Policy for Mindful Body: on-device workout, habit, and body composition tracking with optional Apple Health workout export, private iCloud sync, and Organization Access. Zero ads or third-party tracking.">
 <link rel="canonical" href="https://mindfulbody.alexloth.com/privacy.html">
 <link rel="icon" type="image/png" href="assets/favicon.png">
 <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
@@ -43,22 +43,23 @@ footer{margin-top:48px;padding-top:24px;border-top:1px solid var(--border);font-
   </div>
 
   <h1>Privacy Policy</h1>
-  <p class="updated">Last Updated: March 24, 2026</p>
+  <p class="updated">Last Updated: December 7, 2026</p>
 
   <div class="callout">
-    Mindful Body does not collect, transmit, or share any personal data with third parties. No analytics, advertising, or tracking SDKs are used, and this website sets no cookies.
+    Mindful Body does not collect, transmit, or share your health, workout, habit, or body measurement data with third parties. No analytics, advertising, or tracking SDKs are used, and this website sets no cookies.
   </div>
 
   <h2>Overview</h2>
   <p>Mindful Body ("the App") is developed by Alexander Loth. This privacy policy explains how the App handles your data.</p>
 
   <h2>Data Collection</h2>
-  <p>All data stays on your device or in your private iCloud account:</p>
+  <p>All personal health and fitness data stays on your device or in your private iCloud account:</p>
   <ul>
-    <li><strong>Body measurements</strong> (weight, body fat, muscle mass, circumferences, workouts, and habits) are stored locally using SwiftData.</li>
+    <li><strong>Workouts, habits, supplements, goals, and body measurements</strong> (weight, body fat, muscle mass, circumferences, and pinned exercise notes) are stored locally on your device.</li>
     <li><strong>Progress photos</strong> are stored in the app's private sandboxed container - never in your camera roll or photo library.</li>
-    <li><strong>iCloud Sync</strong> (optional) uses Apple's CloudKit to sync data between your own devices only.</li>
-    <li><strong>Apple Health</strong> data is read and written only with your explicit permission via HealthKit.</li>
+    <li><strong>iCloud Sync</strong> (optional) uses your private Apple iCloud account to sync data exclusively between your own devices.</li>
+    <li><strong>Apple Health</strong> data is read and written only with your explicit permission. Optional workout export saves finished workouts to Apple Health with built-in duplicate protection for Apple Watch sessions, and caffeine intake read from Apple Health is analyzed solely on your device for Insights.</li>
+    <li><strong>Organization Access</strong> (optional) only contacts our activation service when you explicitly enter an organization access code to validate that code and unlock Pro access. Only the app identifier, optional organization name, activation code, and a random per-install identifier are sent - never your workouts, measurements, photos, or Apple Health data.</li>
   </ul>
 
   <h2>Data Storage</h2>
@@ -67,31 +68,33 @@ footer{margin-top:48px;padding-top:24px;border-top:1px solid var(--border);font-
       <tr><th>Data Type</th><th>Storage Location</th><th>Synced via iCloud?</th></tr>
     </thead>
     <tbody>
-      <tr><td>Measurements &amp; Workouts</td><td>SwiftData (on-device)</td><td>Yes, if enabled</td></tr>
-      <tr><td>Goals &amp; Habits</td><td>SwiftData (on-device)</td><td>Yes, if enabled</td></tr>
-      <tr><td>Progress Photos</td><td>App private container</td><td>Yes, via CKAsset</td></tr>
-      <tr><td>Settings</td><td>UserDefaults (on-device)</td><td>No</td></tr>
-      <tr><td>Subscription / Purchase</td><td>StoreKit (Apple)</td><td>Via Apple ID</td></tr>
+      <tr><td>Measurements &amp; Workouts</td><td>On-device private storage</td><td>Yes, if enabled</td></tr>
+      <tr><td>Goals, Habits &amp; Supplements</td><td>On-device private storage</td><td>Yes, if enabled</td></tr>
+      <tr><td>Progress Photos</td><td>App private container</td><td>Yes, encrypted via iCloud</td></tr>
+      <tr><td>Settings &amp; Preferences</td><td>On-device preferences</td><td>No</td></tr>
+      <tr><td>Subscription / Purchase</td><td>Apple App Store</td><td>Via Apple Account</td></tr>
+      <tr><td>Organization Access Grant</td><td>On-device secure keychain</td><td>No</td></tr>
     </tbody>
   </table>
 
-  <h2>Third-Party Services</h2>
+  <h2>Services Used</h2>
   <ul>
-    <li><strong>Apple HealthKit</strong> - Read/write health data with your permission.</li>
-    <li><strong>Apple CloudKit</strong> - Private iCloud sync across your devices with your permission.</li>
-    <li><strong>Apple StoreKit</strong> - In-app purchases and subscriptions handled by Apple.</li>
+    <li><strong>Apple Health</strong> - Read and write health measurements, caffeine intake, and optional finished workouts strictly with your permission.</li>
+    <li><strong>Apple iCloud</strong> - Optional private sync across your own devices with your permission.</li>
+    <li><strong>Apple App Store</strong> - In-app purchases and subscriptions handled directly by Apple.</li>
+    <li><strong>Organization Access Activation</strong> - Used only if you redeem an organization access code; receives only the code, optional organization name, app identifier, and a random install identifier (no personal health or workout data).</li>
   </ul>
   <p>No third-party analytics, advertising, or tracking SDKs are used.</p>
 
   <h2>Progress Photos</h2>
-  <p>Progress photos are stored in the app's private sandboxed container, not in your photo library or camera roll. Photos can be additionally protected with Face ID or device passcode. When iCloud Sync is enabled, photos sync as encrypted CloudKit assets.</p>
+  <p>Progress photos are stored in the app's private sandboxed container, not in your photo library or camera roll. Photos can be additionally protected with Face ID or device passcode. When iCloud Sync is enabled, photos sync exclusively through your private iCloud account as encrypted assets.</p>
 
   <h2>Your Rights</h2>
   <ul>
     <li>You can delete all your data at any time from within the app.</li>
     <li>You can disable iCloud Sync at any time.</li>
-    <li>You can revoke HealthKit permissions in iOS Settings.</li>
-    <li>You can export your data from within the app.</li>
+    <li>You can revoke Apple Health permissions in iOS Settings.</li>
+    <li>You can export your data (including routines with pinned exercise notes) from within the app.</li>
   </ul>
 
   <h2>Contact</h2>

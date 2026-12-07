@@ -5,10 +5,13 @@
 ## Allgemein
 
 ### Was ist Mindful Body?
-Mindful Body ist eine iOS-App, die Workout-Tracker, Gewohnheits-Tracker und Körperzusammensetzungs-Tracker in einem datenschutzorientierten Paket vereint. Erstelle Routinen aus 128 illustrierten Übungen, verfolge tägliche Gewohnheiten, erfasse Messungen auf einer interaktiven Körperkarte und beobachte, wie eine einzige Zahl, dein Body Score, alles zusammenführt.
+Mindful Body vereint deine Trainings, Körpermaße, täglichen Gewohnheiten und Nahrungsergänzung in einem ruhigen, privaten Raum für iPhone, iPad und Mac. Erstelle Trainingspläne aus 128 illustrierten Übungen, pflege tägliche Gewohnheiten, erfasse Messungen auf einer interaktiven Körperkarte und verfolge eine ehrliche Zahl, deinen Body Score.
 
 ### Ist Mindful Body kostenlos?
 Mindful Body bietet eine 7-tägige kostenlose Testphase. Danach kannst du mit einem Monats- oder Jahresabo weitermachen oder einen einmaligen Lifetime-Kauf tätigen.
+
+### Unterstützt Mindful Body Organisationszugänge?
+Ja. Wenn dein Arbeitgeber, deine Hochschule oder eine Partnerorganisation einen Zugangscode bereitstellt, kannst du ihn in den Einstellungen oder auf der Pro-Seite einlösen, um Mindful Body Pro freizuschalten. Zur Prüfung werden nur der Zugangscode, der optionale Organisationsname, die App-Kennung und eine zufällige Installationskennung gesendet - niemals deine Trainings oder Gesundheitsdaten.
 
 ### Welche Geräte unterstützt Mindful Body?
 Mindful Body läuft auf iPhone, iPad und modernen Macs (per iPad-Kompatibilität) mit iOS 17 oder neuer.
@@ -19,7 +22,7 @@ Mindful Body ist vollständig in 11 Sprachen lokalisiert: Englisch, Deutsch, Spa
 ## Workouts
 
 ### Wie funktionieren Workouts in Mindful Body?
-Erstelle Routinen aus 128 illustrierten Übungen (mit Open-Exercise-Art-Vektorgrafiken und Muskel-Filter) oder starte mit Studio-Beispielplänen. Beim Training startest du eine Live-Session und hakst Sätze einzeln ab. Die App zeichnet jeden Arbeitssatz auf, sodass du eine echte Historie zum Lernen hast.
+Erstelle Routinen aus 128 illustrierten Übungen (mit klaren visuellen Übungsanleitungen und Muskel-Filter) oder starte mit Studio-Beispielplänen. Beim Training startest du eine Live-Session und hakst Sätze einzeln ab. Die App zeichnet jeden Arbeitssatz auf, sodass du eine echte Historie zum Lernen hast.
 
 Du kannst ein Workout auch anpassen, während es läuft. „Satz hinzufügen“ unter jeder Übung fügt einen Satz hinzu und zeigt deine Pausenzeit; halte den Knopf gedrückt, um stattdessen einen Drop Set anzulegen. „Übungen hinzufügen“ nach der letzten Übung ergänzt eine Übung nur für dieses Workout. Im „...“-Menü jeder Übungskarte findest du „Übung ersetzen“ und „Übung entfernen“; beides gilt nur für dieses Workout, deine Routine bleibt unverändert. Beim Ersetzen bleiben bereits erledigte Sätze bei der alten Übung in deinem Verlauf; „Übung entfernen“ fragt vorher nach, wenn du schon Sätze eingetragen hast.
 
@@ -33,13 +36,16 @@ Im Routinen-Editor kannst du jede Übung von „Wdh.“ auf „Zeit“ umstellen
 In Workouts hebt die „7-Tage-Muskelkarte“ hervor, welche Muskelgruppen du in der letzten Woche trainiert hast, basierend auf effektiven Arbeitssätzen (1,0x für primäre Muskeln, 0,5x für sekundäre Muskeln), und nach Abschluss eines Workouts erhältst du eine Muskelzusammenfassung für Vorder- und Rückseite. In Trends führt die interaktive 13-Zonen-„Körperkarte“ Muskelaktivität, Umfangsmessungen und Links/Rechts-„Symmetrie“-Vergleiche zusammen.
 
 ### Kann ich Notizen zu einer Übung hinzufügen?
-Ja. Das „...“-Menü jeder Übungskarte bietet zwei Arten von Notizen. „Notiz hinzufügen“ gilt nur für dieses Workout. „Fixierte Notiz hinzufügen“ bleibt bei der Übung und erscheint jedes Mal, wenn sie drankommt, praktisch für deine Sitzeinstellung oder einen Technik-Hinweis.
+Ja. Das „...“-Menü jeder Übungskarte bietet zwei Arten von Notizen. „Notiz hinzufügen“ gilt nur für dieses Training. „Fixierte Notiz hinzufügen“ bleibt bei der Übung und erscheint jedes Mal, wenn sie drankommt, praktisch für deine Sitzeinstellung oder einen Technik-Hinweis. Fixierte Übungsnotizen bleiben auch beim Exportieren und Importieren von Trainingsplänen erhalten.
 
 ### Was ist „smarte Progression“?
 Nach jeder Session schaut Mindful Body auf deine letzte Leistung und schlägt den nächsten Sprung vor. Das Inkrement ist geräte-bewusst: Langhantel, Maschine und Kabel bewegen sich in 2,5-kg-Schritten; Kurzhantel und Kettlebell in 1,0 kg; Eigengewicht und Cardio ändern kein Gewicht. Die Regel: Wenn jeder Top-Satz deine obere Wiederholungszahl getroffen hat, hochgehen. Wenn jeder Top-Satz die untere getroffen hat, halten. Sonst um einen Schritt deloaden.
 
 ### Kann ich sehen, wie sich mein Training auf die Körperzusammensetzung auswirkt?
 Ja. Der Trends-Tab zeigt Lean-Mass-Cross-Insights, die mit deinem Trainingsvolumen verknüpft sind, sodass du sehen kannst, wie sich die Arbeit am Körper niederschlägt, nicht nur an der Hantel.
+
+### Wie funktionieren die Koffein- und Trainings-Einblicke?
+In Mindful Body Pro vergleichen die Einblicke deinen täglichen Koffeinkonsum aus Apple Health über die Zeit mit deinem Trainingsvolumen. Alles wird vollständig privat auf deinem Gerät berechnet, damit du siehst, wie deine Koffeingewöhnung mit deiner Trainingsleistung zusammenhängt.
 
 ### Unterstützt Mindful Body imperiale Einheiten beim Training?
 Ja. Schalte in den Einstellungen auf „Metrisch“ oder „Imperial“ um, und Gewichte, Satz-Eingabe, Progressions- und Drop-Set-Hinweise, Scheibenrechner und Volumen-Badges wechseln alle auf lb mit sauberer 0,5-lb-Rundung. Die Speicherung bleibt im Hintergrund in kg, sodass deine Historie konsistent bleibt, falls du wieder zurückwechselst.
@@ -53,7 +59,7 @@ Gewohnheiten gibt es in drei Modi: Vermeiden (z. B. „Kein Alkohol“), Tun (z.
 Jede Gewohnheit hat einen Streak, der Beständigkeit belohnt. Ausrutscher bestrafen dich nicht für immer, der Streak setzt sich einfach zurück und du fängst neu an.
 
 ### Können Gewohnheiten aus Apple Health lesen?
-Ja. Die HealthKit-Brücke kann Schritte, Achtsamkeitsminuten, Sonnenschutz und andere unterstützte Messgrößen übernehmen, sodass passende Gewohnheiten automatisch aktualisiert werden.
+Ja. Der Apple Health Sync kann Schritte, Achtsamkeitsminuten, Sonnenschutz und andere unterstützte Messgrößen übernehmen, sodass passende Gewohnheiten automatisch aktualisiert werden.
 
 ## Body Score
 
@@ -61,7 +67,7 @@ Ja. Die HealthKit-Brücke kann Schritte, Achtsamkeitsminuten, Sonnenschutz und a
 Der Body Score ist eine einzige Zahl von 0 bis 100, die Körperfettanteil (40 %), Taille-zu-Größe (30 %) und Lean-Mass-Index (20 %) kombiniert. Wenn Körperfett fehlt, springt BMI ein (30 %). Ein 30-Tage-Trend-Bonus trägt bis zu 10 % bei.
 
 ### Ist der Body Score alters- und geschlechtsabhängig?
-Ja. Der Score ist nach Gallagher (2000) und AHA-Referenzen kalibriert und passt sich an Alter (18-39 Baseline; 40-59 +1 Prozentpunkt Ideal / +2 akzeptable Obergrenze; 60+ +3/+4) und biologisches Geschlecht an.
+Ja. Der Score ist nach etablierten klinischen Körperzusammensetzungs-Referenzen kalibriert und passt sich an Alter (18-39 Baseline; 40-59 +1 Prozentpunkt Ideal / +2 akzeptable Obergrenze; 60+ +3/+4) und biologisches Geschlecht an.
 
 ### Warum ist mein Score nicht niedriger, wenn Daten fehlen?
 Absicht. Fehlende Komponenten reduzieren den Nenner, statt den Score auf null zu setzen. Du wirst nicht bestraft, weil du noch keine Körperfettwaage hast.
@@ -101,7 +107,7 @@ Geh zum Supplements-Bereich, erstelle eigene (Protein, Kreatin, Vitamine) mit St
 Ja. Das Dashboard zeigt deine Gesamteinnahme pro Supplement.
 
 ### Werden Supplement-Logs per iCloud synchronisiert?
-Ja. Supplement-Logs synchronisieren nahtlos per CloudKit, genauso wie Messungen, Workouts, Gewohnheiten und Ziele.
+Ja. Supplement-Logs synchronisieren nahtlos über deinen privaten iCloud-Account, genauso wie Messungen, Trainings, Gewohnheiten und Ziele.
 
 ### Kann ich festlegen, wann ich jedes Supplement nehme?
 Ja. Füge Timing-Hinweise hinzu wie „morgens“, „vor dem Workout“, „nach dem Workout“ oder „vor dem Schlafen“. Mehrere Zeitpunkte sind erlaubt und du kannst eigene Einträge hinzufügen.
@@ -115,15 +121,15 @@ Ja. Täglich, bestimmte Tage, alle N Tage oder Zyklen wie X Tage an / Y Tage aus
 Absolut. Fotos liegen im privaten App-Container, nie in deiner Kamerarolle oder Fotomediathek. Face-ID/Code-Schutz fügt eine zusätzliche Ebene hinzu.
 
 ### Werden Fortschrittsfotos zwischen Geräten synchronisiert?
-Ja. Mit aktiviertem iCloud-Sync werden Fortschrittsfotos sicher per CloudKit als verschlüsselte Assets synchronisiert.
+Ja. Mit aktiviertem iCloud-Sync werden Fortschrittsfotos sicher über deinen privaten iCloud-Account als verschlüsselte Dateien synchronisiert.
 
 ## iCloud-Sync
 
 ### Was wird per iCloud synchronisiert?
-Messungen, Ziele, Workouts, Gewohnheiten, Supplement-Logs und Fortschrittsfotos synchronisieren alle per CloudKit über iPhone, iPad und moderne Macs (per iPad-Kompatibilität).
+Messungen, Ziele, Trainings, Gewohnheiten, Supplement-Logs und Fortschrittsfotos synchronisieren alle über deinen privaten iCloud-Account auf iPhone, iPad und modernen Macs (per iPad-Kompatibilität).
 
 ### Was bleibt auf meinem Gerät?
-Einstellungen, Präferenzen, HealthKit-Daten und Abo-Status bleiben lokal.
+Einstellungen, Präferenzen, Apple-Health-Daten und Abo-Status bleiben lokal.
 
 ### Warum muss ich die App neu starten, nachdem ich iCloud aktiviert habe?
 Die Datenbank-Konfiguration (lokal vs. Cloud) wird beim App-Start gesetzt. Ein Neustart wendet die Änderung an.
@@ -131,13 +137,16 @@ Die Datenbank-Konfiguration (lokal vs. Cloud) wird beim App-Start gesetzt. Ein N
 ## Apple Health
 
 ### Welche Daten liest Mindful Body aus Apple Health?
-Gewicht, Körperfettanteil, BMI, Lean Body Mass, Taillenumfang, Schritte und Achtsamkeitsminuten (für Gewohnheiten).
+Gewicht, Körperfettanteil, BMI, Lean Body Mass, Taillenumfang, Koffein (für Einblicke), Schritte und Achtsamkeitsminuten (für Gewohnheiten).
 
 ### Welche Daten schreibt Mindful Body in Apple Health?
-Gewicht, Körperfett, BMI, Lean Body Mass, Taillenumfang und Grundumsatz. Du kannst dies pro Messung umschalten.
+Gewicht, Körperfett, BMI, Lean Body Mass, Taillenumfang, Grundumsatz sowie (wenn aktiviert) abgeschlossene Trainings. Du kannst jede Option in den Einstellungen umschalten.
+
+### Kann Mindful Body Trainings in Apple Health sichern, ohne Apple-Watch-Einheiten zu duplizieren?
+Ja. Der optionale Trainingsexport speichert abgeschlossene Trainings automatisch in Apple Health. Der integrierte Apple-Watch-Duplikatschutz prüft auf überschneidende Einheiten deiner Watch (sowohl beim Abschluss als auch, falls ein Watch-Training etwas später nachsynchronisiert wird), sodass Trainings niemals doppelt gezählt werden.
 
 ### Wie funktioniert der automatische Apple-Health-Sync beim Start?
-Der automatische Sync nutzt HealthKit-Observer und holt nur Änderungen seit deinem letzten Sync ab (mit einem kurzen Puffer, begrenzt auf 90 Tage), gestaffelt nach dem ersten Frame, damit die App flüssig öffnet. Der vollständige 365-Tage-Import läuft nur, wenn du ihn in den Einstellungen manuell anstößt.
+Der automatische Sync holt direkt nach dem Start nur die jüngsten Änderungen seit dem letzten Abgleich ab (bis zu 90 Tage), damit die App flüssig öffnet. Der vollständige 365-Tage-Import läuft nur, wenn du ihn in den Einstellungen manuell anstößt.
 
 ## Fortgeschrittenes Training
 

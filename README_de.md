@@ -7,12 +7,12 @@
 [![Platform](https://img.shields.io/badge/Platform-iOS_17+-lightgrey?logo=apple)](https://developer.apple.com/ios/)
 
 <p align="center">
-  <img src="docs/assets/hero-devices.png" alt="Mindful Body Workout-Tracker, Gewohnheits-Tracker und Körperzusammensetzungs-App für iPhone mit HealthKit und iCloud-Sync" width="760">
+  <img src="docs/assets/hero-devices.png" alt="Mindful Body Trainings-Tracker, Gewohnheits-Tracker und Körperzusammensetzungs-App für iPhone mit Apple Health und iCloud-Sync" width="760">
 </p>
 
-**Trainieren. Tracken. Transformieren.** Erstelle Trainingsroutinen aus 128 illustrierten Übungen, sieh trainierte Muskeln auf einer interaktiven 13-Zonen-Körperkarte, baue tägliche Gewohnheiten auf, erfasse jede Messung und beobachte, wie eine einzige Zahl - dein **Body Score** - alles zusammenführt.
+**Trainiere mit Klarheit. Sieh, wie alles zusammenhängt.** Erstelle Trainingspläne aus 128 illustrierten Übungen, sieh trainierte Muskeln auf einer interaktiven 13-Zonen-Körperkarte, pflege tägliche Gewohnheiten, erfasse jede Messung und verfolge eine ehrliche Zahl - deinen **Body Score**.
 
-Mindful Body ist die datenschutzorientierte Workout-Tracker-, Gewohnheits-Tracker- und Körperzusammensetzungs-App für iPhone, iPad und Mac (per iPad-Kompatibilität). Vollständige Apple-Health-Integration, privater iCloud-Sync und null Werbung.
+Mindful Body vereint deine Trainings, Körpermaße, täglichen Gewohnheiten und Nahrungsergänzung in einem ruhigen, privaten Raum für iPhone, iPad und Mac. Zwei-Wege-Sync mit Apple Health, optionaler Trainingsexport mit Apple-Watch-Duplikatschutz, privater iCloud-Sync und keine Werbung.
 
 **[Website](https://mindfulbody.alexloth.com/)** · **[Datenschutzerklärung](https://mindfulbody.alexloth.com/privacy.html)** · Teil der **Mindful Apps**-Familie, zusammen mit [Mindful Coffee](https://github.com/aloth/mindful-coffee).
 
@@ -20,19 +20,19 @@ Mindful Body ist die datenschutzorientierte Workout-Tracker-, Gewohnheits-Tracke
 
 ## Warum Mindful Body?
 
-Die meisten Fitness-Apps zwingen dich zur Wahl: Workout-Logger, Gewohnheits-Tracker oder Körperzusammensetzungs-App. Mindful Body vereint alle drei in einem datenschutzorientierten Paket, verbunden durch eine einzige Zahl, die dir zeigt, wie es wirklich läuft. Egal ob du abnimmst, Muskeln aufbaust, Kraft entwickelst oder einfach dranbleibst: Mindful Body zeigt dir das vollständige Bild und den nächsten Schritt.
+Die meisten Fitness-Apps trennen Training, tägliche Gewohnheiten und Körpermaße in verschiedene Apps. Mindful Body bringt alles in einem ruhigen, privaten Raum zusammen, verbunden durch eine klare Zahl, die deine Entwicklung über die Zeit zeigt. Egal ob Kraftaufbau, Definition oder einfach Konstanz: Du siehst das ganze Bild ohne Ballast.
 
 ## Hauptfunktionen
 
 ### 🏋️ Workouts, die mit dir wachsen
 
-- **128 illustrierte Übungen** - Erstelle Routinen aus einer ausgewogenen Bibliothek mit Open-Exercise-Art-Vektorillustrationen, filtere nach Muskelgruppe oder starte mit Studio-Beispielplänen
+- **128 illustrierte Übungen** - Erstelle Routinen aus einer ausgewogenen Bibliothek mit klaren visuellen Übungsanleitungen, filtere nach Muskelgruppe oder starte mit Studio-Beispielplänen
 - **7-Tage-Muskelkarte & Post-Workout-Zusammenfassung** - Interaktive Muskel-Heatmaps für Vorder- und Rückseite zeigen dein effektives Wochenvolumen für primäre und sekundäre Muskeln
 - **Live-Sessions** - Führe Workouts durch und hake Sätze einzeln mit einem Live-Activity-Pausentimer ab
 - **Supersets** - Kombiniere zwei Übungen oder baue Trisets (bis zu vier Übungen) mit „Superset erstellen...“ im „...“-Menü einer Übungskarte oder im Routinen-Editor. Deine Sätze wechseln sich ab, nach jeder Runde folgt eine Pause, und der Pausentimer nennt die nächste Übung.
 - **Zeitsätze & Halte-Timer** - Schalte jede Übung von Wdh. auf Zeit um (5 Sekunden bis 60 Minuten) für Planks, isometrische Halteübungen sowie Cardio-Warm-ups oder Cool-downs
 - **Anpassen während des Trainings** - „Satz hinzufügen“ steht unter jeder Übung und zeigt deine Pausenzeit; halte den Knopf gedrückt, um einen Drop Set anzulegen. Füge während eines Workouts Übungen hinzu oder entferne und ersetze eine Übung nur für dieses Workout, ohne deine Routine zu ändern.
-- **Notizen** - „Notiz hinzufügen“ gilt nur für dieses Workout. „Fixierte Notiz hinzufügen“ bleibt bei der Übung und erscheint jedes Mal, ideal für deine Sitzeinstellung oder einen Technik-Hinweis.
+- **Notizen & fixierte Hinweise** - „Notiz hinzufügen“ gilt nur für dieses Training. „Fixierte Notiz hinzufügen“ bleibt bei der Übung und erscheint jedes Mal - ideal für Sitzeinstellung oder Technik-Hinweis - und bleibt beim Exportieren und Importieren von Trainingsplänen erhalten.
 - **Smarte Progression** - Geräte-bewusste Vorschläge basierend auf deiner letzten Leistung (Langhantel, Kurzhantel, Maschine, Kabel, Kettlebell, Eigengewicht), mit sauberer 0,5-lb-Rundung im Imperial-Modus
 - **Drop Sets** - Stagnation erkannt? Die App schlägt dir einen Drop Set mit -20 % Gewicht vor, direkt in deiner Session. Tippen zum Hinzufügen.
 - **RIR-Badges** - Lege Ziel-RIR (Reps in Reserve) pro Übung fest; ein farbcodiertes Badge hält die Intensität während des Workouts im Blick.
@@ -46,12 +46,12 @@ Die meisten Fitness-Apps zwingen dich zur Wahl: Workout-Logger, Gewohnheits-Trac
 - **Sechs Kategorien** - Ernährung, Erholung, Bewegung, Mindset, Substanzen, individuell
 - **Kuratierte Vorlagen** - Schneller Start mit bewährten Gewohnheits-Definitionen
 - **Streaks** - Belohne Beständigkeit, ohne Ausrutscher zu bestrafen
-- **HealthKit-Brücke** - Übernimm Schritte, Achtsamkeitsminuten, Sonnenschutz und mehr automatisch
+- **Apple Health Sync** - Übernimm Schritte, Achtsamkeitsminuten, Sonnenschutz und mehr automatisch für passende Gewohnheiten
 
 ### 💯 Dein Body Score - eine einzige Zahl
 
 - **Score von 0 bis 100** - Kombiniert Körperfettanteil, Taille-zu-Größe und Lean-Mass-Index
-- **Alters- und geschlechtsabhängig** - Kalibriert nach Gallagher (2000) und AHA-Referenzen
+- **Alters- und geschlechtsabhängig** - Kalibriert nach etablierten klinischen Referenzwerten für dein Alter und biologisches Geschlecht
 - **30-Tage-Sparkline** - Sieh echte Entwicklung statt geglätteter Schätzungen
 - **Ehrliche Stufen-Einstufung** - Athletisch, gesund, durchschnittlich, beobachten, Risiko
 - **Keine Komponenten-Strafe** - Fehlende Eingaben reduzieren den Nenner, nicht deinen Score
@@ -69,7 +69,8 @@ Die meisten Fitness-Apps zwingen dich zur Wahl: Workout-Logger, Gewohnheits-Trac
 - **Jetzt vs. Trends** - Eine „Heute“-Momentaufnahme plus eine eigene „Trends“-Ansicht mit Diagrammen, Körperkarte und Insights
 - **Präzise Trend-Diagramme** - Interaktive Diagramme mit fokussierter Y-Achsen-Skalierung, Ziellinien und anpassbaren Zeiträumen (inkl. 3-Monats-Ansicht)
 - **Symmetrie & Körperfortschritt** - Vergleiche linke und rechte Gliedmaßenmaße und verfolge Veränderungen deiner Körperzusammensetzung im Zeitverlauf
-- **Wissenschaftlich fundierte Insights** - Belegte Erklärungen zu Body Recomposition, Stoffwechselveränderungen und Umfang-Trends
+- **Wissenschaftlich fundierte Einblicke** - Klare, forschungsbasierte Erklärungen zu Body Recomposition, Stoffwechselveränderungen und Umfang-Trends
+- **Koffein- und Trainings-Einblicke (Pro)** - Sieh direkt in den Einblicken, wie dein täglicher Koffeinkonsum aus Apple Health mit deinem Trainingsvolumen zusammenhängt - vollständig privat auf deinem Gerät berechnet
 - **Erfassungsserien** - Bleib motiviert mit Streak-Tracking und Meilenstein-Feiern
 
 ### 🎯 Zielsetzung
@@ -82,7 +83,7 @@ Die meisten Fitness-Apps zwingen dich zur Wahl: Workout-Logger, Gewohnheits-Trac
 - **Face-ID-geschützt** - Fotos bleiben durch biometrische Authentifizierung privat
 - **Posen-bewusst** - Sortiert nach Vorne, Hinten, Seite links und Seite rechts
 - **Vorher & Nachher** - Visueller Fortschritt direkt neben deinen Messungen
-- **iCloud-Sync** - Fotos synchronisieren sicher über CloudKit auf all deinen Geräten
+- **iCloud-Sync** - Fotos synchronisieren sicher über deinen privaten iCloud-Account auf all deinen Geräten
 
 ### 💊 Supplement-Tracking
 
@@ -97,13 +98,14 @@ Die meisten Fitness-Apps zwingen dich zur Wahl: Workout-Logger, Gewohnheits-Trac
 ### ❤️ Apple-Health-Integration
 
 - **Zwei-Wege-Sync** - Liest aus Apple Health und schreibt automatisch zurück
-- **Inkrementeller Auto-Sync** - Nutzt HealthKit-Observer und inkrementelle Sync-Fenster (gestaffelter Start-Sync, damit die App sofort öffnet)
-- **Verlauf importieren** - Importiere bei Bedarf bis zu 365 Tage Gewicht, Körperfett, Lean Mass und Taille aus HealthKit
-- **Mehrere Messgrößen** - Gewicht, Körperfett, BMI, Lean Body Mass, Taillenumfang, Grundumsatz, Schritte, Achtsamkeitsminuten
+- **Ruhiger Auto-Sync** - Hält neue Messwerte automatisch im Hintergrund aktuell, während die App sofort öffnet
+- **Verlauf importieren** - Importiere bei Bedarf bis zu 365 Tage Gewicht, Körperfett, Lean Mass und Taille aus Apple Health
+- **Mehrere Messgrößen** - Gewicht, Körperfett, BMI, Lean Body Mass, Taillenumfang, Grundumsatz, Schritte, Achtsamkeitsminuten und Koffein
+- **Optionaler Trainingsexport** - Speichere abgeschlossene Trainings auf Wunsch automatisch in Apple Health - mit integriertem Apple-Watch-Duplikatschutz, damit nichts doppelt gezählt wird
 
 ### ☁️ iCloud-Sync
 
-- **Nahtlos über mehrere Geräte** - Messungen, Ziele, Workouts, Gewohnheiten und Fortschrittsfotos synchronisieren per CloudKit
+- **Nahtlos über mehrere Geräte** - Messungen, Ziele, Trainings, Gewohnheiten und Fortschrittsfotos synchronisieren privat über iCloud
 - **Sync-Status-Dashboard** - Sieh Sync-Status, letzte Sync-Zeit und erzwinge bei Bedarf eine Synchronisation
 - **Deduplizierungs-Tool** - Hintergrund-Wartung für saubere synchronisierte Datensätze
 
@@ -117,7 +119,7 @@ Die meisten Fitness-Apps zwingen dich zur Wahl: Workout-Logger, Gewohnheits-Trac
 
 ### 🧭 Fünf klare Tabs
 
-**Heute** (täglicher Check-in & Body Score) · **Trends** (Diagramme, Körperkarte & Insights) · **Erfassen** (zentraler Bento-Hub für Workouts, Messungen, Gewohnheiten & Supplements) · **Fotos** (visueller Fortschritt) · **Ziele** (Ziele und Meilensteine)
+**Heute** (täglicher Check-in & Body Score) · **Trends** (Diagramme, Körperkarte & Einblicke) · **Erfassen** (ruhiger zentraler Bereich für Trainings, Messungen, Gewohnheiten & Supplements) · **Fotos** (visueller Fortschritt) · **Ziele** (Ziele und Meilensteine)
 
 ### 🖥️ Adaptive Layouts für iPhone Duo, iPad & Mac
 
@@ -125,9 +127,10 @@ Die meisten Fitness-Apps zwingen dich zur Wahl: Workout-Logger, Gewohnheits-Trac
 - **Ausgewogenes Heute-Dashboard** - Breite Displays kombinieren Body Score und Messwerte mit einem 30-Tage-Gewichtstrend und einer 7-Tage-Übersicht über Workouts & trainierte Muskeln
 - **Mehr Platz auf großen Screens** - Großzügige Darstellung für die 13-Zonen-Körperkarte, Übungsbibliothek und Zusammenfassungen
 
-### 🌍 Lokalisierung
+### 🌍 Sprachen & Zugang
 
 - **11 Sprachen** - Englisch, Deutsch, Spanisch, Französisch, Italienisch, Japanisch, Koreanisch, Norwegisch, Portugiesisch (Brasilien), Schwedisch und Chinesisch (Vereinfacht)
+- **Organisationszugang** - Löse einen Zugangscode deines Arbeitgebers, deiner Hochschule oder eines Partners direkt in den Einstellungen oder auf der Pro-Seite ein
 
 ## Screenshots
 

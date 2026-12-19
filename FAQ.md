@@ -8,7 +8,7 @@
 Mindful Body brings your workouts, body measurements, daily habits, and supplements together in one calm, private space for iPhone, iPad, and Mac. Build routines from 128 illustrated exercises, track daily habits, log measurements on an interactive Body Map, and follow one honest number, your Body Score, as it all comes together.
 
 ### Is Mindful Body free?
-Mindful Body offers a 7-day free trial. After that, you can continue with a monthly or annual subscription, or with a one-time lifetime purchase.
+Yes. You can keep logging measurements and syncing with Apple Health for free. Mindful Body Pro adds features like goals, unlimited progress photos, and the four-week comparison.
 
 ### Does Mindful Body support Organization Access?
 Yes. If your workplace, university, or partner organization provides an access code, you can redeem it in Settings or on the Pro screen to unlock Mindful Body Pro. Only the activation code, optional organization name, app identifier, and a random per-install identifier are sent for verification - never your workouts or health data.
@@ -26,6 +26,12 @@ Build routines from 128 illustrated exercises (with clear visual exercise guides
 
 You can also adjust a workout while it runs. "Add Set" under every exercise adds a set and shows your rest time; touch and hold it to add a drop set instead. "Add Exercises" after the last exercise adds an exercise to this workout only. The "..." menu on each exercise card offers "Replace Exercise" and "Remove Exercise", which change this workout only and leave your routine as it is. When you replace an exercise, sets you already finished stay with the old exercise in your history; "Remove Exercise" asks first if you already logged sets.
 
+### Why are the suggestions different for each set?
+Mindful Body matches the set number and type from your last comparable workout. If you did 10 reps in the first set and 8 in the second, those are the suggestions you’ll see. Edit either value or tap the checkmark to accept. Edits can carry over to later sets of the same type.
+
+### Where can I save my machine settings?
+Open the exercise’s **...** menu and choose **Machine settings**. Keep the seat height and angle just for this workout, or turn on **Remember for this plan** for a planned exercise. Machine taken? Choose **Replace Exercise** to find an alternative for the same muscle group using different equipment.
+
 ### How do supersets work?
 A superset groups exercises that you train back to back: a pair, a triset, or up to four exercises. During a workout, tap "..." on an exercise card, choose "Create Superset...", and select two or more exercises. In the routine builder, the same option is in the "..." menu of each exercise, and the superset is saved with the routine; a superset created during a workout applies to that workout only. Grouped exercises sit next to each other under one colored bar with a "Superset" header and the number of rounds. Your sets alternate between the exercises (A1, B1, A2, B2) with no rest in between and one rest after each round, and the rest timer names the exercise that comes next. If one exercise has more sets, it continues on its own once the others are done. When the grouped exercises train the same muscle group, a short hint reminds you that fewer reps are normal. "Remove from Superset" takes an exercise out of the group.
 
@@ -39,7 +45,13 @@ In Workouts, the "7-Day Muscle Map" highlights which muscle groups you trained o
 Yes. The "..." menu on each exercise card has two kinds of notes. "Add Note" keeps a note for this workout only. "Add Sticky Note" stays with the exercise and shows every time it comes up, which is handy for a seat setting or a form cue. Pinned exercise notes are also preserved when you export and import workout routines.
 
 ### What is "smart progression"?
-After each session, Mindful Body looks at your last performance and suggests the next jump. The increment is equipment-aware: barbell, machine and cable lifts move in 2.5 kg steps; dumbbell and kettlebell in 1.0 kg; bodyweight and cardio do not change weight. The rule: if every top set hit your high rep, bump up. If every top set hit your low rep, hold. Otherwise, deload one step.
+Mindful Body checks the heaviest working sets from your last comparable workout. Reach the top of your rep range on all of them and it suggests increasing the weight. Stay within the range and it suggests holding steady. Fall below the minimum on any of them and it suggests a lighter weight. The size of the change depends on your equipment and unit.
+
+### How do I compare two four-week periods?
+In Mindful Body Pro, open **Trends > Insights**. Compare the last 28 days with the previous 28. To compare best sets, repeat a weighted exercise in the same spot in your routine. Weight and waist each need readings on at least three different days per period. Choose **Compare matching poses** to see photos in the same pose side by side.
+
+### What’s on a shared workout card?
+Your workout summary highlights personal bests and milestones. Preview the card before choosing **Share workout card**. It shows your muscle map, duration, set count, and a personal best when available. It leaves out names, photos, weights, and notes.
 
 ### Can I see how my training affects body composition?
 Yes. The Trends tab surfaces lean-mass cross-insights tied to your training volume so you can see how the work shows up on the body, not just on the bar.
@@ -47,8 +59,11 @@ Yes. The Trends tab surfaces lean-mass cross-insights tied to your training volu
 ### How do caffeine and workout insights work?
 In Mindful Body Pro, Insights compares your daily caffeine intake from Apple Health against your training volume over time. Everything is computed privately on your device, helping you see how caffeine habits relate to your workout performance.
 
-### Does Mindful Body support imperial units in workouts?
-Yes. Toggle "Metric" or "Imperial" in Settings and weights, set entry, progression and drop-set hints, plate calculator, and volume badges all switch to lb with clean 0.5 lb rounding. Storage stays in kg behind the scenes so your history stays consistent if you ever switch back.
+### Can I use kg and lb in the same workout?
+Yes. In the exercise’s **...** menu, choose **Weight unit and rest** and select kg or lb. This changes the display for that exercise without changing your recorded weights.
+
+### How do I open the plate calculator?
+Enter the target weight and tap **kg** or **lb** next to it. The calculator includes a 20 kg or 45 lb bar for barbell exercises and counts only plates for machines. It shows any difference if the plates don’t add up to your target.
 
 ## Habits & Streaks
 
@@ -129,7 +144,7 @@ Yes. With iCloud Sync enabled, progress photos sync securely through your privat
 Measurements, goals, workouts, habits, supplement logs, and progress photos all sync through your private iCloud account across iPhone, iPad, and modern Macs (via iPad compatibility).
 
 ### What stays on my device?
-Settings, preferences, Apple Health data, and subscription status remain local.
+Settings and preferences stay on your device. Apple manages purchases through your Apple Account. Mindful Body calculates your progress comparison on your device.
 
 ### Why do I need to restart the app after enabling iCloud?
 The database configuration (local vs. cloud) is set at app launch. A restart applies the change.
@@ -143,7 +158,7 @@ Weight, body fat percentage, BMI, lean body mass, waist circumference, dietary c
 Weight, body fat, BMI, lean body mass, waist circumference, basal energy burned, and (when enabled) finished workouts. You can toggle each option in Settings.
 
 ### Can Mindful Body save workouts to Apple Health without duplicating Apple Watch sessions?
-Yes. Opt-in Apple Health workout export automatically logs finished training sessions to Apple Health. Built-in Apple Watch duplicate protection checks for overlapping workouts recorded on your Watch (both when you finish a session and if a Watch workout syncs shortly afterward), so sessions are never counted twice.
+With workout export and duplicate protection enabled, Mindful Body checks for overlapping Apple Watch workouts when you finish and again if your Watch syncs later. If the overlap covers at least half of the shorter workout, Mindful Body skips the export or removes its own duplicate, not the Watch recording.
 
 ### How does automatic Apple Health sync work on launch?
 Automatic sync fetches only recent changes since your last update (up to 90 days) right after launch so the app opens smoothly. The full 365-day backfill only runs when you trigger a manual import in Settings.

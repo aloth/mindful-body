@@ -31,6 +31,7 @@ td{color:var(--muted)}
 tr:last-child td{border-bottom:none}
 a{color:var(--accent)}
 footer{margin-top:48px;padding-top:24px;border-top:1px solid var(--border);font-size:14px;color:var(--muted);display:flex;flex-wrap:wrap;gap:14px;justify-content:space-between}
+@media(max-width:380px){th,td{padding:9px 5px;overflow-wrap:anywhere}}
 </style>
 </head>
 <body>
@@ -43,22 +44,23 @@ footer{margin-top:48px;padding-top:24px;border-top:1px solid var(--border);font-
   </div>
 
   <h1>Privacy Policy</h1>
-  <p class="updated">Last Updated: December 7, 2026</p>
+  <p class="updated">Last Updated: December 19, 2026</p>
 
   <div class="callout">
-    Mindful Body does not collect, transmit, or share your health, workout, habit, or body measurement data with third parties. No analytics, advertising, or tracking SDKs are used, and this website sets no cookies.
+    Mindful Body does not collect your health, workout, habit, or body measurement data or send it to third parties on its own. No analytics, advertising, or tracking SDKs are used, and this website sets no cookies.
   </div>
 
   <h2>Overview</h2>
   <p>Mindful Body ("the App") is developed by Alexander Loth. This privacy policy explains how the App handles your data.</p>
 
   <h2>Data Collection</h2>
-  <p>All personal health and fitness data stays on your device or in your private iCloud account:</p>
+  <p>Mindful Body stores your health and fitness records on your device or, if you enable sync, in your private iCloud account. You control what you export or share:</p>
   <ul>
     <li><strong>Workouts, habits, supplements, goals, and body measurements</strong> (weight, body fat, muscle mass, circumferences, and pinned exercise notes) are stored locally on your device.</li>
     <li><strong>Progress photos</strong> are stored in the app's private sandboxed container - never in your camera roll or photo library.</li>
     <li><strong>iCloud Sync</strong> (optional) uses your private Apple iCloud account to sync data exclusively between your own devices.</li>
     <li><strong>Apple Health</strong> data is read and written only with your explicit permission. Optional workout export saves finished workouts to Apple Health with built-in duplicate protection for Apple Watch sessions, and caffeine intake read from Apple Health is analyzed solely on your device for Insights.</li>
+    <li><strong>Workout cards</strong> (optional) - The app creates your workout card on your device. If you choose to share it, the recipient or app you select receives an image with your muscle map, workout duration, set count, and a personal best when available. The card excludes names, photos, weights, and notes.</li>
     <li><strong>Organization Access</strong> (optional) only contacts our activation service when you explicitly enter an organization access code to validate that code and unlock Pro access. Only the app identifier, optional organization name, activation code, and a random per-install identifier are sent - never your workouts, measurements, photos, or Apple Health data.</li>
   </ul>
 

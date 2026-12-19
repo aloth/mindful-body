@@ -8,7 +8,7 @@
 O Mindful Body reúne seus treinos, medidas corporais, hábitos diários e suplementos em um espaço calmo e privado para iPhone, iPad e Mac. Monte rotinas com 128 exercícios ilustrados, acompanhe hábitos diários, registre medidas em um Mapa corporal interativo e acompanhe um número honesto, seu Body Score.
 
 ### O Mindful Body é gratuito?
-O Mindful Body oferece um teste gratuito de 7 dias. Depois disso, você pode continuar com uma assinatura mensal ou anual, ou optar por uma compra única vitalícia.
+Sim. Você pode continuar registrando medidas e sincronizando com o app Saúde da Apple gratuitamente. O Mindful Body Pro inclui metas, fotos de progresso ilimitadas e a comparação de quatro semanas, entre outros recursos.
 
 ### O Mindful Body oferece suporte a Acesso para organizações?
 Sim. Se sua empresa, universidade ou instituição parceira fornecer um código de acesso, você pode resgatá-lo em Configurações ou na tela Pro para desbloquear o Mindful Body Pro. Apenas o código de ativação, o nome opcional da organização, o identificador do app e um identificador aleatório de instalação são enviados para validação - nunca seus treinos ou dados de saúde.
@@ -26,6 +26,12 @@ Monte rotinas a partir de 128 exercícios ilustrados (com guias visuais claros e
 
 Você também pode ajustar um Treino enquanto ele acontece. "Adicionar Série" abaixo de cada exercício adiciona uma série e mostra seu tempo de descanso; toque e segure para adicionar um drop set em vez disso. "Adicionar exercícios" após o último exercício adiciona um exercício apenas a este Treino. O menu "..." em cada card de exercício oferece "Substituir exercício" e "Remover exercício", que alteram apenas este Treino e mantêm sua rotina intacta. Ao substituir um exercício, as séries já concluídas permanecem no exercício anterior no seu histórico; "Remover exercício" pede confirmação se você já tiver registrado séries.
 
+### Por que as sugestões mudam de uma série para outra?
+O Mindful Body procura a série de mesmo número e tipo no último treino comparável. Se você fez 10 repetições na primeira série e 8 na segunda, esses são os valores sugeridos. Toque na marca de seleção para aceitar ou ajuste os valores antes. As alterações podem valer para as próximas séries do mesmo tipo.
+
+### Onde salvo os ajustes do aparelho?
+Abra o menu **...** do exercício e escolha **Ajustes da máquina**. Guarde a altura do banco e a inclinação só para esse treino ou ative **Salvar para este plano** para um exercício do plano. Aparelho ocupado? Use **Substituir exercício** para encontrar alternativas com outro equipamento para o mesmo grupo muscular.
+
 ### Como funcionam as superséries?
 Uma supersérie agrupa exercícios que você faz em sequência: um par, uma trissérie ou até quatro exercícios. Durante um Treino, toque em "..." no card de um exercício, escolha "Criar supersérie..." e selecione dois ou mais exercícios. No editor de rotinas, a mesma opção fica no menu "..." de cada exercício e salva a supersérie na rotina; uma supersérie criada durante um Treino vale apenas para aquele Treino. Exercícios agrupados aparecem lado a lado sob uma barra colorida com o cabeçalho "Supersérie" e o número de rodadas. Suas séries se alternam entre os exercícios (A1, B1, A2, B2) sem descanso entre eles e com um descanso após cada rodada, e o timer de descanso mostra o nome do próximo exercício. Se um exercício tiver mais séries, ele continua sozinho depois que os outros terminam. Quando os exercícios agrupados trabalham o mesmo grupo muscular, uma breve dica lembra que fazer menos repetições é normal. "Remover da supersérie" retira um exercício do grupo.
 
@@ -39,7 +45,13 @@ Em Treinos, o "Mapa muscular de 7 dias" destaca quais grupos musculares você tr
 Sim. O menu "..." em cada card de exercício oferece dois tipos de nota. "Adicionar nota" guarda uma anotação apenas para este treino. "Adicionar nota fixa" permanece no exercício e aparece sempre que ele volta, o que é muito útil para ajuste de banco ou dica de postura. As notas fixadas também são preservadas ao exportar e importar rotinas de treino.
 
 ### O que é "progressão inteligente"?
-Após cada sessão, o Mindful Body analisa seu último desempenho e sugere o próximo salto. O incremento considera o equipamento: exercícios com barra, máquina e cabo sobem em passos de 2,5 kg; halter e kettlebell em 1,0 kg; peso corporal e cardio não alteram a carga. A regra: se todas as séries principais atingiram o topo da faixa de repetições, suba a carga. Se todas atingiram o mínimo, mantenha. Caso contrário, reduza um passo.
+O Mindful Body analisa as séries de trabalho mais pesadas do último treino comparável. Se você atingir o limite superior de repetições em todas elas, o app sugere aumentar a carga. Se ficar dentro da faixa, sugere manter. Se ficar abaixo do mínimo em alguma série, sugere reduzir. O tamanho do ajuste depende do equipamento e da unidade.
+
+### Como comparo dois períodos de quatro semanas?
+No Mindful Body Pro, abra **Tendências > Insights** para comparar os últimos 28 dias com os 28 anteriores. Para comparar as melhores séries, repita o exercício com carga na mesma posição do plano. O peso e a cintura precisam de registros em pelo menos três dias diferentes por medida e período. Escolha **Comparar poses iguais** para ver as fotos lado a lado.
+
+### O que aparece no cartão compartilhado?
+O resumo mostra seus recordes pessoais e marcos. Confira a prévia antes de escolher **Compartilhar cartão de treino**. O cartão mostra o mapa muscular, a duração, o número de séries e, quando houver, um recorde pessoal. Não inclui nomes, fotos, cargas nem anotações.
 
 ### Posso ver como meu Treino afeta a composição corporal?
 Sim. A aba Tendências exibe insights de massa magra ligados ao seu volume de Treino, para você ver como o esforço aparece no corpo, não apenas na barra.
@@ -47,8 +59,11 @@ Sim. A aba Tendências exibe insights de massa magra ligados ao seu volume de Tr
 ### Como funcionam os Insights de cafeína e treino?
 No Mindful Body Pro, Insights compara sua ingestão diária de cafeína do Apple Saúde com o volume de treino ao longo do tempo. Tudo é calculado de forma privada no seu dispositivo, ajudando você a perceber como a cafeína se relaciona com seu desempenho.
 
-### O Mindful Body suporta unidades imperiais nos Treinos?
-Sim. Alterne entre "Métrico" e "Imperial" em Configurações para que cargas, entrada de séries, sugestões de progressão e drop set, calculadora de anilhas e selos de volume passem para lb com arredondamento limpo de 0,5 lb. O armazenamento continua em kg nos bastidores para manter seu histórico consistente se você trocar novamente.
+### Posso usar kg e lb no mesmo treino?
+Sim. No menu **...** do exercício, escolha **Unidade de peso e descanso** e selecione kg ou lb. Só muda a exibição para esse exercício, sem alterar as cargas registradas.
+
+### Como abro a calculadora de anilhas?
+Digite a carga desejada e toque em **kg** ou **lb** ao lado do valor. Nos exercícios com barra, o cálculo inclui uma barra de 20 kg ou 45 lb. Nos aparelhos, só entram as anilhas. Se não der para atingir a carga exata, você verá a diferença.
 
 ## Hábitos e Sequências
 
@@ -129,7 +144,7 @@ Sim. Com a sincronização do iCloud ativada, as Fotos de progresso sincronizam 
 Medidas, Metas, treinos, hábitos, registros de suplementos e Fotos de progresso sincronizam pela sua conta privada do iCloud entre iPhone, iPad e Macs modernos (via compatibilidade com iPad).
 
 ### O que permanece apenas no meu dispositivo?
-Configurações, preferências, dados do Apple Saúde e status da assinatura permanecem locais.
+Os ajustes e as preferências ficam no dispositivo. A Apple gerencia as compras pela sua Conta Apple. O Mindful Body calcula a comparação de progresso no dispositivo.
 
 ### Por que preciso reiniciar o app depois de ativar o iCloud?
 A configuração do banco de dados (local vs. nuvem) é definida na inicialização do app. Reiniciar aplica a mudança.
@@ -143,7 +158,7 @@ Peso, percentual de gordura corporal, IMC, massa corporal magra, circunferência
 Peso, gordura corporal, IMC, massa corporal magra, circunferência da cintura, energia basal gasta e (quando ativado) treinos concluídos. Você pode ativar ou desativar cada opção em Configurações.
 
 ### O Mindful Body pode salvar treinos no Apple Saúde sem duplicar sessões do Apple Watch?
-Sim. A exportação opcional salva automaticamente os treinos concluídos no Apple Saúde. A proteção integrada contra duplicatas verifica sessões sobrepostas registradas no Apple Watch (tanto ao finalizar quanto se o Watch sincronizar pouco depois), para que nenhum treino seja contado duas vezes.
+Com a exportação e a proteção contra duplicatas ativadas, o Mindful Body verifica se há treinos do Apple Watch sobrepostos ao terminar e quando o relógio sincroniza mais tarde. Se a sobreposição cobrir pelo menos metade do treino mais curto, o app pula a exportação ou remove a própria cópia, sem apagar o registro do relógio.
 
 ### Como funciona a sincronização automática com o Apple Saúde ao abrir o app?
 A sincronização automática busca apenas alterações recentes desde a última atualização (até 90 dias) logo após a abertura para que o app inicie com fluidez. A importação completa de 365 dias só roda quando você inicia uma importação manual em Configurações.

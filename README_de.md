@@ -10,7 +10,7 @@
   <img src="docs/assets/hero-devices.png" alt="Mindful Body Trainings-Tracker, Gewohnheits-Tracker und Körperzusammensetzungs-App für iPhone mit Apple Health und iCloud-Sync" width="760">
 </p>
 
-**Trainiere mit Klarheit. Sieh, wie alles zusammenhängt.** Erstelle Trainingspläne aus 128 illustrierten Übungen, sieh trainierte Muskeln auf einer interaktiven 13-Zonen-Körperkarte, pflege tägliche Gewohnheiten, erfasse jede Messung und verfolge eine ehrliche Zahl - deinen **Body Score**.
+**Wie viel Gewicht war es beim letzten Mal?** Sieh bei jedem Satz, mit welchem Gewicht du wie viele Wiederholungen geschafft hast. Erstelle deinen Plan aus 128 illustrierten Übungen, entdecke die trainierten Muskeln auf der Körperkarte mit 13 Zonen und behalte Gewohnheiten, Körpermaße und deinen **Body Score** im Blick.
 
 Mindful Body vereint deine Trainings, Körpermaße, täglichen Gewohnheiten und Nahrungsergänzung in einem ruhigen, privaten Raum für iPhone, iPad und Mac. Zwei-Wege-Sync mit Apple Health, optionaler Trainingsexport mit Apple-Watch-Duplikatschutz, privater iCloud-Sync und keine Werbung.
 
@@ -20,7 +20,7 @@ Mindful Body vereint deine Trainings, Körpermaße, täglichen Gewohnheiten und 
 
 ## Warum Mindful Body?
 
-Die meisten Fitness-Apps trennen Training, tägliche Gewohnheiten und Körpermaße in verschiedene Apps. Mindful Body bringt alles in einem ruhigen, privaten Raum zusammen, verbunden durch eine klare Zahl, die deine Entwicklung über die Zeit zeigt. Egal ob Kraftaufbau, Definition oder einfach Konstanz: Du siehst das ganze Bild ohne Ballast.
+Starte mit einem Plan, der zu deinem Ziel und deinen Trainingstagen passt. Unter „Heute“ siehst du, was als Nächstes ansteht, wann eine Pause sinnvoll ist und wo du aufgehört hast. Erfasse dein Gewicht auf der interaktiven Skala und verfolge, wie es sich im Laufe des Trainings verändert.
 
 ## Hauptfunktionen
 
@@ -28,17 +28,19 @@ Die meisten Fitness-Apps trennen Training, tägliche Gewohnheiten und Körperma�
 
 - **128 illustrierte Übungen** - Erstelle Routinen aus einer ausgewogenen Bibliothek mit klaren visuellen Übungsanleitungen, filtere nach Muskelgruppe oder starte mit Studio-Beispielplänen
 - **7-Tage-Muskelkarte & Post-Workout-Zusammenfassung** - Interaktive Muskel-Heatmaps für Vorder- und Rückseite zeigen dein effektives Wochenvolumen für primäre und sekundäre Muskeln
-- **Live-Sessions** - Führe Workouts durch und hake Sätze einzeln mit einem Live-Activity-Pausentimer ab
+- **Satz für Satz** - Übernimm Gewicht und Wiederholungen vom entsprechenden Satz des letzten Trainings mit einem Tipp auf den Haken oder passe die Werte an. Am Timer kannst du die Pause verlängern oder wiederholen.
 - **Supersets** - Kombiniere zwei Übungen oder baue Trisets (bis zu vier Übungen) mit „Superset erstellen...“ im „...“-Menü einer Übungskarte oder im Routinen-Editor. Deine Sätze wechseln sich ab, nach jeder Runde folgt eine Pause, und der Pausentimer nennt die nächste Übung.
 - **Zeitsätze & Halte-Timer** - Schalte jede Übung von Wdh. auf Zeit um (5 Sekunden bis 60 Minuten) für Planks, isometrische Halteübungen sowie Cardio-Warm-ups oder Cool-downs
 - **Anpassen während des Trainings** - „Satz hinzufügen“ steht unter jeder Übung und zeigt deine Pausenzeit; halte den Knopf gedrückt, um einen Drop Set anzulegen. Füge während eines Workouts Übungen hinzu oder entferne und ersetze eine Übung nur für dieses Workout, ohne deine Routine zu ändern.
+- **Geräte einstellen und wechseln** - Speichere Sitzhöhe und Winkel nur für heute oder direkt im Trainingsplan. Ist ein Gerät belegt, findest du eine Alternative für dieselben Muskeln, ohne den Plan zu ändern.
 - **Notizen & fixierte Hinweise** - „Notiz hinzufügen“ gilt nur für dieses Training. „Fixierte Notiz hinzufügen“ bleibt bei der Übung und erscheint jedes Mal - ideal für Sitzeinstellung oder Technik-Hinweis - und bleibt beim Exportieren und Importieren von Trainingsplänen erhalten.
-- **Smarte Progression** - Geräte-bewusste Vorschläge basierend auf deiner letzten Leistung (Langhantel, Kurzhantel, Maschine, Kabel, Kettlebell, Eigengewicht), mit sauberer 0,5-lb-Rundung im Imperial-Modus
+- **Smarte Progression** - Deine schwersten Arbeitssätze und das Gerät geben den Ausschlag dafür, ob die App mehr, gleich viel oder weniger Gewicht vorschlägt.
 - **Drop Sets** - Stagnation erkannt? Die App schlägt dir einen Drop Set mit -20 % Gewicht vor, direkt in deiner Session. Tippen zum Hinzufügen.
 - **RIR-Badges** - Lege Ziel-RIR (Reps in Reserve) pro Übung fest; ein farbcodiertes Badge hält die Intensität während des Workouts im Blick.
 - **Stagnationserkennung** - Automatische Plateau-Warnungen, wenn dein Topgewicht über mehrere Sessions gleich bleibt.
 - **Volumen-Sparkline & Lean-Mass-Cross-Insights** - Sieh Trainingsvolumen-Trends pro Übung und wie sich dein Training im Zeitverlauf auf deine Körperzusammensetzung auswirkt
-- **Metrisch oder Imperial** - Jederzeit umschalten, der Verlauf bleibt konsistent (Speicherung in kg, Anzeige in deiner Einheit)
+- **Gewichte und Hantelscheiben** - Wähle kg oder lb für jede Übung. Tippe neben dem Gewicht auf die Einheit, um zu sehen, welche Scheiben du für die Langhantel oder das Gerät brauchst.
+- **Höhepunkte des Trainings** - Nach dem Training siehst du persönliche Bestleistungen und Meilensteine. Schau dir die Karte mit Muskelübersicht, Dauer und Satzzahl an und entscheide, ob du sie teilen möchtest.
 
 ### 🔥 Gewohnheiten & Streaks
 
@@ -67,6 +69,7 @@ Die meisten Fitness-Apps trennen Training, tägliche Gewohnheiten und Körperma�
 ### 📈 Einblicke & Trends
 
 - **Jetzt vs. Trends** - Eine „Heute“-Momentaufnahme plus eine eigene „Trends“-Ansicht mit Diagrammen, Körperkarte und Insights
+- **Vierwochenvergleich (Pro)** - Vergleiche die letzten vier Wochen mit den vier davor. Sieh dir Trainingsvolumen, beste Sätze, Körpergewicht und Taillenumfang an oder betrachte Fotos in derselben Pose nebeneinander.
 - **Präzise Trend-Diagramme** - Interaktive Diagramme mit fokussierter Y-Achsen-Skalierung, Ziellinien und anpassbaren Zeiträumen (inkl. 3-Monats-Ansicht)
 - **Symmetrie & Körperfortschritt** - Vergleiche linke und rechte Gliedmaßenmaße und verfolge Veränderungen deiner Körperzusammensetzung im Zeitverlauf
 - **Wissenschaftlich fundierte Einblicke** - Klare, forschungsbasierte Erklärungen zu Body Recomposition, Stoffwechselveränderungen und Umfang-Trends
@@ -80,7 +83,7 @@ Die meisten Fitness-Apps trennen Training, tägliche Gewohnheiten und Körperma�
 
 ### 📸 Fortschrittsfotos
 
-- **Face-ID-geschützt** - Fotos bleiben durch biometrische Authentifizierung privat
+- **Optionaler Fotoschutz** - Schütze deine Fortschrittsfotos mit Face ID oder dem Gerätecode.
 - **Posen-bewusst** - Sortiert nach Vorne, Hinten, Seite links und Seite rechts
 - **Vorher & Nachher** - Visueller Fortschritt direkt neben deinen Messungen
 - **iCloud-Sync** - Fotos synchronisieren sicher über deinen privaten iCloud-Account auf all deinen Geräten
@@ -101,7 +104,7 @@ Die meisten Fitness-Apps trennen Training, tägliche Gewohnheiten und Körperma�
 - **Ruhiger Auto-Sync** - Hält neue Messwerte automatisch im Hintergrund aktuell, während die App sofort öffnet
 - **Verlauf importieren** - Importiere bei Bedarf bis zu 365 Tage Gewicht, Körperfett, Lean Mass und Taille aus Apple Health
 - **Mehrere Messgrößen** - Gewicht, Körperfett, BMI, Lean Body Mass, Taillenumfang, Grundumsatz, Schritte, Achtsamkeitsminuten und Koffein
-- **Optionaler Trainingsexport** - Speichere abgeschlossene Trainings auf Wunsch automatisch in Apple Health - mit integriertem Apple-Watch-Duplikatschutz, damit nichts doppelt gezählt wird
+- **Optionaler Trainingsexport** - Speichere dein Training in Apple Health. Die Prüfung auf Überschneidungen mit Apple-Watch-Trainings hilft, doppelte Einträge zu vermeiden.
 
 ### ☁️ iCloud-Sync
 
@@ -181,13 +184,13 @@ Die meisten Fitness-Apps trennen Training, tägliche Gewohnheiten und Körperma�
 <td width="50%" align="center">
 
 ### iPhone Duo Adaptives Heute
-<img src="docs/assets/gallery/07-iphone-duo-dashboard.png" alt="Mindful Body 6.5 auf iPhone Duo mit mehrspaltigem Heute-Dashboard" width="400"/>
+<img src="docs/assets/gallery/07-iphone-duo-dashboard.png" alt="Mindful Body auf iPhone Duo mit mehrspaltigem Heute-Dashboard" width="400"/>
 
 </td>
 <td width="50%" align="center">
 
 ### iPad 13" & Mac Breitbild-Dashboard
-<img src="docs/assets/gallery/08-ipad-13-dashboard.png" alt="Mindful Body 6.5 auf iPad 13 Zoll mit 30-Tage-Gewichtstrend und 7-Tage-Workouts" width="400"/>
+<img src="docs/assets/gallery/08-ipad-13-dashboard.png" alt="Mindful Body auf iPad 13 Zoll mit 30-Tage-Gewichtstrend und 7-Tage-Workouts" width="400"/>
 
 </td>
 </tr>
@@ -201,7 +204,7 @@ Mindful Body nimmt deinen Datenschutz ernst:
 - **Kein Fotomediathek-Zugriff zum Speichern** - Fortschrittsfotos liegen im privaten App-Container, nie in deiner Fotomediathek
 - **Face-ID-Schutz** - Fortschrittsfotos können per biometrischer Authentifizierung gesperrt werden
 - **On-Device-Verarbeitung** - Alle Berechnungen für Body Score, Körperkarte und Trends passieren lokal
-- **Keine Analytics, kein Tracking, keine Werbung** - Null Drittanbieter-SDKs
+- **Keine Werbung, kein Tracking** - Mindful Body verwendet keine Drittanbieter-SDKs für Analysen, Werbung oder Tracking.
 - **iCloud-Verschlüsselung** - Synchronisierte Daten sind unterwegs und im Ruhezustand verschlüsselt
 - **Deine Daten gehören dir** - Vollständiger Datenexport jederzeit möglich
 

@@ -10,7 +10,7 @@
   <img src="docs/assets/hero-devices.png" alt="Mindful Body, app de suivi d'entraînement, d'habitudes et de composition corporelle pour iPhone avec Apple Santé et synchronisation iCloud" width="760">
 </p>
 
-**Entraîne-toi avec clarté. Vois comment tout se relie.** Crée des routines à partir de 128 exercices illustrés, visualise les muscles sollicités sur une Carte corporelle interactive à 13 zones, bâtis des habitudes quotidiennes, enregistre chaque mesure et suis un seul indicateur honnête - ton **Body Score**.
+**Quelle charge as-tu soulevée la dernière fois ?** Retrouve la charge et les répétitions de chaque série pendant ta séance. Compose ton programme parmi 128 exercices illustrés, repère les muscles sollicités sur une carte du corps en 13 zones et suis tes habitudes, tes mensurations et ton **Body Score**.
 
 Mindful Body réunit tes entraînements, tes mensurations, tes habitudes quotidiennes et tes compléments dans un espace calme et privé sur iPhone, iPad et Mac. Synchronisation bidirectionnelle avec Apple Santé, exportation optionnelle des entraînements avec protection contre les doublons de l'Apple Watch, synchronisation iCloud privée et zéro publicité.
 
@@ -20,7 +20,7 @@ Mindful Body réunit tes entraînements, tes mensurations, tes habitudes quotidi
 
 ## Pourquoi Mindful Body ?
 
-La plupart des applis de fitness séparent entraînement, habitudes quotidiennes et composition corporelle dans des outils distincts. Mindful Body les rassemble dans un espace calme et privé, reliés par un seul chiffre clair qui reflète ta progression au fil du temps. Que tu travailles la force, la sèche ou la régularité, tu gardes une vue d'ensemble sans superflu.
+Commence par un programme adapté à ton objectif et à ta fréquence d’entraînement. Dans Aujourd’hui, retrouve la suite de ton programme, les temps de repos et l’endroit où tu t’es arrêté. Saisis ton poids sur l’échelle interactive et suis son évolution au fil des séances.
 
 ## Fonctionnalités principales
 
@@ -28,17 +28,19 @@ La plupart des applis de fitness séparent entraînement, habitudes quotidiennes
 
 - **128 exercices illustrés** - Crée des routines à partir d'une bibliothèque équilibrée dotée de repères visuels clairs, filtre par groupe musculaire ou démarre avec des plans de studio prêts à l'emploi
 - **Carte musculaire 7 jours et résumé de séance** - Des cartes thermiques musculaires interactives avant/arrière affichent ton volume hebdomadaire effectif pour les muscles principaux et secondaires
-- **Séances en direct** - Lance tes entraînements et coche tes séries une par une avec un minuteur de repos en Activité en direct
+- **Série par série** - Reprends d’un geste la charge et les répétitions de la même série lors de ta dernière séance, ou ajuste les valeurs. Prolonge ou relance ta pause depuis le minuteur.
 - **Supersets** - Associe deux exercices ou crée des trisets (jusqu'à quatre exercices) avec « Créer un superset... » dans le menu « ... » d'une carte d'exercice ou dans l'éditeur de routine. Tes séries alternent entre eux, avec un seul temps de repos après chaque tour, et le minuteur de repos affiche l'exercice suivant.
 - **Séries chronométrées et minuteur de maintien** - Passe n'importe quel exercice de Reps à Durée (de 5 secondes à 60 minutes) pour le gainage, les maintiens isométriques et les échauffements ou retours au calme cardio
 - **Ajuste pendant l'entraînement** - « Ajouter une série » se trouve sous chaque exercice et affiche ton temps de repos ; maintiens le bouton pour ajouter un drop set. Ajoute des exercices pendant un entraînement, ou retire et remplace un exercice pour cette séance uniquement, sans modifier ta routine.
+- **Réglages et alternatives** - Garde la hauteur du siège et l’inclinaison pour aujourd’hui ou enregistre-les dans ton programme. Si la machine est prise, trouve un autre exercice pour les mêmes muscles sans modifier ton programme.
 - **Notes et repères épinglés** - « Ajouter une note » enregistre une note pour cette séance uniquement. « Ajouter une note épinglée » reste attachée à l'exercice à chaque séance - idéal pour un réglage de siège ou un repère technique - et est conservée lors de l'exportation et de l'importation de routines.
-- **Progression intelligente** - Suggestions adaptées à l'équipement selon ta dernière performance (barre, haltères, machine, poulie, kettlebell, poids du corps), avec un arrondi net à 0,5 lb en mode Impérial
+- **Progression intelligente** - Selon le matériel et tes séries de travail les plus lourdes, l’app te propose d’augmenter, de maintenir ou de réduire la charge.
 - **Drop sets** - Stagnation détectée ? L'app suggère un drop set à -20 % de poids, directement dans ta séance. Touche pour l'ajouter.
 - **Badges RIR** - Définis un objectif de Reps in Reserve par exercice ; un badge coloré t'aide à garder une intensité honnête pendant l'entraînement.
 - **Détection de stagnation** - Alertes automatiques de plateau lorsque ta charge maximale ne progresse plus sur plusieurs séances.
 - **Courbe de volume et analyses croisées de masse maigre** - Suis l'évolution du volume par exercice et observe comment ton entraînement se reflète dans ta composition corporelle au fil du temps
-- **Métrique ou Impérial** - Bascule à tout moment, ton historique reste cohérent (stockage en kg, affichage dans ton unité)
+- **Charges et disques** - Choisis les kg ou les lb pour chaque exercice. Touche l’unité à côté de la charge pour savoir quels disques placer sur la barre ou la machine.
+- **Temps forts** - Retrouve tes records personnels et les étapes franchies en fin de séance. Vérifie la carte qui indique les muscles sollicités, la durée et le nombre de séries avant de décider de la partager.
 
 ### 🔥 Habitudes et séries
 
@@ -67,6 +69,7 @@ La plupart des applis de fitness séparent entraînement, habitudes quotidiennes
 ### 📈 Analyses et Tendances
 
 - **Aujourd'hui vs Tendances** - Un bilan instantané dans « Aujourd'hui » et une vue dédiée « Tendances » avec graphiques, Carte corporelle et analyses
+- **Bilan sur quatre semaines (Pro)** - Compare les quatre dernières semaines aux quatre précédentes. Examine le volume d’entraînement, tes meilleures séries, ton poids et ton tour de taille, ou affiche côte à côte deux photos prises dans la même pose.
 - **Graphiques de tendance précis** - Graphiques interactifs avec échelle Y ajustée, lignes d'objectif et périodes personnalisables (dont la vue sur 3 mois)
 - **Symétrie et progression corporelle** - Compare les mensurations gauche et droite et analyse l'évolution de ta composition corporelle dans le temps
 - **Insights fondés sur la science** - Explications claires et documentées sur la recomposition corporelle, les changements métaboliques et l'évolution des mensurations
@@ -80,7 +83,7 @@ La plupart des applis de fitness séparent entraînement, habitudes quotidiennes
 
 ### 📸 Photos de progression
 
-- **Protégées par Face ID** - Tes photos restent privées grâce à l'authentification biométrique
+- **Verrouillage facultatif** - Protège tes photos de progression avec Face ID ou le code de ton appareil.
 - **Organisées par pose** - Classe tes photos par face, dos, profil gauche et profil droit
 - **Avant et après** - Visualise ta progression aux côtés de tes mesures
 - **Synchronisation iCloud** - Les photos se synchronisent de manière sécurisée entre tes appareils via ton compte iCloud privé
@@ -101,7 +104,7 @@ La plupart des applis de fitness séparent entraînement, habitudes quotidiennes
 - **Synchronisation automatique fluide** - Met à jour tes nouvelles mesures en arrière-plan tout en gardant un démarrage instantané
 - **Importation de l'historique** - Récupère jusqu'à 365 jours de données de poids, masse grasse, masse maigre et tour de taille depuis Apple Santé à la demande
 - **Nombreuses mesures** - Poids, masse grasse, IMC, masse maigre, tour de taille, métabolisme basal, pas, minutes de pleine conscience et caféine
-- **Exportation optionnelle des entraînements** - Enregistre automatiquement tes séances terminées dans Apple Santé, avec protection intégrée contre les doublons de l'Apple Watch pour ne jamais rien compter deux fois
+- **Exportation optionnelle des entraînements** - Enregistre tes séances dans Apple Santé. L’app vérifie si elles coïncident avec celles de l’Apple Watch pour limiter les doublons.
 
 ### ☁️ Synchronisation iCloud
 
@@ -181,13 +184,13 @@ La plupart des applis de fitness séparent entraînement, habitudes quotidiennes
 <td width="50%" align="center">
 
 ### Aujourd'hui adaptatif sur iPhone Duo
-<img src="docs/assets/gallery/07-iphone-duo-dashboard.png" alt="Mindful Body 6.5 sur iPhone Duo affichant le tableau de bord Aujourd'hui multi-colonnes" width="400"/>
+<img src="docs/assets/gallery/07-iphone-duo-dashboard.png" alt="Mindful Body sur iPhone Duo affichant le tableau de bord Aujourd'hui multi-colonnes" width="400"/>
 
 </td>
 <td width="50%" align="center">
 
 ### Tableau de bord iPad 13" et Mac
-<img src="docs/assets/gallery/08-ipad-13-dashboard.png" alt="Mindful Body 6.5 sur iPad 13 pouces avec tendance de poids sur 30 jours et séances sur 7 jours" width="400"/>
+<img src="docs/assets/gallery/08-ipad-13-dashboard.png" alt="Mindful Body sur iPad 13 pouces avec tendance de poids sur 30 jours et séances sur 7 jours" width="400"/>
 
 </td>
 </tr>
@@ -201,7 +204,7 @@ Mindful Body prend ta vie privée au sérieux :
 - **Aucun accès à la pellicule pour enregistrer** - Les photos de progression restent dans le conteneur privé de l'application, jamais dans ta photothèque
 - **Protection Face ID** - Les photos de progression peuvent être verrouillées par authentification biométrique
 - **Traitement sur l'appareil** - Tous les calculs du Body Score, de la carte musculaire et des tendances s'effectuent en local
-- **Aucune analyse tiers, aucun suivi, aucune publicité** - Zéro SDK tiers
+- **Sans publicité ni suivi** - Mindful Body n’utilise aucun SDK tiers d’analyse, de publicité ou de suivi.
 - **Chiffrement iCloud** - Les données synchronisées sont chiffrées en transit et au repos
 - **Tes données t'appartiennent** - Export complet de tes données disponible à tout moment
 

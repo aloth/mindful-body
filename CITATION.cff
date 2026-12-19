@@ -6,16 +6,16 @@ authors:
   - family-names: Loth
     given-names: Alexander
     orcid: "https://orcid.org/0009-0003-9327-6865"
-version: "6.5.1"
-date-released: "2026-12-07"
+version: "6.6"
+date-released: "2026-12-17"
 repository-code: "https://github.com/aloth/mindful-body"
 url: "https://mindfulbody.alexloth.com/"
 abstract: >
-  An iOS workout and habit tracker with body-composition trends, Apple Health integration
-  and on-device analysis. All calculations run locally on the user's device.
+  A workout and habit tracker for iPhone and iPad with per-set training history, machine settings, a plate calculator, and four-week comparisons of training and body measurements. Progress comparisons run on the device.
 keywords:
   - fitness
   - workout tracking
+  - strength training
   - habit tracking
   - body composition
   - apple health

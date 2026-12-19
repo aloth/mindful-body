@@ -10,7 +10,7 @@
   <img src="docs/assets/hero-devices.png" alt="Mindful Body, app de entrenamientos, hábitos y composición corporal para iPhone con Apple Salud y sincronización iCloud" width="760">
 </p>
 
-**Entrena con claridad. Descubre cómo todo se conecta.** Crea rutinas a partir de 128 ejercicios ilustrados, visualiza los músculos trabajados en un Mapa corporal interactivo de 13 zonas, cultiva hábitos diarios, registra cada medición y sigue un único número honesto - tu **Body Score**.
+**¿Cuánto levantaste la última vez?** Consulta el peso y las repeticiones de cada serie mientras entrenas. Crea una rutina con 128 ejercicios ilustrados, localiza los músculos trabajados en un mapa corporal de 13 zonas y sigue tus hábitos, medidas y **Body Score**.
 
 Mindful Body reúne tus entrenamientos, medidas corporales, hábitos diarios y suplementos en un espacio sereno y privado para iPhone, iPad y Mac. Sincronización bidireccional con Apple Salud, exportación opcional de entrenamientos con protección frente a duplicados del Apple Watch, sincronización privada en iCloud y cero anuncios.
 
@@ -20,7 +20,7 @@ Mindful Body reúne tus entrenamientos, medidas corporales, hábitos diarios y s
 
 ## ¿Por qué Mindful Body?
 
-La mayoría de las apps de fitness separan entrenamientos, hábitos diarios y medidas corporales en herramientas distintas. Mindful Body los reúne en un espacio sereno y privado, unidos por un único valor claro que refleja tu evolución con el tiempo. Ya sea ganando fuerza, definiendo o manteniendo la constancia, ves el panorama completo sin distracciones.
+Empieza con una rutina adaptada a tu objetivo y a los días que quieres entrenar. En Hoy verás qué toca, cuándo descansar y dónde te quedaste. Registra tu peso con la escala interactiva y sigue su evolución junto con tus entrenamientos.
 
 ## Características clave
 
@@ -28,17 +28,19 @@ La mayoría de las apps de fitness separan entrenamientos, hábitos diarios y me
 
 - **128 ejercicios ilustrados** - Crea rutinas desde una biblioteca equilibrada con guías visuales claras, filtra por grupo muscular o empieza con planes de gimnasio de ejemplo
 - **Mapa muscular de 7 días y resumen post-Workout** - Mapas de calor musculares interactivos (frontal y posterior) que muestran tu volumen semanal efectivo en músculos primarios y secundarios
-- **Sesiones en vivo** - Ejecuta tus Workouts y marca las series una a una con un temporizador de descanso en Actividad en directo
+- **Serie a serie** - Acepta con un toque el peso y las repeticiones de la misma serie del entrenamiento anterior o ajusta los valores. Puedes ampliar o repetir el descanso desde el temporizador.
 - **Superseries** - Combina ejercicios o crea triseries (hasta cuatro ejercicios) con "Crear superserie..." en el menú "..." de una tarjeta de ejercicio o en el editor de rutinas. Tus series se alternan entre ellos, con un descanso tras cada ronda, y el temporizador de descanso indica el siguiente ejercicio.
 - **Series cronometradas y temporizador isométrico** - Cambia cualquier ejercicio de Reps a Tiempo (de 5 segundos hasta 60 minutos) para planchas, ejercicios isométricos y calentamientos o enfriamientos de cardio
 - **Ajusta mientras entrenas** - "Añadir serie" está debajo de cada ejercicio y muestra tu tiempo de descanso; mantenlo pulsado para añadir un drop set. Usa "Añadir ejercicios" durante un Workout, o elige "Quitar ejercicio" y "Reemplazar ejercicio" solo para esta sesión, sin cambiar tu rutina.
+- **Ajustes y alternativas** - Guarda la altura del asiento y el ángulo solo para hoy o en tu rutina. Si la máquina está ocupada, busca otro ejercicio para los mismos músculos sin cambiar el plan.
 - **Notas y recordatorios fijados** - "Añadir nota" guarda una nota solo para este entrenamiento. "Añadir nota fija" se queda con el ejercicio cada vez que vuelve a tocar - ideal para el ajuste del asiento o una indicación de técnica - y se conserva al exportar e importar rutinas.
-- **Progresión inteligente** - Sugerencias adaptadas al equipo según tu último rendimiento (barra, mancuernas, máquina, polea, kettlebell, peso corporal), con redondeo limpio de 0,5 lb en modo Imperial
+- **Progresión inteligente** - Según el equipo y las series de trabajo con mayor carga, la app te sugiere subir, mantener o bajar el peso.
 - **Drop Sets** - ¿Estancamiento detectado? La app sugiere un drop set con -20 % de peso, directamente en tu sesión. Toca para añadirlo.
 - **Insignias RIR** - Define las Reps en reserva (RIR) objetivo por ejercicio; una insignia con código de color mantiene la intensidad bajo control durante el Workout.
 - **Detección de estancamiento** - Alertas automáticas de meseta cuando tu peso máximo no ha avanzado en varias sesiones.
 - **Sparkline de volumen e insights cruzados de masa magra** - Consulta las tendencias de volumen por ejercicio y cómo tu entrenamiento se refleja en la composición corporal con el tiempo
-- **Métrico o Imperial** - Cambia cuando quieras, el historial se mantiene consistente (almacenamiento en kg, visualización en tu unidad)
+- **Pesos y discos** - Elige kg o lb para cada ejercicio. Toca la unidad junto al peso para ver qué discos colocar en la barra o la máquina.
+- **Logros del entrenamiento** - Al terminar, descubre tus récords personales e hitos. Revisa la tarjeta con el mapa muscular, la duración y el número de series antes de decidir si quieres compartirla.
 
 ### 🔥 Hábitos y rachas
 
@@ -67,6 +69,7 @@ La mayoría de las apps de fitness separan entrenamientos, hábitos diarios y me
 ### 📈 Insights y Tendencias
 
 - **Ahora vs. Tendencias** - Un resumen diario en "Hoy" más una vista dedicada en "Tendencias" con gráficos, Mapa corporal e insights
+- **Comparación de cuatro semanas (Pro)** - Compara las últimas cuatro semanas con las cuatro anteriores. Revisa el volumen de entrenamiento, las mejores series, el peso corporal y la cintura, o compara fotos con la misma pose en paralelo.
 - **Gráficos de tendencias precisos** - Gráficos interactivos con eje Y ajustado, líneas de objetivo y rangos de tiempo personalizables (incluida la vista de 3 meses)
 - **Simetría y progreso corporal** - Compara mediciones de extremidades izquierdas y derechas y revisa la evolución de tu composición corporal con el tiempo
 - **Perspectivas con base científica** - Explicaciones claras y respaldadas por estudios sobre recomposición corporal, cambios metabólicos y tendencias de circunferencias
@@ -80,7 +83,7 @@ La mayoría de las apps de fitness separan entrenamientos, hábitos diarios y me
 
 ### 📸 Fotos de progreso
 
-- **Protegidas con Face ID** - Tus Fotos permanecen privadas mediante autenticación biométrica
+- **Bloqueo opcional** - Protege tus fotos de progreso con Face ID o el código del dispositivo.
 - **Organizadas por pose** - Clasifica por frente, espalda, lateral izquierdo y lateral derecho
 - **Antes y después** - Progreso visual junto a tus mediciones
 - **Sincronización iCloud** - Las Fotos se sincronizan de forma segura entre tus dispositivos a través de tu cuenta privada de iCloud
@@ -101,7 +104,7 @@ La mayoría de las apps de fitness separan entrenamientos, hábitos diarios y me
 - **Sincronización automática discreta** - Mantiene tus nuevas mediciones al día en segundo plano sin ralentizar la apertura de la app
 - **Importación de historial** - Importa hasta 365 días de peso, grasa corporal, masa magra y cintura desde Apple Salud bajo demanda
 - **Múltiples métricas** - Peso, grasa corporal, IMC, masa corporal magra, circunferencia de cintura, TMB, pasos, minutos de atención plena y cafeína
-- **Exportación opcional de entrenamientos** - Guarda automáticamente tus sesiones completadas en Apple Salud, con protección integrada frente a duplicados del Apple Watch para que nada se cuente dos veces
+- **Exportación opcional de entrenamientos** - Guarda tus entrenamientos en Apple Salud. La app comprueba si coinciden con los del Apple Watch para evitar duplicados.
 
 ### ☁️ Sincronización iCloud
 
@@ -181,13 +184,13 @@ La mayoría de las apps de fitness separan entrenamientos, hábitos diarios y me
 <td width="50%" align="center">
 
 ### Hoy adaptable en iPhone Duo
-<img src="docs/assets/gallery/07-iphone-duo-dashboard.png" alt="Mindful Body 6.5 en iPhone Duo mostrando el panel Hoy multicolumna" width="400"/>
+<img src="docs/assets/gallery/07-iphone-duo-dashboard.png" alt="Mindful Body en iPhone Duo mostrando el panel Hoy multicolumna" width="400"/>
 
 </td>
 <td width="50%" align="center">
 
 ### Panel amplio en iPad 13" y Mac
-<img src="docs/assets/gallery/08-ipad-13-dashboard.png" alt="Mindful Body 6.5 en iPad de 13 pulgadas con tendencia de peso de 30 días y entrenamientos de 7 días" width="400"/>
+<img src="docs/assets/gallery/08-ipad-13-dashboard.png" alt="Mindful Body en iPad de 13 pulgadas con tendencia de peso de 30 días y entrenamientos de 7 días" width="400"/>
 
 </td>
 </tr>
@@ -201,7 +204,7 @@ Mindful Body se toma tu privacidad en serio:
 - **Sin acceso al carrete para guardar** - Las Fotos de progreso viven en el contenedor privado de la app, nunca en tu fototeca
 - **Protección con Face ID** - Las Fotos de progreso pueden bloquearse con autenticación biométrica
 - **Procesamiento en el dispositivo** - Todos los cálculos de Body Score, Mapa corporal y tendencias se realizan localmente
-- **Sin analítica, sin rastreo, sin anuncios** - Cero SDK de terceros
+- **Sin publicidad ni rastreo** - Mindful Body no utiliza SDK de terceros para análisis, publicidad ni rastreo.
 - **Cifrado en iCloud** - Los datos sincronizados se cifran en tránsito y en reposo
 - **Tus datos son tuyos** - Exportación completa de datos disponible
 

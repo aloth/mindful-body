@@ -8,7 +8,7 @@
 Mindful Body vereint deine Trainings, Körpermaße, täglichen Gewohnheiten und Nahrungsergänzung in einem ruhigen, privaten Raum für iPhone, iPad und Mac. Erstelle Trainingspläne aus 128 illustrierten Übungen, pflege tägliche Gewohnheiten, erfasse Messungen auf einer interaktiven Körperkarte und verfolge eine ehrliche Zahl, deinen Body Score.
 
 ### Ist Mindful Body kostenlos?
-Mindful Body bietet eine 7-tägige kostenlose Testphase. Danach kannst du mit einem Monats- oder Jahresabo weitermachen oder einen einmaligen Lifetime-Kauf tätigen.
+Ja. Du kannst dauerhaft kostenlos Messwerte erfassen und mit Apple Health synchronisieren. Mindful Body Pro bietet unter anderem Ziele, unbegrenzt viele Fortschrittsfotos und den Vierwochenvergleich.
 
 ### Unterstützt Mindful Body Organisationszugänge?
 Ja. Wenn dein Arbeitgeber, deine Hochschule oder eine Partnerorganisation einen Zugangscode bereitstellt, kannst du ihn in den Einstellungen oder auf der Pro-Seite einlösen, um Mindful Body Pro freizuschalten. Zur Prüfung werden nur der Zugangscode, der optionale Organisationsname, die App-Kennung und eine zufällige Installationskennung gesendet - niemals deine Trainings oder Gesundheitsdaten.
@@ -26,6 +26,12 @@ Erstelle Routinen aus 128 illustrierten Übungen (mit klaren visuellen Übungsan
 
 Du kannst ein Workout auch anpassen, während es läuft. „Satz hinzufügen“ unter jeder Übung fügt einen Satz hinzu und zeigt deine Pausenzeit; halte den Knopf gedrückt, um stattdessen einen Drop Set anzulegen. „Übungen hinzufügen“ nach der letzten Übung ergänzt eine Übung nur für dieses Workout. Im „...“-Menü jeder Übungskarte findest du „Übung ersetzen“ und „Übung entfernen“; beides gilt nur für dieses Workout, deine Routine bleibt unverändert. Beim Ersetzen bleiben bereits erledigte Sätze bei der alten Übung in deinem Verlauf; „Übung entfernen“ fragt vorher nach, wenn du schon Sätze eingetragen hast.
 
+### Warum unterscheiden sich die Vorschläge von Satz zu Satz?
+Mindful Body ordnet die Sätze des letzten vergleichbaren Trainings nach Nummer und Satzart zu. Hast du im ersten Satz 10 und im zweiten 8 Wiederholungen geschafft, siehst du genau diese Vorschläge. Tippe zum Übernehmen auf den Haken oder ändere die Werte. Änderungen können für spätere Sätze derselben Art übernommen werden.
+
+### Wo speichere ich meine Geräteeinstellungen?
+Öffne das **...**-Menü der Übung und wähle **Geräteeinstellungen**. Speichere Sitzhöhe und Winkel nur für dieses Training oder aktiviere bei einer geplanten Übung **Für diesen Plan merken**. Gerät belegt? Unter **Übung ersetzen** findest du Alternativen für dieselbe Muskelgruppe mit anderen Geräten.
+
 ### Wie funktionieren Supersets?
 Ein Superset fasst Übungen zusammen, die du direkt nacheinander trainierst: ein Paar, ein Triset oder bis zu vier Übungen. Tippe während eines Workouts auf „...“ an einer Übungskarte, wähle „Superset erstellen...“ und markiere zwei oder mehr Übungen. Im Routinen-Editor findest du dieselbe Option im „...“-Menü jeder Übung, und das Superset wird mit der Routine gespeichert; ein während des Workouts erstelltes Superset gilt nur für dieses Workout. Gruppierte Übungen stehen nebeneinander unter einem gemeinsamen farbigen Balken mit der Überschrift „Superset“ und der Anzahl der Runden. Deine Sätze wechseln sich ab (A1, B1, A2, B2), ohne Pause dazwischen und mit einer Pause nach jeder Runde, und der Pausentimer nennt die nächste Übung. Hat eine Übung mehr Sätze, geht sie allein weiter, sobald die anderen fertig sind. Trainieren die gruppierten Übungen dieselbe Muskelgruppe, erinnert ein kurzer Hinweis daran, dass weniger Wiederholungen normal sind. „Aus Superset entfernen“ nimmt eine Übung wieder aus der Gruppe.
 
@@ -39,7 +45,13 @@ In Workouts hebt die „7-Tage-Muskelkarte“ hervor, welche Muskelgruppen du in
 Ja. Das „...“-Menü jeder Übungskarte bietet zwei Arten von Notizen. „Notiz hinzufügen“ gilt nur für dieses Training. „Fixierte Notiz hinzufügen“ bleibt bei der Übung und erscheint jedes Mal, wenn sie drankommt, praktisch für deine Sitzeinstellung oder einen Technik-Hinweis. Fixierte Übungsnotizen bleiben auch beim Exportieren und Importieren von Trainingsplänen erhalten.
 
 ### Was ist „smarte Progression“?
-Nach jeder Session schaut Mindful Body auf deine letzte Leistung und schlägt den nächsten Sprung vor. Das Inkrement ist geräte-bewusst: Langhantel, Maschine und Kabel bewegen sich in 2,5-kg-Schritten; Kurzhantel und Kettlebell in 1,0 kg; Eigengewicht und Cardio ändern kein Gewicht. Die Regel: Wenn jeder Top-Satz deine obere Wiederholungszahl getroffen hat, hochgehen. Wenn jeder Top-Satz die untere getroffen hat, halten. Sonst um einen Schritt deloaden.
+Mindful Body betrachtet die schwersten Arbeitssätze des letzten vergleichbaren Trainings. Erreichst du in allen die obere Wiederholungsgrenze, schlägt die App mehr Gewicht vor. Bleibst du im Zielbereich, bleibt das Gewicht gleich. Unterschreitest du in einem Satz die Untergrenze, empfiehlt sie weniger Gewicht. Die Schrittgröße hängt vom Gerät und der Einheit ab.
+
+### Wie vergleiche ich zwei Zeiträume von je vier Wochen?
+Öffne in Mindful Body Pro **Trends > Einblicke**. Dort siehst du die letzten 28 Tage im Vergleich zu den 28 Tagen davor. Für den Vergleich deiner besten Sätze wiederholst du eine Übung mit Gewicht an derselben Stelle im Plan. Für Körpergewicht und Taillenumfang brauchst du pro Zeitraum und Messgröße Werte von mindestens drei verschiedenen Tagen. Unter **Gleiche Posen vergleichen** siehst du Fotos in derselben Pose nebeneinander.
+
+### Was ist auf der Trainingskarte zu sehen?
+Die Zusammenfassung zeigt persönliche Bestleistungen und Meilensteine. Vor dem Teilen über **Trainingskarte teilen** kannst du die Vorschau öffnen. Die Karte zeigt die trainierten Muskeln, Dauer, Satzzahl und gegebenenfalls eine Bestleistung. Namen, Fotos, Gewichte und Notizen bleiben privat.
 
 ### Kann ich sehen, wie sich mein Training auf die Körperzusammensetzung auswirkt?
 Ja. Der Trends-Tab zeigt Lean-Mass-Cross-Insights, die mit deinem Trainingsvolumen verknüpft sind, sodass du sehen kannst, wie sich die Arbeit am Körper niederschlägt, nicht nur an der Hantel.
@@ -47,8 +59,11 @@ Ja. Der Trends-Tab zeigt Lean-Mass-Cross-Insights, die mit deinem Trainingsvolum
 ### Wie funktionieren die Koffein- und Trainings-Einblicke?
 In Mindful Body Pro vergleichen die Einblicke deinen täglichen Koffeinkonsum aus Apple Health über die Zeit mit deinem Trainingsvolumen. Alles wird vollständig privat auf deinem Gerät berechnet, damit du siehst, wie deine Koffeingewöhnung mit deiner Trainingsleistung zusammenhängt.
 
-### Unterstützt Mindful Body imperiale Einheiten beim Training?
-Ja. Schalte in den Einstellungen auf „Metrisch“ oder „Imperial“ um, und Gewichte, Satz-Eingabe, Progressions- und Drop-Set-Hinweise, Scheibenrechner und Volumen-Badges wechseln alle auf lb mit sauberer 0,5-lb-Rundung. Die Speicherung bleibt im Hintergrund in kg, sodass deine Historie konsistent bleibt, falls du wieder zurückwechselst.
+### Kann ich im selben Training kg und lb verwenden?
+Ja. Wähle im **...**-Menü der Übung unter **Gewichtseinheit und Satzpause** kg oder lb. Nur die Anzeige für diese Übung ändert sich, nicht die gespeicherten Gewichte.
+
+### Wie öffne ich den Scheibenrechner?
+Gib das Zielgewicht ein und tippe daneben auf **kg** oder **lb**. Bei Langhantelübungen rechnet die App eine Stange mit 20 kg oder 45 lb ein, bei Geräten nur die Scheiben. Lässt sich das Zielgewicht nicht genau erreichen, siehst du die Differenz.
 
 ## Gewohnheiten & Streaks
 
@@ -129,7 +144,7 @@ Ja. Mit aktiviertem iCloud-Sync werden Fortschrittsfotos sicher über deinen pri
 Messungen, Ziele, Trainings, Gewohnheiten, Supplement-Logs und Fortschrittsfotos synchronisieren alle über deinen privaten iCloud-Account auf iPhone, iPad und modernen Macs (per iPad-Kompatibilität).
 
 ### Was bleibt auf meinem Gerät?
-Einstellungen, Präferenzen, Apple-Health-Daten und Abo-Status bleiben lokal.
+Einstellungen und persönliche Präferenzen bleiben auf deinem Gerät. Apple verwaltet Käufe über deinen Apple Account. Mindful Body berechnet den Fortschrittsvergleich auf deinem Gerät.
 
 ### Warum muss ich die App neu starten, nachdem ich iCloud aktiviert habe?
 Die Datenbank-Konfiguration (lokal vs. Cloud) wird beim App-Start gesetzt. Ein Neustart wendet die Änderung an.
@@ -143,7 +158,7 @@ Gewicht, Körperfettanteil, BMI, Lean Body Mass, Taillenumfang, Koffein (für Ei
 Gewicht, Körperfett, BMI, Lean Body Mass, Taillenumfang, Grundumsatz sowie (wenn aktiviert) abgeschlossene Trainings. Du kannst jede Option in den Einstellungen umschalten.
 
 ### Kann Mindful Body Trainings in Apple Health sichern, ohne Apple-Watch-Einheiten zu duplizieren?
-Ja. Der optionale Trainingsexport speichert abgeschlossene Trainings automatisch in Apple Health. Der integrierte Apple-Watch-Duplikatschutz prüft auf überschneidende Einheiten deiner Watch (sowohl beim Abschluss als auch, falls ein Watch-Training etwas später nachsynchronisiert wird), sodass Trainings niemals doppelt gezählt werden.
+Sind Trainingsexport und Duplikatschutz aktiviert, prüft Mindful Body beim Abschluss und bei einer späteren Synchronisierung der Apple Watch, ob sich Trainings überschneiden. Betrifft das mindestens die Hälfte der kürzeren Einheit, überspringt die App den Export oder entfernt ihren eigenen doppelten Eintrag. Die Aufzeichnung der Watch bleibt erhalten.
 
 ### Wie funktioniert der automatische Apple-Health-Sync beim Start?
 Der automatische Sync holt direkt nach dem Start nur die jüngsten Änderungen seit dem letzten Abgleich ab (bis zu 90 Tage), damit die App flüssig öffnet. Der vollständige 365-Tage-Import läuft nur, wenn du ihn in den Einstellungen manuell anstößt.

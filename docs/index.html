@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Mindful Body - Workout, Habit &amp; Body Composition Tracker for iOS</title>
-<meta name="description" content="Train with clarity. See how everything connects. Private workout tracker, habit tracker, and body composition app for iPhone, iPad, and Mac with 128 illustrated exercises, interactive muscle maps, optional Apple Health workout export with Apple Watch duplicate protection, caffeine and workout insights, and Body Score.">
+<title>Mindful Body - Strength Training, Habits &amp; Body Composition</title>
+<meta name="description" content="Track strength workouts, habits, and body measurements on iPhone, iPad, and Mac. See your last weight and reps for each set and calculate which plates to load.">
 <meta name="author" content="Alexander Loth">
 <meta name="robots" content="index, follow, max-image-preview:large">
 <link rel="canonical" href="https://mindfulbody.alexloth.com/">
@@ -13,13 +13,13 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Mindful Body">
 <meta property="og:url" content="https://mindfulbody.alexloth.com/">
-<meta property="og:title" content="Mindful Body - Workout, Habit &amp; Body Composition Tracker for iOS">
-<meta property="og:description" content="Train with clarity. See how everything connects. Workouts, interactive muscle maps, optional Apple Health workout export, caffeine and workout insights, habits, and Body Score - private by design.">
+<meta property="og:title" content="Mindful Body - Strength Training, Habits &amp; Body Composition">
+<meta property="og:description" content="What did you lift last time? Check each set, find a swap when a machine is busy, and compare four weeks of training with the previous four in Mindful Body Pro.">
 <meta property="og:image" content="https://mindfulbody.alexloth.com/assets/social-preview.jpg">
 <meta property="og:image:alt" content="Mindful Body on iPhone: workout sessions, 13-zone interactive muscle body map, and daily composition score">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Mindful Body - Workout, Habit &amp; Body Composition Tracker for iOS">
-<meta name="twitter:description" content="Workouts, interactive muscle maps, optional Apple Health workout export with Apple Watch duplicate protection, caffeine insights, and Body Score for iPhone, iPad, and Mac.">
+<meta name="twitter:title" content="Mindful Body - Strength Training, Habits &amp; Body Composition">
+<meta name="twitter:description" content="See your last weight and reps for each set, save machine settings, and load the right plates. Review personal bests and share a muscle map after your workout.">
 <meta name="twitter:image" content="https://mindfulbody.alexloth.com/assets/social-preview.jpg">
 <meta name="twitter:creator" content="@xlth">
 <meta name="theme-color" content="#0b110e">
@@ -29,7 +29,7 @@
   "@type": "MobileApplication",
   "name": "Mindful Body",
   "alternateName": "Mindful Body: Train & Track",
-  "description": "Train with clarity and see how everything connects. Mindful Body brings workouts, body measurements, daily habits, and supplements together in one calm, private space for iPhone, iPad, and Mac with 128 illustrated exercises, interactive muscle maps, optional Apple Health workout export with Apple Watch duplicate protection, caffeine and workout insights, and Body Score.",
+  "description": "Mindful Body tracks strength workouts, habits, and body measurements on iPhone, iPad, and Mac. Review the weight and reps from each set, adapt your workout to the equipment available, and compare two four-week periods in Mindful Body Pro.",
   "applicationCategory": "https://schema.org/HealthApplication",
   "applicationSubCategory": "Fitness",
   "operatingSystem": "iOS 17+, iPadOS 17+, macOS (Apple Silicon)",
@@ -41,25 +41,25 @@
     "name": "Alexander Loth",
     "url": "https://alexloth.com/"
   },
-  "offers": {
-    "@type": "Offer",
-    "price": "0",
-    "priceCurrency": "USD",
-    "description": "Free to download with optional Pro subscription, lifetime purchase, or Organization Access."
-  },
   "sameAs": "https://github.com/aloth/mindful-body",
   "featureList": [
-    "Workout routines, live sessions, supersets, timed holds up to 60 minutes, pinned exercise notes preserved in export/import, and smart next-weight suggestions",
+    "Set-by-set weight and rep suggestions, supersets, timed holds, and adjustable rest timers",
+    "Machine settings saved for one workout or a routine, plus exercise swaps for the same muscle group",
+    "Kilograms or pounds per exercise and a plate calculator for barbells and machines",
+    "Four-week comparisons in Pro for training volume, best sets, weight, waist size, and photos in matching poses",
+    "Personal bests, milestones, and optional workout cards with a muscle map",
     "128 illustrated exercises across balanced muscle groups",
     "Opt-in Apple Health workout export with built-in Apple Watch duplicate protection",
     "Interactive 13-zone Body Map with 7-day muscle maps and left-right symmetry",
     "Habit tracker with streaks (Avoid, Do It, Measure) and custom supplement schedules",
     "Personal insights in Pro including caffeine intake and workout performance connections",
     "Body Score (0-100) combining body fat, waist-to-height ratio, and lean mass index",
-    "Progress photos protected by Face ID in a private container",
+    "Progress photos in private app storage with an optional Face ID or passcode lock",
     "Two-way Apple Health sync, optional private iCloud sync, and Organization Access support",
     "11 languages, Home Screen widgets, and Lock Screen rest timer"
-  ]
+  ],
+  "softwareVersion": "6.6",
+  "dateModified": "2026-12-17"
 }
 </script>
 <script type="application/ld+json">
@@ -69,18 +69,58 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What is the Body Score?",
+      "name": "How do I reuse last time’s weight and reps?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The Body Score is one honest number from 0 to 100 that brings together body fat percentage, waist-to-height ratio, and lean mass index. It adjusts for age and biological sex and includes a 30-day trend bonus across clear tiers from Athletic (85+) to Risk (<40)."
+        "text": "Mindful Body matches each set by number and type. If you did 10 reps in your first set and 8 in your second, you’ll see those suggestions separately. Tap the checkmark to accept or edit the values first."
       }
     },
     {
       "@type": "Question",
-      "name": "Can Mindful Body save workouts to Apple Health without duplicating Apple Watch sessions?",
+      "name": "How do I change machines without changing my routine?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes. Opt-in Apple Health workout export saves finished sessions automatically and includes built-in duplicate protection: if you also record a workout on Apple Watch, Mindful Body detects the overlap so the session is never counted twice."
+        "text": "Open the exercise menu and choose Replace Exercise for alternatives that work the same muscle group. Use Machine settings to record seat height and angle. Turn on Remember for this plan only if you want those settings in your routine."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do I use the plate calculator?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Choose Weight unit and rest in the exercise menu to set kg or lb. Enter your target weight and tap the unit beside it. Barbell calculations include a 20 kg or 45 lb bar. Machine calculations count only plates."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Where can I compare my last four weeks?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "In Mindful Body Pro, open Trends and choose Insights. Repeat a weighted exercise in the same spot in your routine to compare best sets. Weight and waist size each need readings on at least three days per period. Choose Compare matching poses to see photos side by side."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What’s on a shared workout card?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The card shows your muscle map, duration, set count, and a personal best when available. It leaves out names, photos, weights, and notes. You can preview the card before sharing it."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is the Body Score?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The Body Score combines body fat percentage, waist-to-height ratio, and lean mass index on a scale from 0 to 100. It accounts for age and biological sex and includes a 30-day trend bonus."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does Mindful Body work with my smart scale and Apple Watch?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "If your scale writes measurements to Apple Health, you can allow Mindful Body to read them. When you enable workout export, Mindful Body checks for overlapping Apple Watch workouts to help prevent duplicate entries."
       }
     },
     {
@@ -88,23 +128,15 @@
       "name": "How do caffeine and workout insights work?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "In Mindful Body Pro, Insights compares your daily caffeine intake from Apple Health against your training volume over time - all computed privately on your device - so you can see how caffeine and consistency relate to your sessions."
+        "text": "With your permission, Mindful Body Pro compares daily caffeine intake from Apple Health with your training volume. The comparison runs on your device."
       }
     },
     {
       "@type": "Question",
-      "name": "Are my progress photos and health data private?",
+      "name": "What can I do for free?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes. Your workouts, measurements, habits, and Apple Health data stay on your device or in your private iCloud account. Progress photos live in the app's private container (never in your camera roll) and can be locked behind Face ID. There are zero ads and no third-party analytics."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Does Mindful Body support Organization Access?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yes. If your workplace, university, or partner organization provides an access code, you can redeem it directly in Settings or on the Pro screen to unlock Mindful Body Pro."
+        "text": "You can keep logging measurements and syncing with Apple Health for free. Mindful Body Pro adds goals, unlimited progress photos, and four-week comparisons. If your organization provides an access code, redeem it in Settings or on the Pro screen."
       }
     }
   ]
@@ -233,8 +265,8 @@ footer a:hover{text-decoration:underline}
     <div>
       <span class="hero-pill"><span class="dot"></span> iPhone, iPad &amp; Mac &middot; Apple Health &middot; Private by Design</span>
     </div>
-    <h1>Train with clarity.<br><span>See how everything connects.</span></h1>
-    <p class="lead">Mindful Body brings your workouts, body measurements, daily habits, and supplements together in one calm, private space - with 128 illustrated exercises, interactive muscle maps, and an honest Body Score.</p>
+    <h1>What did you lift last time?<br><span>See it set by set.</span></h1>
+    <p class="lead">Start each set with the weight and reps you used last time. Tap to keep them or make a quick change. Follow your strength, body measurements, and daily habits in one place.</p>
     <div class="hero-cta">
       <a href="https://apps.apple.com/app/id6760477510" class="app-store-btn">
         <img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg" alt="Download Mindful Body on the App Store">
@@ -257,39 +289,54 @@ footer a:hover{text-decoration:underline}
 <section class="block" id="features">
   <div class="wrap">
     <div class="sec-head">
-      <h2>Training, habits, and body trends in one calm space</h2>
-      <p>Designed to stay out of your way during a workout and make long-term progress effortless to read afterward.</p>
+      <h2>From your first set to your next milestone</h2>
+      <p>Build a starter routine around your goals and training schedule, or choose from 128 illustrated exercises.</p>
     </div>
     <div class="feature-grid">
       <div class="card">
         <span class="card-tag">Training</span>
-        <h3>Workouts That Stay Out of Your Way</h3>
-        <p>Build routines from 128 illustrated exercises, log sets, supersets, and timed holds with a Lock Screen rest timer, keep pinned exercise notes across routine exports and imports, and get smart next-weight suggestions.</p>
+        <h3>Pick up where you left off</h3>
+        <p>See the weight and reps from the matching set in your last workout. Log supersets and timed holds, then extend or repeat a rest from the timer.</p>
+      </div>
+      <div class="card">
+        <span class="card-tag">Equipment</span>
+        <h3>Machine taken?</h3>
+        <p>Find another exercise for the same muscle group without changing your routine. Keep seat height and angle just for today or save them for next time.</p>
+      </div>
+      <div class="card">
+        <span class="card-tag">Plate calculator</span>
+        <h3>Know what to load</h3>
+        <p>Choose kg or lb for each exercise. Tap the unit beside your target weight to see the plates you need. The calculator includes the bar for barbell lifts and just the plates for machines.</p>
+      </div>
+      <div class="card">
+        <span class="card-tag">Progress in Pro</span>
+        <h3>Compare four weeks at a time</h3>
+        <p>Compare the last 28 days with the previous 28. Check training volume, best sets, body weight, and waist size, then put photos in the same pose side by side.</p>
+      </div>
+      <div class="card">
+        <span class="card-tag">Highlights</span>
+        <h3>See the extra rep</h3>
+        <p>Review personal bests and milestones after your workout. Preview a card with the muscles you trained, your set count, and your time. You decide whether to share it.</p>
+      </div>
+      <div class="card">
+        <span class="card-tag">Body Map</span>
+        <h3>See which muscles you trained</h3>
+        <p>Review the past seven days on a muscle map. Explore 13 body zones, track circumferences, and compare measurements on your left and right sides.</p>
+      </div>
+      <div class="card">
+        <span class="card-tag">Daily routine</span>
+        <h3>Know what’s next</h3>
+        <p>Check what’s planned for today and when to rest. Log your weight on an interactive scale and follow your Body Score, habits, and supplement schedule.</p>
       </div>
       <div class="card">
         <span class="card-tag">Apple Health</span>
-        <h3>Workout Export Without Duplicates</h3>
-        <p>Optionally save finished workouts to Apple Health automatically, with built-in Apple Watch duplicate protection so sessions you also track on your Watch are never counted twice.</p>
+        <h3>Keep one workout record</h3>
+        <p>With your permission, sync measurements and save finished workouts to Apple Health. Mindful Body checks for overlapping Apple Watch workouts to help avoid duplicates.</p>
       </div>
       <div class="card">
-        <span class="card-tag">Anatomy</span>
-        <h3>Interactive Muscle &amp; 13-Zone Body Map</h3>
-        <p>See which muscle groups you trained over the past 7 days, review balanced coverage after every session, and follow circumferences alongside left-right symmetry.</p>
-      </div>
-      <div class="card">
-        <span class="card-tag">Insights</span>
-        <h3>Caffeine, Training &amp; Body Trends</h3>
-        <p>Read clean, focused trend charts with target lines, and explore personal insights in Pro - including how daily caffeine intake and consistency relate to your training volume and body composition.</p>
-      </div>
-      <div class="card">
-        <span class="card-tag">Score &amp; Consistency</span>
-        <h3>Body Score, Habits &amp; Supplements</h3>
-        <p>Follow one honest 0-100 Body Score that adjusts for age and biological sex, alongside flexible habit streaks, custom supplement schedules, and Face ID-protected progress photos.</p>
-      </div>
-      <div class="card">
-        <span class="card-tag">Every Apple Screen</span>
-        <h3>iPhone, iPad, Mac &amp; Organization Access</h3>
-        <p>Adaptive multi-column layouts for iPhone Duo, iPad, and Apple Silicon Mac, two-way Apple Health smart-scale sync, optional private iCloud sync, and Organization Access for teams and partners.</p>
+        <span class="card-tag">Your devices</span>
+        <h3>From iPhone to a larger screen</h3>
+        <p>See charts and measurements side by side on iPad or an Apple silicon Mac. Optional iCloud sync uses your private account. You can lock progress photos with Face ID or a passcode.</p>
       </div>
     </div>
   </div>
@@ -325,7 +372,7 @@ footer a:hover{text-decoration:underline}
       <div class="shot-card">
         <img src="assets/gallery/05-trends.png" alt="Body composition and training trends charts" width="420" height="872" loading="lazy">
         <h3>Trends &amp; Insights</h3>
-        <p>Focused charts with target lines, lean-mass shifts, and caffeine-workout insights.</p>
+        <p>Charts with target lines, lean mass trends, and caffeine insights in Pro.</p>
       </div>
       <div class="shot-card">
         <img src="assets/gallery/06-goals.png" alt="Goal tracking with pace and milestones" width="420" height="872" loading="lazy">
@@ -353,13 +400,13 @@ footer a:hover{text-decoration:underline}
     <div class="privacy-box">
       <div>
         <h2>Private by design</h2>
-        <p>No account required. No ads. No tracking. Every Body Score, muscle map, and caffeine correlation runs locally on your device, and this website sets zero cookies.</p>
+        <p>No Mindful Body account, ads, or tracking. Your device calculates your Body Score, muscle maps, and progress comparisons. You choose whether to sync or share.</p>
         <p><a href="privacy.html">Read the full Privacy Policy &rarr;</a></p>
       </div>
       <ul class="privacy-list">
-        <li><span>&#10003;</span> Progress photos stay in a private Face ID container, never in your camera roll</li>
-        <li><span>&#10003;</span> Optional encrypted sync exclusively through your private iCloud account</li>
-        <li><span>&#10003;</span> Full data export (including routines with pinned notes) and complete in-app deletion anytime</li>
+        <li><span>&#10003;</span> Progress photos use private app storage with an optional Face ID or passcode lock</li>
+        <li><span>&#10003;</span> Optional encrypted sync through your private iCloud account</li>
+        <li><span>&#10003;</span> Workout cards omit names, photos, weights, and notes</li>
       </ul>
     </div>
   </div>
@@ -372,24 +419,40 @@ footer a:hover{text-decoration:underline}
     </div>
     <div class="faq-list">
       <details>
-        <summary>What is the Body Score?</summary>
-        <p>The Body Score (0-100) brings body fat percentage, waist-to-height ratio, and lean mass index together into one honest, age- and sex-aware number with a 30-day trend bonus.</p>
+        <summary>How do I reuse last time’s weight and reps?</summary>
+        <p>Mindful Body matches each set by number and type. If you did 10 reps in your first set and 8 in your second, you’ll see those suggestions separately. Tap the checkmark to accept or edit the values first.</p>
       </details>
       <details>
-        <summary>Can Mindful Body save workouts to Apple Health without duplicating Apple Watch sessions?</summary>
-        <p>Yes. Turn on opt-in Apple Health workout export and finished sessions save automatically. Built-in Apple Watch duplicate protection detects overlapping Watch workouts so your training is never counted twice.</p>
+        <summary>How do I change machines without changing my routine?</summary>
+        <p>Open the exercise menu and choose Replace Exercise for alternatives that work the same muscle group. Use Machine settings to record seat height and angle. Turn on Remember for this plan only if you want those settings in your routine.</p>
+      </details>
+      <details>
+        <summary>How do I use the plate calculator?</summary>
+        <p>Choose Weight unit and rest in the exercise menu to set kg or lb. Enter your target weight and tap the unit beside it. Barbell calculations include a 20 kg or 45 lb bar. Machine calculations count only plates.</p>
+      </details>
+      <details>
+        <summary>Where can I compare my last four weeks?</summary>
+        <p>In Mindful Body Pro, open Trends and choose Insights. Repeat a weighted exercise in the same spot in your routine to compare best sets. Weight and waist size each need readings on at least three days per period. Choose Compare matching poses to see photos side by side.</p>
+      </details>
+      <details>
+        <summary>What’s on a shared workout card?</summary>
+        <p>The card shows your muscle map, duration, set count, and a personal best when available. It leaves out names, photos, weights, and notes. You can preview the card before sharing it.</p>
+      </details>
+      <details>
+        <summary>What is the Body Score?</summary>
+        <p>The Body Score combines body fat percentage, waist-to-height ratio, and lean mass index on a scale from 0 to 100. It accounts for age and biological sex and includes a 30-day trend bonus.</p>
+      </details>
+      <details>
+        <summary>Does Mindful Body work with my smart scale and Apple Watch?</summary>
+        <p>If your scale writes measurements to Apple Health, you can allow Mindful Body to read them. When you enable workout export, Mindful Body checks for overlapping Apple Watch workouts to help prevent duplicate entries.</p>
       </details>
       <details>
         <summary>How do caffeine and workout insights work?</summary>
-        <p>With Mindful Body Pro, Insights compares daily caffeine intake from Apple Health against your training volume on-device, helping you spot how caffeine and consistency connect to your sessions.</p>
+        <p>With your permission, Mindful Body Pro compares daily caffeine intake from Apple Health with your training volume. The comparison runs on your device.</p>
       </details>
       <details>
-        <summary>Does Mindful Body work with my smart scale?</summary>
-        <p>Yes. Any smart scale that writes to Apple Health (such as Withings, Garmin, Renpho, Eufy, or Omron) syncs automatically with Mindful Body.</p>
-      </details>
-      <details>
-        <summary>How is Mindful Body priced, and is Organization Access supported?</summary>
-        <p>Mindful Body is free to download on the App Store with optional Pro monthly, annual, or one-time lifetime plans. If your workplace, university, or partner provides an Organization Access code, you can redeem it directly in Settings or on the Pro screen.</p>
+        <summary>What can I do for free?</summary>
+        <p>You can keep logging measurements and syncing with Apple Health for free. Mindful Body Pro adds goals, unlimited progress photos, and four-week comparisons. If your organization provides an access code, redeem it in Settings or on the Pro screen.</p>
       </details>
       <details>
         <summary>Need help or want to suggest a feature?</summary>

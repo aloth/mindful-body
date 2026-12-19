@@ -10,7 +10,7 @@
   <img src="docs/assets/hero-devices.png" alt="Mindful Body treningslogg, vane-tracker og app for kroppssammensetning for iPhone med Apple Helse og iCloud-synkronisering" width="760">
 </p>
 
-**Tren med klarhet. Se hvordan alt henger sammen.** Bygg treningsrutiner fra 128 illustrerte øvelser, se trente muskler på et interaktivt Kroppskart med 13 soner, bygg daglige vaner, loggfør hver måling og følg ett ærlig tall - din **Body Score**.
+**Hvor mye løftet du sist?** Se vekten og antall repetisjoner fra forrige økt for hvert sett mens du trener. Lag et program med 128 illustrerte øvelser, se hvilke muskler du har trent på et kroppskart med 13 soner, og følg vaner, kroppsmål og **Body Score**.
 
 Mindful Body samler treningsøkter, kroppsmål, daglige vaner og tilskudd i ett rolig og privat rom for iPhone, iPad og Mac. Toveissynkronisering med Apple Helse, valgfri eksport av treningsøkter med duplikatbeskyttelse for Apple Watch, privat iCloud-synkronisering og null reklame.
 
@@ -20,7 +20,7 @@ Mindful Body samler treningsøkter, kroppsmål, daglige vaner og tilskudd i ett 
 
 ## Hvorfor Mindful Body?
 
-De fleste treningsapper splitter trening, daglige vaner og kroppsmål mellom ulike verktøy. Mindful Body samler alt i ett rolig og privat rom, bundet sammen av ett tydelig tall som viser fremgangen din over tid. Enten du bygger styrke, strammer opp eller holder jevn rytme, ser du hele bildet uten støy.
+Start med et program som passer målet ditt og hvor ofte du vil trene. I dag viser neste økt, når du bør hvile og hvor du slapp. Registrer vekten på den interaktive skalaen og følg utviklingen sammen med treningen.
 
 ## Hovedfunksjoner
 
@@ -28,17 +28,19 @@ De fleste treningsapper splitter trening, daglige vaner og kroppsmål mellom uli
 
 - **128 illustrerte øvelser** - Bygg rutiner fra et balansert bibliotek med tydelige visuelle øvelsesguider, filtrer etter muskelgruppe eller start fra ferdige treningsplaner
 - **7-dagers muskelkart og oppsummering etter økten** - Interaktive muskelkart for forside og bakside viser effektivt ukesvolum for primær- og sekundærmuskler
-- **Direkte Treningsøkter** - Gjennomfør økter og kryss av sett ett etter ett med en Live Activity-pausetidtaker
+- **Sett for sett** - Bruk vekten og antall repetisjoner fra samme sett i forrige økt med ett trykk, eller juster tallene. Du kan forlenge eller gjenta pausen fra tidtakeren.
 - **Supersett** - Par øvelser eller lag trisett (opptil fire øvelser) med "Lag supersett..." i "..."-menyen på et øvelseskort eller i rutinebyggeren. Settene veksler mellom øvelsene, med én pause etter hver runde, og pausetidtakeren viser hvilken øvelse som kommer neste.
 - **Tidsbaserte sett og holdetidtaker** - Bytt hvilken som helst øvelse fra Reps til Tid (5 sekunder opptil 60 minutter) for planke, isometriske hold samt kondisjonsoppvarming og nedtrapping
 - **Juster mens du trener** - "Legg til Sett" ligger under hver øvelse og viser pausetiden din; trykk og hold for å legge til et droppsett. Bruk "Legg til øvelser" under en Treningsøkt, eller bruk "Fjern øvelse" og "Erstatt øvelse" kun for denne økten, uten å endre rutinen.
+- **Maskininnstillinger og alternativer** - Lagre setehøyde og vinkel bare for i dag eller i programmet. Er maskinen opptatt, kan du finne en annen øvelse for de samme musklene uten å endre programmet.
 - **Notater og festede tips** - "Legg til notat" lagrer et notat kun for denne økten. "Legg til festet notat" følger øvelsen hver gang den dukker opp - perfekt for seteinnstilling eller teknikktips - og bevares når du eksporterer og importerer treningsrutiner.
-- **Smart progresjon** - Utstyrstilpassede forslag basert på forrige økt (vektstang, manualer, apparat, kabel, kettlebell, kroppsvekt), med ren 0,5 lb-avrunding i Imperial-modus
+- **Smart progresjon** - Ut fra utstyret og de tyngste arbeidssettene dine foreslår appen å øke, beholde eller redusere vekten.
 - **Droppsett** - Oppdages stagnasjon? Appen foreslår et droppsett med -20 % vekt rett i økten. Trykk for å legge til.
 - **RIR-merker** - Angi mål for Reps i reserve per øvelse; et fargekodet merke holder intensiteten ærlig under treningen.
 - **Stagnasjonsdeteksjon** - Automatiske platåvarsler når toppvekten din ikke har økt over flere økter.
 - **Volum-sparkline og innsikt i muskelmasse** - Se volumtrender per øvelse og hvordan treningen påvirker kroppssammensetningen over tid
-- **Metrik eller Imperial** - Bytt når som helst i Innstillinger, historikken forblir konsistent (lagres i kg, vises i din enhet)
+- **Vekter og vektskiver** - Velg kg eller lb for hver øvelse. Trykk på enheten ved siden av vekten for å se hvilke skiver du skal sette på stangen eller maskinen.
+- **Høydepunkter fra økten** - Se personlige rekorder og milepæler når du er ferdig. Forhåndsvis kortet med muskelkart, varighet og antall sett før du velger om du vil dele det.
 
 ### 🔥 Vaner og serier
 
@@ -67,6 +69,7 @@ De fleste treningsapper splitter trening, daglige vaner og kroppsmål mellom uli
 ### 📈 Innsikt og Trender
 
 - **Nå mot Trender** - Et "I dag"-øyeblikksbilde pluss en egen "Trender"-visning med grafer, Kroppskart og innsikt
+- **Fireukerssammenligning (Pro)** - Sammenlign de siste fire ukene med de fire foregående. Se treningsvolum, beste sett, kroppsvekt og midjemål, eller vis bilder med samme positur side om side.
 - **Presise trendgrafer** - Interaktive grafer med fokusert Y-akseskala, mållinjer og tilpassbare tidsperioder (inkludert 3-måneders visning)
 - **Symmetri og kroppsfremgang** - Sammenlign venstre og høyre side og følg endringer i kroppssammensetning over tid
 - **Vitenskapsbasert innsikt** - Tydelige, forskningsbaserte forklaringer på kroppsrekomposisjon, metabolske endringer og omkretstrender
@@ -80,7 +83,7 @@ De fleste treningsapper splitter trening, daglige vaner og kroppsmål mellom uli
 
 ### 📸 Fremgangsbilder (Fotos)
 
-- **Beskyttet med Face ID** - Bilder forblir private med biometrisk autentisering
+- **Valgfri bildelås** - Beskytt fremgangsbildene dine med Face ID eller enhetskoden.
 - **Poseringsbevisst** - Organiser etter forside, bakside, venstre side og høyre side
 - **Før og etter** - Visuell fremgang side om side med målingene dine
 - **iCloud-synkronisering** - Bilder synkroniseres trygt på tvers av enhetene dine via din private iCloud-konto
@@ -101,7 +104,7 @@ De fleste treningsapper splitter trening, daglige vaner og kroppsmål mellom uli
 - **Stille autosynkronisering** - Holder nye målinger oppdatert i bakgrunnen samtidig som appen åpner umiddelbart
 - **Importer historikk** - Hent opptil 365 dager med vekt, fettprosent, fettfri masse og midjemål fra Apple Helse ved behov
 - **Flere målinger** - Vekt, fettprosent, BMI, fettfri kroppsmasse, midjemål, basalforbrenning, skritt, oppmerksomme minutter og koffein
-- **Valgfri eksport av treningsøkter** - Lagre fullførte treningsøkter automatisk i Apple Helse, med innebygd duplikatbeskyttelse for Apple Watch slik at økter aldri telles to ganger
+- **Valgfri eksport av treningsøkter** - Lagre fullførte økter i Apple Helse. Appen ser etter overlapp med Apple Watch for å redusere antall duplikater.
 
 ### ☁️ iCloud-synkronisering
 
@@ -181,13 +184,13 @@ De fleste treningsapper splitter trening, daglige vaner og kroppsmål mellom uli
 <td width="50%" align="center">
 
 ### iPhone Duo Adaptiv I dag
-<img src="docs/assets/gallery/07-iphone-duo-dashboard.png" alt="Mindful Body 6.5 på iPhone Duo med flerspaltet I dag-oversikt" width="400"/>
+<img src="docs/assets/gallery/07-iphone-duo-dashboard.png" alt="Mindful Body på iPhone Duo med flerspaltet I dag-oversikt" width="400"/>
 
 </td>
 <td width="50%" align="center">
 
 ### iPad 13" og Mac bred oversikt
-<img src="docs/assets/gallery/08-ipad-13-dashboard.png" alt="Mindful Body 6.5 på iPad 13 tommer med 30-dagers vekttrend og 7-dagers øktoversikt" width="400"/>
+<img src="docs/assets/gallery/08-ipad-13-dashboard.png" alt="Mindful Body på iPad 13 tommer med 30-dagers vekttrend og 7-dagers øktoversikt" width="400"/>
 
 </td>
 </tr>
@@ -201,7 +204,7 @@ Mindful Body tar personvernet ditt på alvor:
 - **Ingen lagring i kamerarullen** - Fremgangsbilder ligger i appens private beholder, aldri i bildebiblioteket ditt
 - **Face ID-beskyttelse** - Fremgangsbilder kan låses bak biometrisk autentisering
 - **Behandling på enheten** - Alle beregninger for Body Score, muskelkart og trender skjer lokalt
-- **Ingen analyse, ingen sporing, ingen reklame** - Null tredjeparts-SDK-er
+- **Ingen reklame eller sporing** - Mindful Body bruker ikke tredjepartsverktøy for analyse, reklame eller sporing.
 - **iCloud-kryptering** - Synkroniserte data er kryptert under overføring og ved lagring
 - **Dine data er dine** - Full støtte for dataeksport
 

@@ -8,7 +8,7 @@
 Mindful Body samlar dina träningar, kroppsmått, dagliga vanor och tillskott på en lugn och privat plats för iPhone, iPad och Mac. Bygg rutiner från 128 illustrerade övningar, följ dagliga vanor, logga mätningar på en interaktiv Kroppskarta och följ ett ärligt tal, ditt Body Score.
 
 ### Är Mindful Body gratis?
-Mindful Body erbjuder en 7 dagars gratis provperiod. Därefter kan du fortsätta med en månads- eller årsprenumeration, eller ett engångsköp för livstidsåtkomst.
+Ja. Du kan fortsätta att registrera mätvärden och synkronisera med Apple Hälsa gratis. Mindful Body Pro ger dig bland annat mål, obegränsat med framstegsbilder och jämförelser av fyraveckorsperioder.
 
 ### Stöder Mindful Body Organisationsåtkomst?
 Ja. Om din arbetsplats, ditt universitet eller en partnerorganisation ger dig en åtkomstkod kan du lösa in den i Inställningar eller på Pro-skärmen för att låsa upp Mindful Body Pro. Endast aktiveringskoden, valfritt organisationsnamn, app-ID och ett slumpmässigt installations-ID skickas för verifiering - aldrig dina träningspass eller hälsodata.
@@ -26,6 +26,12 @@ Bygg rutiner från 128 illustrerade övningar (med tydliga visuella övningsguid
 
 Du kan också anpassa en Träning medan den pågår. "Lägg till set" under varje övning lägger till ett set och visar din vilotid; håll inne knappen för att lägga till ett dropset i stället. "Lägg till övningar" efter den sista övningen lägger till en övning bara för det här passet. "..."-menyn på varje övningskort erbjuder "Ersätt övning" och "Ta bort övning", som bara ändrar det aktuella passet och lämnar din rutin oförändrad. När du ersätter en övning stannar set du redan slutfört kvar hos den gamla övningen i historiken; "Ta bort övning" frågar först om du redan har loggat set.
 
+### Varför skiljer sig förslagen åt mellan seten?
+Mindful Body hittar setet med samma nummer och typ i ditt senaste jämförbara pass. Gjorde du 10 repetitioner i första setet och 8 i andra är det de värdena som föreslås. Tryck på bocken för att godkänna eller justera först. Ändringar kan följa med till senare set av samma typ.
+
+### Var sparar jag maskinens inställningar?
+Öppna övningens **...**-meny och välj **Maskininställningar**. Behåll sitthöjd och vinkel bara för det här passet eller aktivera **Spara för det här programmet** för en övning i programmet. Är maskinen upptagen? Välj **Ersätt övning** för att hitta en övning för samma muskelgrupp med annan utrustning.
+
 ### Hur fungerar superset?
 Ett superset grupperar övningar som du tränar direkt efter varandra: ett par, ett triset eller upp till fyra övningar. Under en Träning trycker du på "..." på ett övningskort, väljer "Skapa superset..." och markerar två eller fler övningar. I rutinbyggaren finns samma val i "..."-menyn på varje övning, och supersetet sparas med rutinen; ett superset som skapas under en Träning gäller enbart för det passet. Grupperade övningar sitter bredvid varandra under en färgad list med rubriken "Superset" och antalet rundor. Dina set växlar mellan övningarna (A1, B1, A2, B2) utan vila emellan och med en vila efter varje runda, och vilotimern anger vilken övning som kommer härnäst. Om en övning har fler set fortsätter den på egen hand när de andra är klara. När de grupperade övningarna tränar samma muskelgrupp påminner ett kort tips dig om att färre reps är normalt. "Ta bort från superset" tar ut en övning ur gruppen.
 
@@ -39,7 +45,13 @@ Under Träningar visar "7-dagars muskelkarta" vilka muskelgrupper du har tränat
 Ja. "..."-menyn på varje övningskort har två typer av anteckningar. "Lägg till anteckning" sparar en anteckning bara för det här passet. "Lägg till fäst anteckning" stannar kvar hos övningen och visas varje gång den kommer upp, vilket är smidigt för en sitsinställning eller en teknikpåminnelse. Fästa övningsanteckningar bevaras även när du exporterar och importerar träningsrutiner.
 
 ### Vad är "smart progression"?
-Efter varje pass tittar Mindful Body på din senaste prestation och föreslår nästa höjning. Steget anpassas efter utrustningen: skivstång, maskin och kabel ökar i steg om 2,5 kg; hantel och kettlebell i 1,0 kg; kroppsvikt och kondition ändrar inte vikt. Regeln: om alla toppset nådde ditt övre repsmål, höj vikten. Om alla toppset nådde ditt nedre repsmål, håll kvar. Annars, sänk ett steg.
+Mindful Body tittar på de tyngsta arbetsseten från ditt senaste jämförbara pass. Når du den övre gränsen för repetitioner i alla set föreslår appen att du höjer vikten. Håller du dig inom intervallet föreslår den samma vikt. Hamnar du under den nedre gränsen i något set föreslår den en lägre vikt. Stegets storlek beror på utrustning och enhet.
+
+### Hur jämför jag två fyraveckorsperioder?
+Öppna **Trender > Insikter** i Mindful Body Pro för att jämföra de senaste 28 dagarna med de föregående 28. Upprepa en övning med vikter på samma plats i programmet för att jämföra dina bästa set. Vikt och midjemått behöver mätvärden från minst tre olika dagar vardera per period. Välj **Jämför samma poser** för att se bilderna sida vid sida.
+
+### Vad syns på kortet jag delar?
+Sammanfattningen visar personliga rekord och milstolpar. Du kan förhandsgranska kortet innan du väljer **Dela träningskort**. Kortet visar muskelkartan, passets längd, antalet set och ett eventuellt personligt rekord. Namn, bilder, vikter och anteckningar ingår inte.
 
 ### Kan jag se hur min Träning påverkar kroppssammansättningen?
 Ja. Fliken Trender lyfter fram korsinsikter för fettfri massa kopplade till din träningsvolym så att du ser hur arbetet syns på kroppen, inte bara på skivstången.
@@ -47,8 +59,11 @@ Ja. Fliken Trender lyfter fram korsinsikter för fettfri massa kopplade till din
 ### Hur fungerar insikter om koffein och träning?
 I Mindful Body Pro jämför Insikter ditt dagliga koffeinintag från Apple Hälsa med din träningsvolym över tid. Allt beräknas privat på din enhet så att du kan se hur koffeinvanor hänger ihop med dina pass.
 
-### Stöder Mindful Body enheten Imperial i Träningar?
-Ja. Växla mellan "Metrisk" och "Imperial" i Inställningar så byter vikter, setinmatning, förslag för progression och dropset, viktskivekalkylator och volymmärken till lb med ren avrundning på 0,5 lb. Lagringen sker fortsatt i kg i bakgrunden så att din historik förblir konsekvent om du byter tillbaka.
+### Kan jag använda både kg och lb under samma pass?
+Ja. Välj **Viktenhet och vila** i övningens **...**-meny och välj kg eller lb. Bara visningen för den övningen ändras, inte dina registrerade vikter.
+
+### Hur öppnar jag kalkylatorn för viktskivor?
+Ange målvikten och tryck på **kg** eller **lb** bredvid vikten. För skivstångsövningar räknas en stång på 20 kg eller 45 lb med. För maskiner räknas bara viktskivorna. Om det inte går att nå målvikten exakt visas skillnaden.
 
 ## Vanor & sviter
 
@@ -129,7 +144,7 @@ Ja. När iCloud-synkronisering är aktiverat synkas framstegsfoton säkert via d
 Mätningar, Mål, Träningar, vanor, kosttillskottsloggar och framstegsfoton synkas via ditt privata iCloud-konto mellan iPhone, iPad och moderna Mac-datorer (via iPad-kompatibilitet).
 
 ### Vad stannar kvar på min enhet?
-Inställningar, preferenser, Apple Hälsa-data och prenumerationsstatus förblir lokala.
+Inställningar och personliga val sparas på enheten. Apple hanterar köp via ditt Apple-konto. Mindful Body beräknar dina framsteg på enheten.
 
 ### Varför måste jag starta om appen efter att ha aktiverat iCloud?
 Databaskonfigurationen (lokal vs. moln) ställs in när appen startar. En omstart tillämpar ändringen.
@@ -143,7 +158,7 @@ Vikt, kroppsfettprocent, BMI, fettfri kroppsmassa, midjemått, koffein (för Ins
 Vikt, kroppsfett, BMI, fettfri kroppsmassa, midjemått, basal energiförbrukning och (när det är aktiverat) slutförda träningspass. Du kan slå av och på varje alternativ i Inställningar.
 
 ### Kan Mindful Body spara träningar i Apple Hälsa utan att duplicera Apple Watch-pass?
-Ja. Valfri träningsexport loggar slutförda träningspass automatiskt till Apple Hälsa. Inbyggt dubblettskydd för Apple Watch kontrollerar överlappande pass från klockan (både när du avslutar och om ett Watch-pass synkas strax efteråt), så att pass aldrig räknas dubbelt.
+När export och dubblettskydd är aktiverade letar Mindful Body efter överlappande pass från Apple Watch när du avslutar och om klockan synkroniseras senare. Om minst halva det kortare passet överlappar hoppar appen över exporten eller tar bort sin egen kopia, inte klockans registrering.
 
 ### Hur fungerar automatisk Apple Health-synk vid start?
 Automatisk synk hämtar bara nyliga ändringar sedan senaste uppdateringen (upp till 90 dagar) direkt efter start så att appen öppnas smidigt. Fullständig 365-dagars import körs bara när du gör en manuell import i Inställningar.

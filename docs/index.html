@@ -252,6 +252,7 @@ footer a:hover{text-decoration:underline}
   section.block{padding:44px 0}
   .privacy-box{padding:24px 20px}
 }
+#event-guide:not([hidden]){display:inline-block;max-width:100%;margin:0 0 16px;padding:10px 16px;border-radius:12px;background:var(--surface);color:var(--accent);font-weight:600;line-height:1.5;text-underline-offset:3px;overflow-wrap:anywhere}
 </style>
 </head>
 <body>
@@ -273,6 +274,7 @@ footer a:hover{text-decoration:underline}
       </a>
       <a href="#features" class="btn-ghost">Explore Features</a>
     </div>
+    <a id="event-guide" hidden lang="en-US" href="/events/strength" data-from="2026-12-28T08:00:00Z" data-until="2027-01-20T22:00:00Z" data-de="Zum Januar-Event: Krafttraining und Körperkarte 2027">January event guide: 2027 Strength &amp; Body Map</a>
     <img src="assets/hero-devices.png" alt="Mindful Body on iPhone: live workout session with supersets, interactive 13-zone muscle Body Map, and Today dashboard with Body Score" class="hero-devices" width="1160" height="851" loading="eager">
   </div>
 </header>
@@ -474,5 +476,27 @@ footer a:hover{text-decoration:underline}
   <p>Mindful Body by <a href="https://alexloth.com/">Alexander Loth</a> &middot; <a href="privacy.html">Privacy Policy</a> &middot; <a href="mailto:support@alexloth.com">Support</a> &middot; <a href="https://github.com/aloth/mindful-body">GitHub</a> &middot; <a href="https://mindfulcoffee.alexloth.com/">Mindful Coffee</a></p>
 </footer>
 
+<script>
+(() => {
+  const notice = document.getElementById('event-guide');
+  const from = Date.parse(notice.dataset.from);
+  const until = Date.parse(notice.dataset.until);
+  let timer;
+  function refresh() {
+    clearTimeout(timer);
+    const now = Date.now();
+    notice.hidden = !(from <= now && now < until);
+    const next = now < from ? from : until;
+    if (next > now) timer = setTimeout(refresh, Math.min(next - now, 86400000));
+  }
+  if (/^de(-|$)/i.test(navigator.language)) {
+    notice.lang = 'de-DE';
+    notice.textContent = notice.dataset.de;
+  }
+  document.addEventListener('visibilitychange', refresh);
+  window.addEventListener('pageshow', refresh);
+  refresh();
+})();
+</script>
 </body>
 </html>
